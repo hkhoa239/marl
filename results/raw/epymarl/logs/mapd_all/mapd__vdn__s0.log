@@ -1,0 +1,327 @@
+/mnt/data1/diffusion/rl/envs/epymarl/bin/python /mnt/data1/diffusion/rl/scripts/run_epymarl.py --config=vdn --env-config=gymma with env=mapd env_args.scenario_split=train env_args.time_limit=200 env_args.max_tasks=8 test_interval=100000 log_interval=50000 runner_log_interval=50000 learner_log_interval=50000 use_cuda=False save_model=True test_nepisode=20 save_model_interval=100000 runner=parallel batch_size_run=10 buffer_size=1000 t_max=1000000 seed=0 label=mapd_all
+/mnt/data1/diffusion/rl/external/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/mnt/data1/diffusion/rl/external/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+[DEBUG 13:52:22] git.cmd Popen(['git', 'version'], cwd=/mnt/data1/diffusion/rl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.cmd Popen(['git', 'version'], cwd=/mnt/data1/diffusion/rl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.util sys.platform='linux', git_executable='git'
+[DEBUG 13:52:22] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.util sys.platform='linux', git_executable='git'
+[DEBUG 13:52:22] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.util sys.platform='linux', git_executable='git'
+[DEBUG 13:52:22] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 13:52:22] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/mnt/data1/diffusion/rl/external/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 13:52:23] pymarl Using capture mode "fd"
+[INFO 13:52:23] pymarl Running command 'my_main'
+[INFO 13:52:23] pymarl Started run with ID "1"
+[DEBUG 13:52:23] pymarl Starting Heartbeat
+[DEBUG 13:52:23] my_main Started
+[INFO 13:52:23] my_main Experiment Parameters:
+[INFO 13:52:23] my_main 
+
+{   'action_selector': 'epsilon_greedy',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'q',
+    'batch_size': 32,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 1000,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'double_q': True,
+    'env': 'mapd',
+    'env_args': {   'eval_mode': False,
+                    'key': None,
+                    'limit': None,
+                    'max_tasks': 8,
+                    'n_max': 8,
+                    'pretrained_wrapper': None,
+                    'scenario_split': 'train',
+                    'seed': 0,
+                    'time_limit': 200},
+    'epsilon_anneal_time': 50000,
+    'epsilon_finish': 0.05,
+    'epsilon_start': 1.0,
+    'evaluate': False,
+    'evaluation_epsilon': 0.0,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 64,
+    'hypergroup': None,
+    'label': 'mapd_all',
+    'learner': 'q_learner',
+    'learner_log_interval': 50000,
+    'load_step': 0,
+    'local_results_path': '/mnt/data1/diffusion/rl/results/raw/epymarl',
+    'log_interval': 50000,
+    'lr': 0.0005,
+    'mac': 'basic_mac',
+    'mixer': 'vdn',
+    'name': 'vdn',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 50000,
+    'save_model': True,
+    'save_model_interval': 100000,
+    'save_replay': False,
+    'seed': 0,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 1000000,
+    'target_update_interval_or_tau': 200,
+    'test_greedy': True,
+    'test_interval': 100000,
+    'test_nepisode': 20,
+    'use_cuda': False,
+    'use_rnn': False,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 13:52:30] my_main Beginning training for 1000000 timesteps
+[INFO 13:52:31] my_main t_env: 654 / 1000000
+[INFO 13:52:31] my_main Estimated time left: 11 seconds. Time passed: 1 seconds
+[INFO 13:52:34] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/654
+[INFO 13:54:14] my_main Recent Stats | t_env:      50748 | Episode:      710
+avg_flow_time_censored_mean: 56.6639	completion_rate_mean:      0.6994	conflict_rate_mean:        0.0039	deadline_miss_rate_mean:   0.5311
+ep_length_mean:           68.4814	episode_limit_mean:        1.0000	epsilon:                   0.0507	feasible_assignment_rate_mean:  0.5721
+grad_norm:               14094955.0000	loss:                    80385195114496.0000	q_taken_mean:              0.0230	return_mean:              -3.6509
+return_std:               15.8439	stuck_frac_mean:           0.0009	switch_rate_mean:          2.7959	target_mean:             -126870.5019
+tasks_completed_mean:     28.2843	td_error_abs:            1014965.7081	test_avg_flow_time_censored_mean: 82.2071	test_completion_rate_mean:  0.4225
+test_conflict_rate_mean:   0.0043	test_deadline_miss_rate_mean:  0.8015	test_ep_length_mean:      62.0000	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5103	test_return_mean:        -28.6950	test_return_std:          15.3408	test_stuck_frac_mean:      0.0015
+test_switch_rate_mean:     4.1284	test_tasks_completed_mean: 18.3500	test_throughput_mean:      0.0917	throughput_mean:           0.1414
+
+[INFO 13:55:57] my_main t_env: 100775 / 1000000
+[INFO 13:55:57] my_main Estimated time left: 30 minutes, 46 seconds. Time passed: 3 minutes, 26 seconds
+[INFO 13:55:59] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/100775
+[INFO 13:55:59] my_main Recent Stats | t_env:     100775 | Episode:     1440
+avg_flow_time_censored_mean: 58.4175	completion_rate_mean:      0.6835	conflict_rate_mean:        0.0038	deadline_miss_rate_mean:   0.5494
+ep_length_mean:           68.4977	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5398
+grad_norm:               40099589.5000	loss:                    82082231484416.0000	q_taken_mean:             -1.0800	return_mean:              -5.9862
+return_std:               17.0742	stuck_frac_mean:           0.0008	switch_rate_mean:          2.9067	target_mean:             -129548.9950
+tasks_completed_mean:     28.0635	td_error_abs:            1036401.1893	test_avg_flow_time_censored_mean: 69.6041	test_completion_rate_mean:  0.5450
+test_conflict_rate_mean:   0.0039	test_deadline_miss_rate_mean:  0.6664	test_ep_length_mean:      64.3500	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4913	test_return_mean:        -16.9138	test_return_std:          12.4318	test_stuck_frac_mean:      0.0009
+test_switch_rate_mean:     3.5688	test_tasks_completed_mean: 22.3750	test_throughput_mean:      0.1119	throughput_mean:           0.1403
+
+[INFO 13:57:35] my_main Recent Stats | t_env:     150992 | Episode:     2140
+avg_flow_time_censored_mean: 55.8980	completion_rate_mean:      0.6981	conflict_rate_mean:        0.0037	deadline_miss_rate_mean:   0.5191
+ep_length_mean:           69.3079	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5100
+grad_norm:               127294211.6667	loss:                    82174680935082.6719	q_taken_mean:             -7.3876	return_mean:              -3.1522
+return_std:               18.3902	stuck_frac_mean:           0.0011	switch_rate_mean:          2.7561	target_mean:             -129695.0945
+tasks_completed_mean:     29.0723	td_error_abs:            1037618.6655	test_avg_flow_time_censored_mean: 69.6041	test_completion_rate_mean:  0.5450
+test_conflict_rate_mean:   0.0039	test_deadline_miss_rate_mean:  0.6664	test_ep_length_mean:      64.3500	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4913	test_return_mean:        -16.9138	test_return_std:          12.4318	test_stuck_frac_mean:      0.0009
+test_switch_rate_mean:     3.5688	test_tasks_completed_mean: 22.3750	test_throughput_mean:      0.1119	throughput_mean:           0.1454
+
+[INFO 13:59:19] my_main t_env: 200819 / 1000000
+[INFO 13:59:19] my_main Estimated time left: 26 minutes, 53 seconds. Time passed: 6 minutes, 48 seconds
+[INFO 13:59:21] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/200819
+[INFO 13:59:23] my_main Recent Stats | t_env:     201484 | Episode:     2880
+avg_flow_time_censored_mean: 58.1634	completion_rate_mean:      0.6801	conflict_rate_mean:        0.0037	deadline_miss_rate_mean:   0.5449
+ep_length_mean:           69.0928	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5032
+grad_norm:               275325474.7500	loss:                    82512581754880.0000	q_taken_mean:            -21.0940	return_mean:              -6.2283
+return_std:               17.6890	stuck_frac_mean:           0.0012	switch_rate_mean:          2.9264	target_mean:             -130241.0254
+tasks_completed_mean:     28.5705	td_error_abs:            1041897.1606	test_avg_flow_time_censored_mean: 64.5424	test_completion_rate_mean:  0.5846
+test_conflict_rate_mean:   0.0040	test_deadline_miss_rate_mean:  0.5981	test_ep_length_mean:      66.7333	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4722	test_return_mean:        -11.3894	test_return_std:          16.3205	test_stuck_frac_mean:      0.0055
+test_switch_rate_mean:     3.2041	test_tasks_completed_mean: 24.6500	test_throughput_mean:      0.1233	throughput_mean:           0.1429
+
+[INFO 14:01:05] my_main Recent Stats | t_env:     251951 | Episode:     3620
+avg_flow_time_censored_mean: 58.3418	completion_rate_mean:      0.6709	conflict_rate_mean:        0.0037	deadline_miss_rate_mean:   0.5415
+ep_length_mean:           69.6525	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4635
+grad_norm:               494548994.2000	loss:                    83775826847334.4062	q_taken_mean:            -46.6241	return_mean:              -8.9233
+return_std:               20.6599	stuck_frac_mean:           0.0014	switch_rate_mean:          2.9427	target_mean:             -132244.2308
+tasks_completed_mean:     28.7767	td_error_abs:            1057981.1715	test_avg_flow_time_censored_mean: 64.5424	test_completion_rate_mean:  0.5846
+test_conflict_rate_mean:   0.0040	test_deadline_miss_rate_mean:  0.5981	test_ep_length_mean:      66.7333	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4722	test_return_mean:        -11.3894	test_return_std:          16.3205	test_stuck_frac_mean:      0.0055
+test_switch_rate_mean:     3.2041	test_tasks_completed_mean: 24.6500	test_throughput_mean:      0.1233	throughput_mean:           0.1439
+
+[INFO 14:02:43] my_main t_env: 301201 / 1000000
+[INFO 14:02:43] my_main Estimated time left: 23 minutes, 42 seconds. Time passed: 10 minutes, 13 seconds
+[INFO 14:02:46] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/301201
+[INFO 14:02:49] my_main Recent Stats | t_env:     302595 | Episode:     4350
+avg_flow_time_censored_mean: 59.6816	completion_rate_mean:      0.6617	conflict_rate_mean:        0.0036	deadline_miss_rate_mean:   0.5547
+ep_length_mean:           69.2150	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4538
+grad_norm:               914052409.6000	loss:                    85553847677747.2031	q_taken_mean:            -93.8937	return_mean:              -9.5171
+return_std:               20.2054	stuck_frac_mean:           0.0015	switch_rate_mean:          3.0164	target_mean:             -135060.7405
+tasks_completed_mean:     28.3940	td_error_abs:            1080738.4681	test_avg_flow_time_censored_mean: 61.2722	test_completion_rate_mean:  0.6102
+test_conflict_rate_mean:   0.0036	test_deadline_miss_rate_mean:  0.5849	test_ep_length_mean:      69.7375	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4660	test_return_mean:         -4.7155	test_return_std:          14.8280	test_stuck_frac_mean:      0.0042
+test_switch_rate_mean:     3.2324	test_tasks_completed_mean: 27.3750	test_throughput_mean:      0.1369	throughput_mean:           0.1420
+
+[INFO 14:04:28] my_main Recent Stats | t_env:     352776 | Episode:     5020
+avg_flow_time_censored_mean: 54.4690	completion_rate_mean:      0.6988	conflict_rate_mean:        0.0035	deadline_miss_rate_mean:   0.4943
+ep_length_mean:           70.4884	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4380
+grad_norm:               1438243558.4000	loss:                    85240707651993.5938	q_taken_mean:            -177.2379	return_mean:               1.9255
+return_std:               19.2190	stuck_frac_mean:           0.0018	switch_rate_mean:          2.6598	target_mean:             -134631.4053
+tasks_completed_mean:     30.2487	td_error_abs:            1076950.9307	test_avg_flow_time_censored_mean: 61.2722	test_completion_rate_mean:  0.6102
+test_conflict_rate_mean:   0.0036	test_deadline_miss_rate_mean:  0.5849	test_ep_length_mean:      69.7375	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4660	test_return_mean:         -4.7155	test_return_std:          14.8280	test_stuck_frac_mean:      0.0042
+test_switch_rate_mean:     3.2324	test_tasks_completed_mean: 27.3750	test_throughput_mean:      0.1369	throughput_mean:           0.1512
+
+[INFO 14:06:10] my_main t_env: 401216 / 1000000
+[INFO 14:06:10] my_main Estimated time left: 20 minutes, 39 seconds. Time passed: 13 minutes, 40 seconds
+[INFO 14:06:12] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/401216
+[INFO 14:06:17] my_main Recent Stats | t_env:     403128 | Episode:     5760
+avg_flow_time_censored_mean: 58.0506	completion_rate_mean:      0.6703	conflict_rate_mean:        0.0036	deadline_miss_rate_mean:   0.5325
+ep_length_mean:           69.7493	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4466
+grad_norm:               1955679872.0000	loss:                    85351601694310.4062	q_taken_mean:            -276.2784	return_mean:              -0.4570
+return_std:               19.0136	stuck_frac_mean:           0.0019	switch_rate_mean:          2.8752	target_mean:             -134861.7770
+tasks_completed_mean:     29.0152	td_error_abs:            1078719.5109	test_avg_flow_time_censored_mean: 67.0452	test_completion_rate_mean:  0.5725
+test_conflict_rate_mean:   0.0040	test_deadline_miss_rate_mean:  0.6341	test_ep_length_mean:      67.4900	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4504	test_return_mean:        -13.2437	test_return_std:          14.2845	test_stuck_frac_mean:      0.0035
+test_switch_rate_mean:     3.5537	test_tasks_completed_mean: 25.2800	test_throughput_mean:      0.1264	throughput_mean:           0.1451
+
+[INFO 14:08:08] my_main Recent Stats | t_env:     453403 | Episode:     6530
+avg_flow_time_censored_mean: 60.5083	completion_rate_mean:      0.6483	conflict_rate_mean:        0.0036	deadline_miss_rate_mean:   0.5540
+ep_length_mean:           69.1613	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4484
+grad_norm:               2773152307.2000	loss:                    86875865455001.5938	q_taken_mean:            -423.2549	return_mean:             -12.8071
+return_std:               19.0517	stuck_frac_mean:           0.0017	switch_rate_mean:          2.9898	target_mean:             -137323.5883
+tasks_completed_mean:     28.0942	td_error_abs:            1098729.4126	test_avg_flow_time_censored_mean: 67.0452	test_completion_rate_mean:  0.5725
+test_conflict_rate_mean:   0.0040	test_deadline_miss_rate_mean:  0.6341	test_ep_length_mean:      67.4900	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4504	test_return_mean:        -13.2437	test_return_std:          14.2845	test_stuck_frac_mean:      0.0035
+test_switch_rate_mean:     3.5537	test_tasks_completed_mean: 25.2800	test_throughput_mean:      0.1264	throughput_mean:           0.1405
+
+[INFO 14:10:00] my_main t_env: 501872 / 1000000
+[INFO 14:10:00] my_main Estimated time left: 19 minutes, 0 seconds. Time passed: 17 minutes, 30 seconds
+[INFO 14:10:03] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/501872
+[INFO 14:10:07] my_main Recent Stats | t_env:     503969 | Episode:     7250
+avg_flow_time_censored_mean: 59.7817	completion_rate_mean:      0.6569	conflict_rate_mean:        0.0035	deadline_miss_rate_mean:   0.5583
+ep_length_mean:           69.5677	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4494
+grad_norm:               4170257484.8000	loss:                    87910009693798.4062	q_taken_mean:            -673.1195	return_mean:             -15.5344
+return_std:               16.1546	stuck_frac_mean:           0.0016	switch_rate_mean:          3.0836	target_mean:             -139170.7960
+tasks_completed_mean:     28.6399	td_error_abs:            1112136.8864	test_avg_flow_time_censored_mean: 65.4723	test_completion_rate_mean:  0.5964
+test_conflict_rate_mean:   0.0038	test_deadline_miss_rate_mean:  0.6187	test_ep_length_mean:      67.8300	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4371	test_return_mean:        -19.7182	test_return_std:          13.6951	test_stuck_frac_mean:      0.0033
+test_switch_rate_mean:     3.5179	test_tasks_completed_mean: 26.2300	test_throughput_mean:      0.1312	throughput_mean:           0.1432
+
+[INFO 14:11:54] my_main Recent Stats | t_env:     554314 | Episode:     7960
+avg_flow_time_censored_mean: 57.7086	completion_rate_mean:      0.6702	conflict_rate_mean:        0.0034	deadline_miss_rate_mean:   0.5323
+ep_length_mean:           69.8743	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4473
+grad_norm:               5382735923.2000	loss:                    88576462789017.5938	q_taken_mean:            -950.2298	return_mean:              -6.4747
+return_std:               17.1417	stuck_frac_mean:           0.0017	switch_rate_mean:          2.8926	target_mean:             -140409.8922
+tasks_completed_mean:     29.1329	td_error_abs:            1121341.1992	test_avg_flow_time_censored_mean: 65.4723	test_completion_rate_mean:  0.5964
+test_conflict_rate_mean:   0.0038	test_deadline_miss_rate_mean:  0.6187	test_ep_length_mean:      67.8300	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4371	test_return_mean:        -19.7182	test_return_std:          13.6951	test_stuck_frac_mean:      0.0033
+test_switch_rate_mean:     3.5179	test_tasks_completed_mean: 26.2300	test_throughput_mean:      0.1312	throughput_mean:           0.1457
+
+[INFO 14:13:19] my_main t_env: 602439 / 1000000
+[INFO 14:13:19] my_main Estimated time left: 13 minutes, 3 seconds. Time passed: 20 minutes, 48 seconds
+[INFO 14:13:20] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/602439
+[INFO 14:13:23] my_main Recent Stats | t_env:     604463 | Episode:     8670
+avg_flow_time_censored_mean: 61.2962	completion_rate_mean:      0.6428	conflict_rate_mean:        0.0035	deadline_miss_rate_mean:   0.5701
+ep_length_mean:           69.0214	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4544
+grad_norm:               6419740211.2000	loss:                    89109979935539.2031	q_taken_mean:            -1258.8738	return_mean:              -1.1906
+return_std:               19.4815	stuck_frac_mean:           0.0016	switch_rate_mean:          3.1217	target_mean:             -141393.0912
+tasks_completed_mean:     27.7749	td_error_abs:            1129479.9856	test_avg_flow_time_censored_mean: 67.3873	test_completion_rate_mean:  0.5740
+test_conflict_rate_mean:   0.0035	test_deadline_miss_rate_mean:  0.6328	test_ep_length_mean:      68.0000	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4359	test_return_mean:        -21.3205	test_return_std:          17.2556	test_stuck_frac_mean:      0.0035
+test_switch_rate_mean:     3.5595	test_tasks_completed_mean: 25.7700	test_throughput_mean:      0.1288	throughput_mean:           0.1389
+
+[INFO 14:14:41] my_main Recent Stats | t_env:     654506 | Episode:     9430
+avg_flow_time_censored_mean: 62.4442	completion_rate_mean:      0.6357	conflict_rate_mean:        0.0034	deadline_miss_rate_mean:   0.5836
+ep_length_mean:           68.5819	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4551
+grad_norm:               7927906816.0000	loss:                    89180400621977.5938	q_taken_mean:            -1694.7624	return_mean:              -7.8315
+return_std:               18.6389	stuck_frac_mean:           0.0013	switch_rate_mean:          3.2079	target_mean:             -141885.6282
+tasks_completed_mean:     27.3955	td_error_abs:            1130909.1274	test_avg_flow_time_censored_mean: 67.3873	test_completion_rate_mean:  0.5740
+test_conflict_rate_mean:   0.0035	test_deadline_miss_rate_mean:  0.6328	test_ep_length_mean:      68.0000	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4359	test_return_mean:        -21.3205	test_return_std:          17.2556	test_stuck_frac_mean:      0.0035
+test_switch_rate_mean:     3.5595	test_tasks_completed_mean: 25.7700	test_throughput_mean:      0.1288	throughput_mean:           0.1370
+
+[INFO 14:15:53] my_main t_env: 702653 / 1000000
+[INFO 14:15:53] my_main Estimated time left: 7 minutes, 37 seconds. Time passed: 23 minutes, 22 seconds
+[INFO 14:15:55] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/702653
+[INFO 14:15:58] my_main Recent Stats | t_env:     704724 | Episode:    10160
+avg_flow_time_censored_mean: 58.7763	completion_rate_mean:      0.6662	conflict_rate_mean:        0.0034	deadline_miss_rate_mean:   0.5524
+ep_length_mean:           69.2818	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4529
+grad_norm:               9802765516.8000	loss:                    89880325940838.4062	q_taken_mean:            -2188.5765	return_mean:             -11.4868
+return_std:               18.2616	stuck_frac_mean:           0.0014	switch_rate_mean:          3.0375	target_mean:             -143368.0767
+tasks_completed_mean:     28.5611	td_error_abs:            1140808.2453	test_avg_flow_time_censored_mean: 68.8609	test_completion_rate_mean:  0.5698
+test_conflict_rate_mean:   0.0036	test_deadline_miss_rate_mean:  0.6610	test_ep_length_mean:      67.8500	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4387	test_return_mean:        -15.6637	test_return_std:          15.4974	test_stuck_frac_mean:      0.0009
+test_switch_rate_mean:     3.7180	test_tasks_completed_mean: 25.7000	test_throughput_mean:      0.1285	throughput_mean:           0.1428
+
+[INFO 14:17:00] my_main Recent Stats | t_env:     755356 | Episode:    10850
+avg_flow_time_censored_mean: 54.7211	completion_rate_mean:      0.6937	conflict_rate_mean:        0.0034	deadline_miss_rate_mean:   0.4952
+ep_length_mean:           69.9117	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4437
+grad_norm:               10825668505.6000	loss:                    88377882627276.7969	q_taken_mean:            -2704.8083	return_mean:              -1.7582
+return_std:               20.0146	stuck_frac_mean:           0.0016	switch_rate_mean:          2.6023	target_mean:             -141516.4164
+tasks_completed_mean:     29.6321	td_error_abs:            1122037.2718	test_avg_flow_time_censored_mean: 68.8609	test_completion_rate_mean:  0.5698
+test_conflict_rate_mean:   0.0036	test_deadline_miss_rate_mean:  0.6610	test_ep_length_mean:      67.8500	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4387	test_return_mean:        -15.6637	test_return_std:          15.4974	test_stuck_frac_mean:      0.0009
+test_switch_rate_mean:     3.7180	test_tasks_completed_mean: 25.7000	test_throughput_mean:      0.1285	throughput_mean:           0.1482
+
+[INFO 14:18:03] my_main t_env: 803183 / 1000000
+[INFO 14:18:03] my_main Estimated time left: 4 minutes, 14 seconds. Time passed: 25 minutes, 32 seconds
+[INFO 14:18:04] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/803183
+[INFO 14:18:09] my_main Recent Stats | t_env:     805668 | Episode:    11600
+avg_flow_time_censored_mean: 58.2671	completion_rate_mean:      0.6622	conflict_rate_mean:        0.0035	deadline_miss_rate_mean:   0.5352
+ep_length_mean:           69.1465	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4449
+grad_norm:               12793299660.8000	loss:                    87532381405184.0000	q_taken_mean:            -3250.8717	return_mean:              -2.7293
+return_std:               20.1016	stuck_frac_mean:           0.0014	switch_rate_mean:          2.8715	target_mean:             -140688.6537
+tasks_completed_mean:     28.3247	td_error_abs:            1111842.3912	test_avg_flow_time_censored_mean: 74.7674	test_completion_rate_mean:  0.5261
+test_conflict_rate_mean:   0.0036	test_deadline_miss_rate_mean:  0.7073	test_ep_length_mean:      65.1200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4485	test_return_mean:        -18.9644	test_return_std:          16.4845	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     3.9357	test_tasks_completed_mean: 22.7100	test_throughput_mean:      0.1135	throughput_mean:           0.1416
+
+[INFO 14:19:18] my_main Recent Stats | t_env:     855755 | Episode:    12340
+avg_flow_time_censored_mean: 61.0806	completion_rate_mean:      0.6413	conflict_rate_mean:        0.0036	deadline_miss_rate_mean:   0.5718
+ep_length_mean:           68.5571	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4527
+grad_norm:               14545432780.8000	loss:                    88872391068876.7969	q_taken_mean:            -3922.7646	return_mean:              -9.4427
+return_std:               17.9561	stuck_frac_mean:           0.0013	switch_rate_mean:          3.1139	target_mean:             -143313.8875
+tasks_completed_mean:     27.4906	td_error_abs:            1130220.0533	test_avg_flow_time_censored_mean: 74.7674	test_completion_rate_mean:  0.5261
+test_conflict_rate_mean:   0.0036	test_deadline_miss_rate_mean:  0.7073	test_ep_length_mean:      65.1200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4485	test_return_mean:        -18.9644	test_return_std:          16.4845	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     3.9357	test_tasks_completed_mean: 22.7100	test_throughput_mean:      0.1135	throughput_mean:           0.1375
+
+[INFO 14:20:19] my_main t_env: 903910 / 1000000
+[INFO 14:20:19] my_main Estimated time left: 2 minutes, 9 seconds. Time passed: 27 minutes, 48 seconds
+[INFO 14:20:20] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/vdn_seed0_None_2026-12-01 13:52:23.365414/903910
+[INFO 14:20:23] my_main Recent Stats | t_env:     906230 | Episode:    13050
+avg_flow_time_censored_mean: 58.2926	completion_rate_mean:      0.6635	conflict_rate_mean:        0.0035	deadline_miss_rate_mean:   0.5489
+ep_length_mean:           69.6062	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4485
+grad_norm:               17382006169.6000	loss:                    90550334128128.0000	q_taken_mean:            -4903.5933	return_mean:             -11.1848
+return_std:               17.3775	stuck_frac_mean:           0.0014	switch_rate_mean:          3.0034	target_mean:             -146941.9181
+tasks_completed_mean:     28.7294	td_error_abs:            1151830.3121	test_avg_flow_time_censored_mean: 64.2969	test_completion_rate_mean:  0.6086
+test_conflict_rate_mean:   0.0031	test_deadline_miss_rate_mean:  0.6044	test_ep_length_mean:      67.9700	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4346	test_return_mean:         -7.6923	test_return_std:          15.2758	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     3.3937	test_tasks_completed_mean: 26.4800	test_throughput_mean:      0.1324	throughput_mean:           0.1436
+
+[INFO 14:21:32] my_main Recent Stats | t_env:     956515 | Episode:    13780
+avg_flow_time_censored_mean: 58.5270	completion_rate_mean:      0.6610	conflict_rate_mean:        0.0036	deadline_miss_rate_mean:   0.5468
+ep_length_mean:           69.6245	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.4440
+grad_norm:               19425907302.4000	loss:                    87977318206668.7969	q_taken_mean:            -6067.0114	return_mean:              -8.9345
+return_std:               18.7347	stuck_frac_mean:           0.0015	switch_rate_mean:          2.9932	target_mean:             -143877.1564
+tasks_completed_mean:     28.7165	td_error_abs:            1120927.3648	test_avg_flow_time_censored_mean: 64.2969	test_completion_rate_mean:  0.6086
+test_conflict_rate_mean:   0.0031	test_deadline_miss_rate_mean:  0.6044	test_ep_length_mean:      67.9700	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.4346	test_return_mean:         -7.6923	test_return_std:          15.2758	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     3.3937	test_tasks_completed_mean: 26.4800	test_throughput_mean:      0.1324	throughput_mean:           0.1436
+
+[INFO 14:22:21] my_main Finished Training
+[DEBUG 14:22:23] my_main Finished after 0:30:00.
+[INFO 14:22:23] pymarl Completed after 0:30:00
+Exiting Main
+Stopping all threads
+Thread Thread-1 is alive! Is daemon: False
+Thread joined
+Exiting script
+[DEBUG 14:22:23] pymarl Stopping Heartbeat

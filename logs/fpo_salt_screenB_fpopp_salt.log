@@ -1,0 +1,25 @@
+[fpo] batch 1/1000 inter 4.48e+04 reach 0.002 ret -850.2 clip 0.000 vloss 242.34 |a| 0.82 1s
+[fpo] batch 50/1000 inter 2.24e+06 reach 0.022 ret -794.2 clip 0.000 vloss 72.48 |a| 0.83 37s
+[fpo] batch 100/1000 inter 4.48e+06 reach 0.071 ret -764.8 clip 0.000 vloss 38.46 |a| 0.82 75s
+[fpo] batch 150/1000 inter 6.72e+06 reach 0.134 ret -738.6 clip 0.000 vloss 45.90 |a| 0.82 115s
+[fpo] batch 200/1000 inter 8.96e+06 reach 0.132 ret -733.1 clip 0.000 vloss 45.32 |a| 0.87 154s
+[fpo] batch 250/1000 inter 1.12e+07 reach 0.125 ret -733.0 clip 0.003 vloss 44.02 |a| 0.96 194s
+[fpo] batch 300/1000 inter 1.34e+07 reach 0.076 ret -748.4 clip 0.014 vloss 45.39 |a| 1.08 232s
+[fpo] batch 350/1000 inter 1.57e+07 reach 0.096 ret -744.7 clip 0.015 vloss 44.23 |a| 1.19 269s
+[fpo] batch 400/1000 inter 1.79e+07 reach 0.069 ret -763.7 clip 0.017 vloss 43.04 |a| 1.24 307s
+[fpo] batch 450/1000 inter 2.02e+07 reach 0.089 ret -779.2 clip 0.011 vloss 39.58 |a| 1.24 345s
+[fpo] batch 500/1000 inter 2.24e+07 reach 0.045 ret -805.9 clip 0.019 vloss 35.51 |a| 1.27 383s
+[fpo] batch 550/1000 inter 2.46e+07 reach 0.051 ret -795.6 clip 0.003 vloss 39.43 |a| 1.45 421s
+[fpo] batch 600/1000 inter 2.69e+07 reach 0.038 ret -788.1 clip 0.003 vloss 41.45 |a| 1.67 458s
+[fpo] batch 650/1000 inter 2.91e+07 reach 0.067 ret -772.6 clip 0.001 vloss 42.21 |a| 1.87 497s
+[fpo] batch 700/1000 inter 3.14e+07 reach 0.058 ret -773.3 clip 0.003 vloss 42.04 |a| 1.98 536s
+[fpo] batch 750/1000 inter 3.36e+07 reach 0.083 ret -766.2 clip 0.003 vloss 43.12 |a| 2.09 582s
+[fpo] batch 800/1000 inter 3.58e+07 reach 0.065 ret -766.7 clip 0.004 vloss 44.17 |a| 2.16 619s
+[fpo] batch 850/1000 inter 3.81e+07 reach 0.058 ret -765.9 clip 0.002 vloss 44.82 |a| 2.26 656s
+[fpo] batch 900/1000 inter 4.03e+07 reach 0.058 ret -760.0 clip 0.013 vloss 46.63 |a| 2.38 694s
+[fpo] batch 950/1000 inter 4.26e+07 reach 0.071 ret -757.8 clip 0.000 vloss 45.72 |a| 2.46 731s
+[fpo] batch 1000/1000 inter 4.48e+07 reach 0.078 ret -753.2 clip 0.001 vloss 46.43 |a| 2.54 765s
+TRAIN_DONE 766s
+screenB_fpopp_salt decoupled val reach 0.180 travel 96.65
+screenB_fpopp_salt coupled val reach 0.181 travel 95.73
+VAL_DONE screenB_fpopp_salt

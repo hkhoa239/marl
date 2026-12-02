@@ -1,0 +1,8 @@
+# Local TeX tree with packages missing from the system TeX Live (babel-latin, fontawesome5, inconsolata).
+# Built by hand from CTAN archives; see README_benchmark.md.
+use File::Basename;
+my $here = dirname(__FILE__);
+$ENV{'TEXMFHOME'}   = "$here/texmf";
+$ENV{'TEXMFVAR'}    = "$here/texmf-var";
+$ENV{'TEXMFCONFIG'} = "$here/texmf-config";
+$pdf_mode = 1;

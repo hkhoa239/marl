@@ -1,0 +1,36 @@
+/mnt/data1/diffusion/rl/envs/main/bin/python /mnt/data1/diffusion/rl/scripts/run_salt_official.py --noise_mode global --p 0.25 --seed 1 --eval_seeds 50 --device cpu --outdir /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.25__s1 --sep_method ppo --sep_ppo_batches 5000 --sep_ppo_batch_eps 64 --no-mappo
+[sep] evaluation assignment cost: learned
+[device] neural methods will run on cpu
+[wandb] log cadence: sep_methods=['ppo'] (q:320 episodes, ddqn/ppo/a2c:5 batches) | mappo every 5 batches (320 episodes); mappo_modes=[]; ippo=off; happo=off;  qmix=off; vdn=off mfq=off mfq_local=off
+
+============================================================
+  SEPARATION[ppo] — global noise  (p=0.25)
+============================================================
+[SepPPO-global] batch  500/5000  episodes= 32000  mean_reward=-280.09  reach_rate=99.96%
+[SepPPO-global] batch 1000/5000  episodes= 64000  mean_reward=-271.98  reach_rate=100.00%
+[SepPPO-global] batch 1500/5000  episodes= 96000  mean_reward=-269.74  reach_rate=100.00%
+[SepPPO-global] batch 2000/5000  episodes=128000  mean_reward=-265.89  reach_rate=100.00%
+[SepPPO-global] batch 2500/5000  episodes=160000  mean_reward=-264.42  reach_rate=100.00%
+[SepPPO-global] batch 3000/5000  episodes=192000  mean_reward=-269.96  reach_rate=100.00%
+[SepPPO-global] batch 3500/5000  episodes=224000  mean_reward=-264.11  reach_rate=100.00%
+[SepPPO-global] batch 4000/5000  episodes=256000  mean_reward=-267.71  reach_rate=100.00%
+[SepPPO-global] batch 4500/5000  episodes=288000  mean_reward=-269.12  reach_rate=100.00%
+[SepPPO-global] batch 5000/5000  episodes=320000  mean_reward=-263.27  reach_rate=100.00%
+[sep-ppo] Saved policy to /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.25__s1/p0.25_20261201_174042/global/sep_policy_global.pt
+
+  Evaluating on 50 seeds (N=7 random targets each) …
+  Sep[ppo] → OT=0.7±3.2  reach=100.0%  cover=99.0%  t_incl=39.3±5.8  (1978.1s train)
+
+========================================================================================================
+  COMPARISON  (50-seed eval, N=7 agents, N=7 random targets per episode)
+========================================================================================================
+noise         algorithm                       OT↓      reach%↑      cover%↑      mean_t↓
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+global        Separation[ppo]             0.7±3.2        100±0         99±5     39.3±5.8
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Training efficiency:
+  global        Sep[ppo]: 224.0M interactions, 1978.1s
+
+All outputs saved to: /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.25__s1/p0.25_20261201_174042
+[salt-compat] shimmed kwargs: {"GoalConditionedTabularQ": ["+assign_goals_by_q (reconstructed)"], "MAPPOConfig": ["device", "early_stop_reach_window_batches"], "IPPOConfig": ["device"], "HAPPOConfig": ["device"], "QMIXConfig": ["device"], "VDNConfig": ["device"], "MFQConfig": ["device", "early_stop_reach_window_batches"], "MFQLocalConfig": ["device", "early_stop_reach_window_batches"]}

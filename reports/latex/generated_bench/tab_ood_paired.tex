@@ -1,0 +1,19 @@
+\begin{tabular}{@{}l cccc@{}}
+\toprule
+\textbf{Policy} & OOD noise & OOD map & OOD agents & OOD demand \\
+\midrule
+Random & +15.53 & +20.71 & +15.66 & +25.19 \\
+Greedy & +2.57 & +3.19 & +2.63 & +0.44 \\
+Token Passing (TP) & +3.81 & +6.15 & +7.31 & +0.20 \\
+TP with Task Swaps (TPTS) & +0.26 & +0.34 & +0.15 & +0.01 \\
+Hungarian (OT, re-solve) & -- & -- & -- & -- \\
+Sinkhorn OT & +0.50 & +0.46 & +0.34 & -0.05 \\
+Min-cost flow, unit (LifelongTA-style) & +0.43 & -0.07 & +0.20 & -0.01 \\
+Min-cost flow, traffic (LifelongTA-style) & +0.12 & -0.03 & -0.21 & -0.11 \\
+Congestion-aware Hungarian & +1.12 & +0.49 & n/r & +3.87 \\
+Local swap on $J_{\mathrm{cpl}}$ (2k) & +1.20 & +0.53 & n/r & +4.03 \\
+SALT-style learned cost (s0) & +0.06 & +0.00 & -0.01 & -0.54 \\
+EPyMARL MAPPO (s0) & +3.35 & +4.71 & n/a & +1.21 \\
+EPyMARL IPPO (s0) & +3.35 & +4.71 & n/a & +1.21 \\
+\bottomrule
+\end{tabular}

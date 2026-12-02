@@ -1,0 +1,34 @@
+{
+ "static": {
+  "map": "warehouse-16-tr0",
+  "inst": 0,
+  "median_gain": -13.470355798384691,
+  "gain": -13.460076045627378,
+  "hung": 328.75,
+  "sp": 284.5,
+  "waits_h": 43,
+  "waits_s": 36
+ },
+ "lifelong": {
+  "scenario": "sweep-00618",
+  "n": 24,
+  "p": 0.1,
+  "load": 1.0,
+  "median_gain": 20.73018396547809,
+  "gain": 22.972972972972983,
+  "deliv_h": 74,
+  "deliv_s": 91,
+  "waits_h": 1735,
+  "waits_s": 1098
+ },
+ "salt": {
+  "manhattan": {
+   "reached": 15,
+   "travel": 46.80952380952381
+  },
+  "sp": {
+   "reached": 21,
+   "travel": 28.285714285714285
+  }
+ }
+}

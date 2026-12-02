@@ -1,0 +1,28 @@
+/mnt/data1/diffusion/rl/envs/main/bin/python /mnt/data1/diffusion/rl/scripts/run_salt_official.py --noise_mode individual --p 0.1 --seed 0 --eval_seeds 50 --device cpu --outdir /mnt/data1/diffusion/rl/results/raw/salt/validate/saltppo_r1000__individual__p0.1__s0 --sep_method ppo --sep_ppo_batches 1000 --sep_ppo_batch_eps 64 --no-mappo
+[sep] evaluation assignment cost: learned
+[device] neural methods will run on cpu
+[wandb] log cadence: sep_methods=['ppo'] (q:320 episodes, ddqn/ppo/a2c:1 batches) | mappo every 5 batches (320 episodes); mappo_modes=[]; ippo=off; happo=off;  qmix=off; vdn=off mfq=off mfq_local=off
+
+============================================================
+  SEPARATION[ppo] — individual noise  (p=0.1)
+============================================================
+[SepPPO-individual] batch  500/1000  episodes= 32000  mean_reward=-212.44  reach_rate=100.00%
+[SepPPO-individual] batch 1000/1000  episodes= 64000  mean_reward=-205.61  reach_rate=100.00%
+[sep-ppo] Saved policy to /mnt/data1/diffusion/rl/results/raw/salt/validate/saltppo_r1000__individual__p0.1__s0/p0.1_20261201_122809/individual/sep_policy_individual.pt
+
+  Evaluating on 50 seeds (N=7 random targets each) …
+  Sep[ppo] → OT=0.3±1.2  reach=100.0%  cover=100.0%  t_incl=30.3±1.4  (460.1s train)
+
+========================================================================================================
+  COMPARISON  (50-seed eval, N=7 agents, N=7 random targets per episode)
+========================================================================================================
+noise         algorithm                       OT↓      reach%↑      cover%↑      mean_t↓
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+individual    Separation[ppo]             0.3±1.2        100±0        100±0     30.3±1.4
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Training efficiency:
+  individual    Sep[ppo]: 44.8M interactions, 460.1s
+
+All outputs saved to: /mnt/data1/diffusion/rl/results/raw/salt/validate/saltppo_r1000__individual__p0.1__s0/p0.1_20261201_122809
+[salt-compat] shimmed kwargs: {"GoalConditionedTabularQ": ["+assign_goals_by_q (reconstructed)"], "MAPPOConfig": ["device", "early_stop_reach_window_batches"], "IPPOConfig": ["device"], "HAPPOConfig": ["device"], "QMIXConfig": ["device"], "VDNConfig": ["device"], "MFQConfig": ["device", "early_stop_reach_window_batches"], "MFQLocalConfig": ["device", "early_stop_reach_window_batches"]}

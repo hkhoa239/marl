@@ -1,0 +1,98 @@
+[INFO 12:32:51] pymarl Running command 'my_main'
+[INFO 12:32:51] pymarl Started run with ID "1"
+[DEBUG 12:32:51] pymarl Starting Heartbeat
+[DEBUG 12:32:51] my_main Started
+[INFO 12:32:51] my_main Experiment Parameters:
+[INFO 12:32:51] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 10,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 10,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'cv_critic',
+    'entropy_coef': 0.001,
+    'env': 'tarware',
+    'env_args': {   'key': 'tarware-tiny-3agvs-2pickers-partialobs-v1',
+                    'pretrained_wrapper': None,
+                    'seed': 0,
+                    'time_limit': 500},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': '/mnt/data1/diffusion/rl/results/raw/epymarl',
+    'log_interval': 10000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'mappo',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 10000,
+    'save_model': False,
+    'save_model_interval': 50000,
+    'save_replay': False,
+    'seed': 0,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 20000,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 10000,
+    'test_nepisode': 10,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 12:32:54] my_main Beginning training for 20000 timesteps
+[INFO 12:33:00] my_main t_env: 5000 / 20000
+[INFO 12:33:00] my_main Estimated time left: 6 seconds. Time passed: 6 seconds
+[INFO 12:33:10] my_main Recent Stats | t_env:      10000 | Episode:       20
+advantage_mean:            0.0265	agent_grad_norm:           0.1448	clashes_mean:             67.4000	critic_grad_norm:          2.1186
+critic_loss:               4.3272	deliveries_mean:          14.8000	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0368	pi_max:                    0.4443	pick_rate_mean:           21.3120	q_taken_mean:             -0.2245
+return_mean:              15.4900	return_std:                1.8146	stucks_mean:               7.3000	target_mean:              -0.1981
+td_error_abs:              1.3960	test_clashes_mean:        68.4000	test_deliveries_mean:     14.6000	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      21.0240	test_return_mean:         15.1500	test_return_std:           1.5769
+test_stucks_mean:          7.6000	
+[INFO 12:33:16] my_main t_env: 15000 / 20000
+[INFO 12:33:16] my_main Estimated time left: 8 seconds. Time passed: 22 seconds
+[INFO 12:33:25] my_main Recent Stats | t_env:      20000 | Episode:       40
+advantage_mean:            0.0110	agent_grad_norm:           0.1241	clashes_mean:             73.3500	critic_grad_norm:          1.8745
+critic_loss:               4.1952	deliveries_mean:          14.3250	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0186	pi_max:                    0.4569	pick_rate_mean:           20.6280	q_taken_mean:             -0.2327
+return_mean:              14.9500	return_std:                1.6334	stucks_mean:               7.9750	target_mean:              -0.2217
+td_error_abs:              1.3738	test_clashes_mean:        69.6000	test_deliveries_mean:     14.5500	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      20.9520	test_return_mean:         15.0600	test_return_std:           1.9704
+test_stucks_mean:          8.4500	
+[INFO 12:33:33] my_main t_env: 25000 / 20000
+[INFO 12:33:33] my_main Estimated time left: -. Time passed: 39 seconds
+[INFO 12:33:36] my_main Finished Training
+[DEBUG 12:33:37] my_main Finished after 0:00:46.
+[INFO 12:33:37] pymarl Completed after 0:00:46

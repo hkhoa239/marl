@@ -1,0 +1,12 @@
+warehouseSmall n=200 greedy: finished=3504 timeouts=0 wall=925s
+warehouseSmall n=200 flow_unit: finished=3650 timeouts=0 wall=925s
+warehouseSmall n=200 flow_traffic: finished=3652 timeouts=0 wall=925s
+warehouseSmall n=200 flow_avgwait: finished=3596 timeouts=0 wall=925s
+warehouseSmall n=400 greedy: finished=5583 timeouts=0 wall=918s
+warehouseSmall n=400 flow_unit: finished=5709 timeouts=0 wall=918s
+warehouseSmall n=400 flow_traffic: finished=5819 timeouts=0 wall=918s
+warehouseSmall n=400 flow_avgwait: finished=5612 timeouts=0 wall=918s
+warehouseSmall n=600 greedy: finished=5561 timeouts=0 wall=917s
+warehouseSmall n=600 flow_unit: finished=5818 timeouts=0 wall=917s
+warehouseSmall n=600 flow_traffic: finished=6090 timeouts=0 wall=917s
+warehouseSmall n=600 flow_avgwait: finished=5673 timeouts=0 wall=917s

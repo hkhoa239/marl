@@ -1,0 +1,258 @@
+{
+  "clashes_mean": [
+    62.6,
+    58.2,
+    80.85
+  ],
+  "clashes_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "deliveries_mean": [
+    15.8,
+    15.0,
+    13.65
+  ],
+  "deliveries_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "ep_length_mean": [
+    500.0,
+    500.0,
+    500.0
+  ],
+  "ep_length_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "episode": [
+    20,
+    40
+  ],
+  "episode_T": [
+    10000,
+    20000
+  ],
+  "episode_limit_mean": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "episode_limit_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "epsilon": [
+    1.0,
+    0.81,
+    0.6200000000000001
+  ],
+  "epsilon_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "grad_norm": [
+    2653.40185546875
+  ],
+  "grad_norm_T": [
+    20000
+  ],
+  "loss": [
+    55.800254821777344
+  ],
+  "loss_T": [
+    20000
+  ],
+  "pick_rate_mean": [
+    22.751999999999995,
+    21.60000000000001,
+    19.656000000000002
+  ],
+  "pick_rate_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "q_taken_mean": [
+    1.72531765625
+  ],
+  "q_taken_mean_T": [
+    20000
+  ],
+  "return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 16.72999999999987
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 15.809999999999878
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 14.23999999999987
+    }
+  ],
+  "return_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 1.8767258723638836
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.2964973328963736
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 3.8248398659290044
+    }
+  ],
+  "return_std_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "stucks_mean": [
+    7.3,
+    6.75,
+    7.15
+  ],
+  "stucks_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "target_mean": [
+    2.8675028125
+  ],
+  "target_mean_T": [
+    20000
+  ],
+  "td_error_abs": [
+    5.88626796875
+  ],
+  "td_error_abs_T": [
+    20000
+  ],
+  "test_clashes_mean": [
+    33.3,
+    36.1,
+    22.7
+  ],
+  "test_clashes_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "test_deliveries_mean": [
+    1.8,
+    2.1,
+    0.8
+  ],
+  "test_deliveries_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "test_ep_length_mean": [
+    500.0,
+    500.0,
+    500.0
+  ],
+  "test_ep_length_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "test_episode_limit_mean": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "test_episode_limit_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "test_pick_rate_mean": [
+    2.592,
+    3.024,
+    1.152
+  ],
+  "test_pick_rate_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "test_return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": -0.3699999999999754
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.524647157997606e-14
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": -1.5599999999999814
+    }
+  ],
+  "test_return_mean_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "test_return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.113314931570784
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 1.0853570840972298
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.8674099376880513
+    }
+  ],
+  "test_return_std_T": [
+    5000,
+    15000,
+    25000
+  ],
+  "test_stucks_mean": [
+    2.9,
+    3.5,
+    2.0
+  ],
+  "test_stucks_mean_T": [
+    5000,
+    15000,
+    25000
+  ]
+}

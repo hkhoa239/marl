@@ -1,0 +1,38 @@
+# rebuilt by scripts/install.sh
+envs/
+external/
+third_party/
+third_party_src/
+build/
+papers/
+# python / tools
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+# LaTeX build artifacts (PDFs are kept)
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz
+*.nav
+*.snm
+*.toc
+*.vrb
+reports/**/*.log
+slides/*.log
+reports/icml/build*.log
+reports/icml/bib.log
+# large raw data: travels as transfer/data_bundle.tar (scripts/make_transfer_bundle.sh)
+results/raw/salt/**/*_metrics.json
+results/raw/salt/**/eval_trajectories*.json
+results/raw/salt/**/*.npy
+results/raw/salt/**/*.png
+results/raw/epymarl/**/*.th
+datasets/trajectories/
+datasets/maps/movingai/*.zip
+transfer/
+releases/*.tar.gz

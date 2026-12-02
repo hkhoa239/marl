@@ -1,0 +1,11 @@
+[learned-cost] 500/5000 alpha=0.204 eps=0.316
+[learned-cost] 1000/5000 alpha=0.158 eps=0.199
+[learned-cost] 1500/5000 alpha=0.112 eps=0.126
+[learned-cost] 2000/5000 alpha=0.066 eps=0.079
+[learned-cost] 2500/5000 alpha=0.020 eps=0.050
+[learned-cost] 3000/5000 alpha=0.020 eps=0.050
+[learned-cost] 3500/5000 alpha=0.020 eps=0.050
+[learned-cost] 4000/5000 alpha=0.020 eps=0.050
+[learned-cost] 4500/5000 alpha=0.020 eps=0.050
+[learned-cost] 5000/5000 alpha=0.020 eps=0.050
+saved /mnt/data1/diffusion/rl/checkpoints/learned_cost/lc_s2.pkl 208s

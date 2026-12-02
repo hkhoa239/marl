@@ -1,0 +1,29 @@
+/mnt/data1/diffusion/rl/envs/main/bin/python /mnt/data1/diffusion/rl/scripts/run_salt_official.py --noise_mode global --p 0 --seed 1 --eval_seeds 50 --device cpu --outdir /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0__s1 --sep_method q --sep_episodes 320000 --no-mappo
+[sep] evaluation assignment cost: learned
+[device] neural methods will run on cpu
+[wandb] log cadence: sep_methods=['q'] (q:320 episodes, ddqn/ppo/a2c:5 batches) | mappo every 5 batches (320 episodes); mappo_modes=[]; ippo=off; happo=off;  qmix=off; vdn=off mfq=off mfq_local=off
+
+============================================================
+  SEPARATION[q] — global noise  (p=0.0)
+============================================================
+[train] ep 100000/320000  eps=0.119  mean_reward=-206.003  mean_cost=206.003  reached=7/7
+[train] ep 200000/320000  eps=0.050  mean_reward=-188.472  mean_cost=188.472  reached=7/7
+[train] ep 300000/320000  eps=0.050  mean_reward=-187.762  mean_cost=187.762  reached=7/7
+[sep] Saved Q to /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0__s1/p0.0_20261201_160839/global/Q_sep_global.npy
+
+  Evaluating on 50 seeds (N=7 random targets each) …
+  Sep[q] → OT=0.3±1.3  reach=99.7%  cover=100.0%  t_incl=26.5±1.8  (911.8s train)
+
+========================================================================================================
+  COMPARISON  (50-seed eval, N=7 agents, N=7 random targets per episode)
+========================================================================================================
+noise         algorithm                       OT↓      reach%↑      cover%↑      mean_t↓
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+global        Separation[q]               0.3±1.3        100±2        100±0     26.3±1.1
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Training efficiency:
+  global        Sep[q]: 224.0M interactions, 911.8s
+
+All outputs saved to: /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0__s1/p0.0_20261201_160839
+[salt-compat] shimmed kwargs: {"GoalConditionedTabularQ": ["+assign_goals_by_q (reconstructed)"], "MAPPOConfig": ["device", "early_stop_reach_window_batches"], "IPPOConfig": ["device"], "HAPPOConfig": ["device"], "QMIXConfig": ["device"], "VDNConfig": ["device"], "MFQConfig": ["device", "early_stop_reach_window_batches"], "MFQLocalConfig": ["device", "early_stop_reach_window_batches"]}

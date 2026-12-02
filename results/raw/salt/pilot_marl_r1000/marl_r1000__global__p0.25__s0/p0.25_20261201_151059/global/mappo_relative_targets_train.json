@@ -1,0 +1,7042 @@
+{
+  "algorithm": "MAPPO",
+  "episodes": 64000,
+  "n_agents": 7,
+  "n_targets": 7,
+  "noise_kind": "global",
+  "p": 0.25,
+  "mappo_config": {
+    "gamma": 0.98,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "ppo_epochs": 4,
+    "entropy_coef": 0.01,
+    "entropy_coef_end": 0.001,
+    "max_grad_norm": 0.5,
+    "hidden_size": 64,
+    "lr_actor": 0.0003,
+    "lr_critic": 0.001,
+    "batch_episodes": 64,
+    "n_batches": 1000,
+    "obs_mode": "relative_targets",
+    "minibatch_size_actor": 4096,
+    "minibatch_size_critic": 1024,
+    "early_stop_patience_batches": 0,
+    "early_stop_min_rel_policy_update": 0.0,
+    "early_stop_plateau_window_batches": 0,
+    "early_stop_max_delta_reach_rate": 0.0,
+    "early_stop_max_delta_mean_reward": 0.0,
+    "early_stop_reach_target": 0.0
+  },
+  "obs_mode": "relative_targets",
+  "env_interactions": 44800000,
+  "mean_reward_last10": -413.68125,
+  "entropy_coef_start": 0.01,
+  "entropy_coef_end": 0.001,
+  "planned_batches": 1000,
+  "executed_batches": 1000,
+  "early_stopped": false,
+  "early_stop_reason": "",
+  "train_curve": [
+    {
+      "batch": 1.0,
+      "episodes": 64.0,
+      "env_interactions": 44800.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.03665950155022413
+    },
+    {
+      "batch": 2.0,
+      "episodes": 128.0,
+      "env_interactions": 89600.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.029338457560919688
+    },
+    {
+      "batch": 3.0,
+      "episodes": 192.0,
+      "env_interactions": 134400.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.023372811120207806
+    },
+    {
+      "batch": 4.0,
+      "episodes": 256.0,
+      "env_interactions": 179200.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.0270217382994915
+    },
+    {
+      "batch": 5.0,
+      "episodes": 320.0,
+      "env_interactions": 224000.0,
+      "reach_rate": 0.002232142857142857,
+      "rel_policy_update": 0.023968555818387232
+    },
+    {
+      "batch": 6.0,
+      "episodes": 384.0,
+      "env_interactions": 268800.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.026169158534215108
+    },
+    {
+      "batch": 7.0,
+      "episodes": 448.0,
+      "env_interactions": 313600.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.026386934471338455
+    },
+    {
+      "batch": 8.0,
+      "episodes": 512.0,
+      "env_interactions": 358400.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.03253908125011428
+    },
+    {
+      "batch": 9.0,
+      "episodes": 576.0,
+      "env_interactions": 403200.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.022263622669292125
+    },
+    {
+      "batch": 10.0,
+      "episodes": 640.0,
+      "env_interactions": 448000.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.031797009551478225
+    },
+    {
+      "batch": 11.0,
+      "episodes": 704.0,
+      "env_interactions": 492800.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.02522091732502706
+    },
+    {
+      "batch": 12.0,
+      "episodes": 768.0,
+      "env_interactions": 537600.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.02671472859226669
+    },
+    {
+      "batch": 13.0,
+      "episodes": 832.0,
+      "env_interactions": 582400.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.028282973355311786
+    },
+    {
+      "batch": 14.0,
+      "episodes": 896.0,
+      "env_interactions": 627200.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.02990497236006474
+    },
+    {
+      "batch": 15.0,
+      "episodes": 960.0,
+      "env_interactions": 672000.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.032081257472393605
+    },
+    {
+      "batch": 16.0,
+      "episodes": 1024.0,
+      "env_interactions": 716800.0,
+      "reach_rate": 0.002232142857142857,
+      "rel_policy_update": 0.028609602738680295
+    },
+    {
+      "batch": 17.0,
+      "episodes": 1088.0,
+      "env_interactions": 761600.0,
+      "reach_rate": 0.013392857142857142,
+      "rel_policy_update": 0.03063057764544586
+    },
+    {
+      "batch": 18.0,
+      "episodes": 1152.0,
+      "env_interactions": 806400.0,
+      "reach_rate": 0.03794642857142857,
+      "rel_policy_update": 0.034058523795887446
+    },
+    {
+      "batch": 19.0,
+      "episodes": 1216.0,
+      "env_interactions": 851200.0,
+      "reach_rate": 0.10267857142857142,
+      "rel_policy_update": 0.033740501190074934
+    },
+    {
+      "batch": 20.0,
+      "episodes": 1280.0,
+      "env_interactions": 896000.0,
+      "reach_rate": 0.21651785714285715,
+      "rel_policy_update": 0.028106976357028746
+    },
+    {
+      "batch": 21.0,
+      "episodes": 1344.0,
+      "env_interactions": 940800.0,
+      "reach_rate": 0.16294642857142858,
+      "rel_policy_update": 0.0254235118246907
+    },
+    {
+      "batch": 22.0,
+      "episodes": 1408.0,
+      "env_interactions": 985600.0,
+      "reach_rate": 0.09598214285714286,
+      "rel_policy_update": 0.025657039940691653
+    },
+    {
+      "batch": 23.0,
+      "episodes": 1472.0,
+      "env_interactions": 1030400.0,
+      "reach_rate": 0.18303571428571427,
+      "rel_policy_update": 0.023381274567780986
+    },
+    {
+      "batch": 24.0,
+      "episodes": 1536.0,
+      "env_interactions": 1075200.0,
+      "reach_rate": 0.2700892857142857,
+      "rel_policy_update": 0.02831369963672408
+    },
+    {
+      "batch": 25.0,
+      "episodes": 1600.0,
+      "env_interactions": 1120000.0,
+      "reach_rate": 0.18973214285714285,
+      "rel_policy_update": 0.025213343337560607
+    },
+    {
+      "batch": 26.0,
+      "episodes": 1664.0,
+      "env_interactions": 1164800.0,
+      "reach_rate": 0.28348214285714285,
+      "rel_policy_update": 0.029289506713488435
+    },
+    {
+      "batch": 27.0,
+      "episodes": 1728.0,
+      "env_interactions": 1209600.0,
+      "reach_rate": 0.28125,
+      "rel_policy_update": 0.03015478780400801
+    },
+    {
+      "batch": 28.0,
+      "episodes": 1792.0,
+      "env_interactions": 1254400.0,
+      "reach_rate": 0.34598214285714285,
+      "rel_policy_update": 0.025077089922625365
+    },
+    {
+      "batch": 29.0,
+      "episodes": 1856.0,
+      "env_interactions": 1299200.0,
+      "reach_rate": 0.44642857142857145,
+      "rel_policy_update": 0.036033136993082575
+    },
+    {
+      "batch": 30.0,
+      "episodes": 1920.0,
+      "env_interactions": 1344000.0,
+      "reach_rate": 0.48660714285714285,
+      "rel_policy_update": 0.02702005847706856
+    },
+    {
+      "batch": 31.0,
+      "episodes": 1984.0,
+      "env_interactions": 1388800.0,
+      "reach_rate": 0.42857142857142855,
+      "rel_policy_update": 0.02741868348521857
+    },
+    {
+      "batch": 32.0,
+      "episodes": 2048.0,
+      "env_interactions": 1433600.0,
+      "reach_rate": 0.3705357142857143,
+      "rel_policy_update": 0.029308923261130305
+    },
+    {
+      "batch": 33.0,
+      "episodes": 2112.0,
+      "env_interactions": 1478400.0,
+      "reach_rate": 0.4375,
+      "rel_policy_update": 0.026126565462682716
+    },
+    {
+      "batch": 34.0,
+      "episodes": 2176.0,
+      "env_interactions": 1523200.0,
+      "reach_rate": 0.2924107142857143,
+      "rel_policy_update": 0.02740189153300877
+    },
+    {
+      "batch": 35.0,
+      "episodes": 2240.0,
+      "env_interactions": 1568000.0,
+      "reach_rate": 0.22991071428571427,
+      "rel_policy_update": 0.028810056421772045
+    },
+    {
+      "batch": 36.0,
+      "episodes": 2304.0,
+      "env_interactions": 1612800.0,
+      "reach_rate": 0.36607142857142855,
+      "rel_policy_update": 0.028328466469643234
+    },
+    {
+      "batch": 37.0,
+      "episodes": 2368.0,
+      "env_interactions": 1657600.0,
+      "reach_rate": 0.36160714285714285,
+      "rel_policy_update": 0.02542325556834573
+    },
+    {
+      "batch": 38.0,
+      "episodes": 2432.0,
+      "env_interactions": 1702400.0,
+      "reach_rate": 0.29464285714285715,
+      "rel_policy_update": 0.02766938489076832
+    },
+    {
+      "batch": 39.0,
+      "episodes": 2496.0,
+      "env_interactions": 1747200.0,
+      "reach_rate": 0.20089285714285715,
+      "rel_policy_update": 0.024555024757505813
+    },
+    {
+      "batch": 40.0,
+      "episodes": 2560.0,
+      "env_interactions": 1792000.0,
+      "reach_rate": 0.11607142857142858,
+      "rel_policy_update": 0.029533937229684525
+    },
+    {
+      "batch": 41.0,
+      "episodes": 2624.0,
+      "env_interactions": 1836800.0,
+      "reach_rate": 0.18080357142857142,
+      "rel_policy_update": 0.025508807473955376
+    },
+    {
+      "batch": 42.0,
+      "episodes": 2688.0,
+      "env_interactions": 1881600.0,
+      "reach_rate": 0.08928571428571429,
+      "rel_policy_update": 0.02264005265139072
+    },
+    {
+      "batch": 43.0,
+      "episodes": 2752.0,
+      "env_interactions": 1926400.0,
+      "reach_rate": 0.10044642857142858,
+      "rel_policy_update": 0.024916502945104554
+    },
+    {
+      "batch": 44.0,
+      "episodes": 2816.0,
+      "env_interactions": 1971200.0,
+      "reach_rate": 0.07589285714285714,
+      "rel_policy_update": 0.027602933849224773
+    },
+    {
+      "batch": 45.0,
+      "episodes": 2880.0,
+      "env_interactions": 2016000.0,
+      "reach_rate": 0.09821428571428571,
+      "rel_policy_update": 0.022396237970895686
+    },
+    {
+      "batch": 46.0,
+      "episodes": 2944.0,
+      "env_interactions": 2060800.0,
+      "reach_rate": 0.21205357142857142,
+      "rel_policy_update": 0.022146132029798996
+    },
+    {
+      "batch": 47.0,
+      "episodes": 3008.0,
+      "env_interactions": 2105600.0,
+      "reach_rate": 0.28125,
+      "rel_policy_update": 0.02339326249095762
+    },
+    {
+      "batch": 48.0,
+      "episodes": 3072.0,
+      "env_interactions": 2150400.0,
+      "reach_rate": 0.18526785714285715,
+      "rel_policy_update": 0.02713482459990416
+    },
+    {
+      "batch": 49.0,
+      "episodes": 3136.0,
+      "env_interactions": 2195200.0,
+      "reach_rate": 0.140625,
+      "rel_policy_update": 0.029252584190628726
+    },
+    {
+      "batch": 50.0,
+      "episodes": 3200.0,
+      "env_interactions": 2240000.0,
+      "reach_rate": 0.08258928571428571,
+      "rel_policy_update": 0.034573483681053854
+    },
+    {
+      "batch": 51.0,
+      "episodes": 3264.0,
+      "env_interactions": 2284800.0,
+      "reach_rate": 0.13392857142857142,
+      "rel_policy_update": 0.023073772543325762
+    },
+    {
+      "batch": 52.0,
+      "episodes": 3328.0,
+      "env_interactions": 2329600.0,
+      "reach_rate": 0.28794642857142855,
+      "rel_policy_update": 0.026261350330339057
+    },
+    {
+      "batch": 53.0,
+      "episodes": 3392.0,
+      "env_interactions": 2374400.0,
+      "reach_rate": 0.27901785714285715,
+      "rel_policy_update": 0.023534513209111593
+    },
+    {
+      "batch": 54.0,
+      "episodes": 3456.0,
+      "env_interactions": 2419200.0,
+      "reach_rate": 0.2544642857142857,
+      "rel_policy_update": 0.0301574144598349
+    },
+    {
+      "batch": 55.0,
+      "episodes": 3520.0,
+      "env_interactions": 2464000.0,
+      "reach_rate": 0.16294642857142858,
+      "rel_policy_update": 0.029188323458493936
+    },
+    {
+      "batch": 56.0,
+      "episodes": 3584.0,
+      "env_interactions": 2508800.0,
+      "reach_rate": 0.18526785714285715,
+      "rel_policy_update": 0.02960820853653925
+    },
+    {
+      "batch": 57.0,
+      "episodes": 3648.0,
+      "env_interactions": 2553600.0,
+      "reach_rate": 0.14285714285714285,
+      "rel_policy_update": 0.027482308096682603
+    },
+    {
+      "batch": 58.0,
+      "episodes": 3712.0,
+      "env_interactions": 2598400.0,
+      "reach_rate": 0.09151785714285714,
+      "rel_policy_update": 0.028337520534494145
+    },
+    {
+      "batch": 59.0,
+      "episodes": 3776.0,
+      "env_interactions": 2643200.0,
+      "reach_rate": 0.16071428571428573,
+      "rel_policy_update": 0.025878469510379934
+    },
+    {
+      "batch": 60.0,
+      "episodes": 3840.0,
+      "env_interactions": 2688000.0,
+      "reach_rate": 0.07142857142857142,
+      "rel_policy_update": 0.025412272781595132
+    },
+    {
+      "batch": 61.0,
+      "episodes": 3904.0,
+      "env_interactions": 2732800.0,
+      "reach_rate": 0.08258928571428571,
+      "rel_policy_update": 0.025427937727253803
+    },
+    {
+      "batch": 62.0,
+      "episodes": 3968.0,
+      "env_interactions": 2777600.0,
+      "reach_rate": 0.12723214285714285,
+      "rel_policy_update": 0.024818017451754704
+    },
+    {
+      "batch": 63.0,
+      "episodes": 4032.0,
+      "env_interactions": 2822400.0,
+      "reach_rate": 0.11607142857142858,
+      "rel_policy_update": 0.03077315910016451
+    },
+    {
+      "batch": 64.0,
+      "episodes": 4096.0,
+      "env_interactions": 2867200.0,
+      "reach_rate": 0.16964285714285715,
+      "rel_policy_update": 0.028857932800965325
+    },
+    {
+      "batch": 65.0,
+      "episodes": 4160.0,
+      "env_interactions": 2912000.0,
+      "reach_rate": 0.27901785714285715,
+      "rel_policy_update": 0.02596396826293452
+    },
+    {
+      "batch": 66.0,
+      "episodes": 4224.0,
+      "env_interactions": 2956800.0,
+      "reach_rate": 0.27232142857142855,
+      "rel_policy_update": 0.031416064502755435
+    },
+    {
+      "batch": 67.0,
+      "episodes": 4288.0,
+      "env_interactions": 3001600.0,
+      "reach_rate": 0.2767857142857143,
+      "rel_policy_update": 0.02348926622477275
+    },
+    {
+      "batch": 68.0,
+      "episodes": 4352.0,
+      "env_interactions": 3046400.0,
+      "reach_rate": 0.29910714285714285,
+      "rel_policy_update": 0.02551618402762128
+    },
+    {
+      "batch": 69.0,
+      "episodes": 4416.0,
+      "env_interactions": 3091200.0,
+      "reach_rate": 0.30580357142857145,
+      "rel_policy_update": 0.02263990615568404
+    },
+    {
+      "batch": 70.0,
+      "episodes": 4480.0,
+      "env_interactions": 3136000.0,
+      "reach_rate": 0.1875,
+      "rel_policy_update": 0.028544836058362714
+    },
+    {
+      "batch": 71.0,
+      "episodes": 4544.0,
+      "env_interactions": 3180800.0,
+      "reach_rate": 0.22991071428571427,
+      "rel_policy_update": 0.024433294913773447
+    },
+    {
+      "batch": 72.0,
+      "episodes": 4608.0,
+      "env_interactions": 3225600.0,
+      "reach_rate": 0.12053571428571429,
+      "rel_policy_update": 0.03091441257875469
+    },
+    {
+      "batch": 73.0,
+      "episodes": 4672.0,
+      "env_interactions": 3270400.0,
+      "reach_rate": 0.18080357142857142,
+      "rel_policy_update": 0.0297758124264843
+    },
+    {
+      "batch": 74.0,
+      "episodes": 4736.0,
+      "env_interactions": 3315200.0,
+      "reach_rate": 0.296875,
+      "rel_policy_update": 0.02527236411117924
+    },
+    {
+      "batch": 75.0,
+      "episodes": 4800.0,
+      "env_interactions": 3360000.0,
+      "reach_rate": 0.28125,
+      "rel_policy_update": 0.028579988535318915
+    },
+    {
+      "batch": 76.0,
+      "episodes": 4864.0,
+      "env_interactions": 3404800.0,
+      "reach_rate": 0.16964285714285715,
+      "rel_policy_update": 0.02801146508417255
+    },
+    {
+      "batch": 77.0,
+      "episodes": 4928.0,
+      "env_interactions": 3449600.0,
+      "reach_rate": 0.22544642857142858,
+      "rel_policy_update": 0.02447066227036884
+    },
+    {
+      "batch": 78.0,
+      "episodes": 4992.0,
+      "env_interactions": 3494400.0,
+      "reach_rate": 0.19642857142857142,
+      "rel_policy_update": 0.025019492847463572
+    },
+    {
+      "batch": 79.0,
+      "episodes": 5056.0,
+      "env_interactions": 3539200.0,
+      "reach_rate": 0.2700892857142857,
+      "rel_policy_update": 0.022426778094960357
+    },
+    {
+      "batch": 80.0,
+      "episodes": 5120.0,
+      "env_interactions": 3584000.0,
+      "reach_rate": 0.171875,
+      "rel_policy_update": 0.030423702708334624
+    },
+    {
+      "batch": 81.0,
+      "episodes": 5184.0,
+      "env_interactions": 3628800.0,
+      "reach_rate": 0.13169642857142858,
+      "rel_policy_update": 0.031108735801994258
+    },
+    {
+      "batch": 82.0,
+      "episodes": 5248.0,
+      "env_interactions": 3673600.0,
+      "reach_rate": 0.16071428571428573,
+      "rel_policy_update": 0.023748264924881354
+    },
+    {
+      "batch": 83.0,
+      "episodes": 5312.0,
+      "env_interactions": 3718400.0,
+      "reach_rate": 0.15625,
+      "rel_policy_update": 0.025488847199540875
+    },
+    {
+      "batch": 84.0,
+      "episodes": 5376.0,
+      "env_interactions": 3763200.0,
+      "reach_rate": 0.12723214285714285,
+      "rel_policy_update": 0.028715036973630086
+    },
+    {
+      "batch": 85.0,
+      "episodes": 5440.0,
+      "env_interactions": 3808000.0,
+      "reach_rate": 0.10491071428571429,
+      "rel_policy_update": 0.02525138637640307
+    },
+    {
+      "batch": 86.0,
+      "episodes": 5504.0,
+      "env_interactions": 3852800.0,
+      "reach_rate": 0.15401785714285715,
+      "rel_policy_update": 0.026234735743939735
+    },
+    {
+      "batch": 87.0,
+      "episodes": 5568.0,
+      "env_interactions": 3897600.0,
+      "reach_rate": 0.09151785714285714,
+      "rel_policy_update": 0.024588682815774983
+    },
+    {
+      "batch": 88.0,
+      "episodes": 5632.0,
+      "env_interactions": 3942400.0,
+      "reach_rate": 0.18080357142857142,
+      "rel_policy_update": 0.024167363312797653
+    },
+    {
+      "batch": 89.0,
+      "episodes": 5696.0,
+      "env_interactions": 3987200.0,
+      "reach_rate": 0.09821428571428571,
+      "rel_policy_update": 0.029751032340577296
+    },
+    {
+      "batch": 90.0,
+      "episodes": 5760.0,
+      "env_interactions": 4032000.0,
+      "reach_rate": 0.10267857142857142,
+      "rel_policy_update": 0.02511254040855993
+    },
+    {
+      "batch": 91.0,
+      "episodes": 5824.0,
+      "env_interactions": 4076800.0,
+      "reach_rate": 0.18526785714285715,
+      "rel_policy_update": 0.020637707364392417
+    },
+    {
+      "batch": 92.0,
+      "episodes": 5888.0,
+      "env_interactions": 4121600.0,
+      "reach_rate": 0.13616071428571427,
+      "rel_policy_update": 0.024840895049286237
+    },
+    {
+      "batch": 93.0,
+      "episodes": 5952.0,
+      "env_interactions": 4166400.0,
+      "reach_rate": 0.07142857142857142,
+      "rel_policy_update": 0.026278192290722095
+    },
+    {
+      "batch": 94.0,
+      "episodes": 6016.0,
+      "env_interactions": 4211200.0,
+      "reach_rate": 0.09151785714285714,
+      "rel_policy_update": 0.028375806749101003
+    },
+    {
+      "batch": 95.0,
+      "episodes": 6080.0,
+      "env_interactions": 4256000.0,
+      "reach_rate": 0.07589285714285714,
+      "rel_policy_update": 0.029269737873982626
+    },
+    {
+      "batch": 96.0,
+      "episodes": 6144.0,
+      "env_interactions": 4300800.0,
+      "reach_rate": 0.06919642857142858,
+      "rel_policy_update": 0.028583828525044118
+    },
+    {
+      "batch": 97.0,
+      "episodes": 6208.0,
+      "env_interactions": 4345600.0,
+      "reach_rate": 0.07142857142857142,
+      "rel_policy_update": 0.025552857960347845
+    },
+    {
+      "batch": 98.0,
+      "episodes": 6272.0,
+      "env_interactions": 4390400.0,
+      "reach_rate": 0.10714285714285714,
+      "rel_policy_update": 0.029112729902714036
+    },
+    {
+      "batch": 99.0,
+      "episodes": 6336.0,
+      "env_interactions": 4435200.0,
+      "reach_rate": 0.15848214285714285,
+      "rel_policy_update": 0.027249839224070788
+    },
+    {
+      "batch": 100.0,
+      "episodes": 6400.0,
+      "env_interactions": 4480000.0,
+      "reach_rate": 0.21651785714285715,
+      "rel_policy_update": 0.023726804051990846
+    },
+    {
+      "batch": 101.0,
+      "episodes": 6464.0,
+      "env_interactions": 4524800.0,
+      "reach_rate": 0.234375,
+      "rel_policy_update": 0.02346557347600066
+    },
+    {
+      "batch": 102.0,
+      "episodes": 6528.0,
+      "env_interactions": 4569600.0,
+      "reach_rate": 0.171875,
+      "rel_policy_update": 0.029497047722122798
+    },
+    {
+      "batch": 103.0,
+      "episodes": 6592.0,
+      "env_interactions": 4614400.0,
+      "reach_rate": 0.203125,
+      "rel_policy_update": 0.029057440241787448
+    },
+    {
+      "batch": 104.0,
+      "episodes": 6656.0,
+      "env_interactions": 4659200.0,
+      "reach_rate": 0.234375,
+      "rel_policy_update": 0.021665689504572604
+    },
+    {
+      "batch": 105.0,
+      "episodes": 6720.0,
+      "env_interactions": 4704000.0,
+      "reach_rate": 0.2544642857142857,
+      "rel_policy_update": 0.023286204268292685
+    },
+    {
+      "batch": 106.0,
+      "episodes": 6784.0,
+      "env_interactions": 4748800.0,
+      "reach_rate": 0.25,
+      "rel_policy_update": 0.027406218081141097
+    },
+    {
+      "batch": 107.0,
+      "episodes": 6848.0,
+      "env_interactions": 4793600.0,
+      "reach_rate": 0.28794642857142855,
+      "rel_policy_update": 0.02180647070704175
+    },
+    {
+      "batch": 108.0,
+      "episodes": 6912.0,
+      "env_interactions": 4838400.0,
+      "reach_rate": 0.22098214285714285,
+      "rel_policy_update": 0.028835083681568643
+    },
+    {
+      "batch": 109.0,
+      "episodes": 6976.0,
+      "env_interactions": 4883200.0,
+      "reach_rate": 0.22991071428571427,
+      "rel_policy_update": 0.026490880904243737
+    },
+    {
+      "batch": 110.0,
+      "episodes": 7040.0,
+      "env_interactions": 4928000.0,
+      "reach_rate": 0.36160714285714285,
+      "rel_policy_update": 0.02476389992194342
+    },
+    {
+      "batch": 111.0,
+      "episodes": 7104.0,
+      "env_interactions": 4972800.0,
+      "reach_rate": 0.34151785714285715,
+      "rel_policy_update": 0.029307745705560974
+    },
+    {
+      "batch": 112.0,
+      "episodes": 7168.0,
+      "env_interactions": 5017600.0,
+      "reach_rate": 0.33705357142857145,
+      "rel_policy_update": 0.024747953099961282
+    },
+    {
+      "batch": 113.0,
+      "episodes": 7232.0,
+      "env_interactions": 5062400.0,
+      "reach_rate": 0.37276785714285715,
+      "rel_policy_update": 0.026084772936289958
+    },
+    {
+      "batch": 114.0,
+      "episodes": 7296.0,
+      "env_interactions": 5107200.0,
+      "reach_rate": 0.28348214285714285,
+      "rel_policy_update": 0.028959807147222565
+    },
+    {
+      "batch": 115.0,
+      "episodes": 7360.0,
+      "env_interactions": 5152000.0,
+      "reach_rate": 0.2611607142857143,
+      "rel_policy_update": 0.030470957060538758
+    },
+    {
+      "batch": 116.0,
+      "episodes": 7424.0,
+      "env_interactions": 5196800.0,
+      "reach_rate": 0.25669642857142855,
+      "rel_policy_update": 0.02800277633639696
+    },
+    {
+      "batch": 117.0,
+      "episodes": 7488.0,
+      "env_interactions": 5241600.0,
+      "reach_rate": 0.31473214285714285,
+      "rel_policy_update": 0.022850630399721357
+    },
+    {
+      "batch": 118.0,
+      "episodes": 7552.0,
+      "env_interactions": 5286400.0,
+      "reach_rate": 0.39732142857142855,
+      "rel_policy_update": 0.02469352704851376
+    },
+    {
+      "batch": 119.0,
+      "episodes": 7616.0,
+      "env_interactions": 5331200.0,
+      "reach_rate": 0.40401785714285715,
+      "rel_policy_update": 0.020258471213509485
+    },
+    {
+      "batch": 120.0,
+      "episodes": 7680.0,
+      "env_interactions": 5376000.0,
+      "reach_rate": 0.4174107142857143,
+      "rel_policy_update": 0.02014275219483414
+    },
+    {
+      "batch": 121.0,
+      "episodes": 7744.0,
+      "env_interactions": 5420800.0,
+      "reach_rate": 0.4642857142857143,
+      "rel_policy_update": 0.01915266229536881
+    },
+    {
+      "batch": 122.0,
+      "episodes": 7808.0,
+      "env_interactions": 5465600.0,
+      "reach_rate": 0.41517857142857145,
+      "rel_policy_update": 0.021417721149950622
+    },
+    {
+      "batch": 123.0,
+      "episodes": 7872.0,
+      "env_interactions": 5510400.0,
+      "reach_rate": 0.46205357142857145,
+      "rel_policy_update": 0.023145964129885035
+    },
+    {
+      "batch": 124.0,
+      "episodes": 7936.0,
+      "env_interactions": 5555200.0,
+      "reach_rate": 0.5223214285714286,
+      "rel_policy_update": 0.020187380449997343
+    },
+    {
+      "batch": 125.0,
+      "episodes": 8000.0,
+      "env_interactions": 5600000.0,
+      "reach_rate": 0.5,
+      "rel_policy_update": 0.01763720615805991
+    },
+    {
+      "batch": 126.0,
+      "episodes": 8064.0,
+      "env_interactions": 5644800.0,
+      "reach_rate": 0.49107142857142855,
+      "rel_policy_update": 0.02150223014968931
+    },
+    {
+      "batch": 127.0,
+      "episodes": 8128.0,
+      "env_interactions": 5689600.0,
+      "reach_rate": 0.5022321428571429,
+      "rel_policy_update": 0.02260669590370871
+    },
+    {
+      "batch": 128.0,
+      "episodes": 8192.0,
+      "env_interactions": 5734400.0,
+      "reach_rate": 0.46651785714285715,
+      "rel_policy_update": 0.02442693316748633
+    },
+    {
+      "batch": 129.0,
+      "episodes": 8256.0,
+      "env_interactions": 5779200.0,
+      "reach_rate": 0.5022321428571429,
+      "rel_policy_update": 0.01670037450102074
+    },
+    {
+      "batch": 130.0,
+      "episodes": 8320.0,
+      "env_interactions": 5824000.0,
+      "reach_rate": 0.5691964285714286,
+      "rel_policy_update": 0.023645063898653187
+    },
+    {
+      "batch": 131.0,
+      "episodes": 8384.0,
+      "env_interactions": 5868800.0,
+      "reach_rate": 0.5178571428571429,
+      "rel_policy_update": 0.02033562470662396
+    },
+    {
+      "batch": 132.0,
+      "episodes": 8448.0,
+      "env_interactions": 5913600.0,
+      "reach_rate": 0.5424107142857143,
+      "rel_policy_update": 0.018705355564496127
+    },
+    {
+      "batch": 133.0,
+      "episodes": 8512.0,
+      "env_interactions": 5958400.0,
+      "reach_rate": 0.5290178571428571,
+      "rel_policy_update": 0.0167835099258208
+    },
+    {
+      "batch": 134.0,
+      "episodes": 8576.0,
+      "env_interactions": 6003200.0,
+      "reach_rate": 0.53125,
+      "rel_policy_update": 0.023700757490815086
+    },
+    {
+      "batch": 135.0,
+      "episodes": 8640.0,
+      "env_interactions": 6048000.0,
+      "reach_rate": 0.5066964285714286,
+      "rel_policy_update": 0.017858153315010748
+    },
+    {
+      "batch": 136.0,
+      "episodes": 8704.0,
+      "env_interactions": 6092800.0,
+      "reach_rate": 0.5200892857142857,
+      "rel_policy_update": 0.017015562924141244
+    },
+    {
+      "batch": 137.0,
+      "episodes": 8768.0,
+      "env_interactions": 6137600.0,
+      "reach_rate": 0.5535714285714286,
+      "rel_policy_update": 0.019324996128664337
+    },
+    {
+      "batch": 138.0,
+      "episodes": 8832.0,
+      "env_interactions": 6182400.0,
+      "reach_rate": 0.5602678571428571,
+      "rel_policy_update": 0.027406572212306943
+    },
+    {
+      "batch": 139.0,
+      "episodes": 8896.0,
+      "env_interactions": 6227200.0,
+      "reach_rate": 0.5446428571428571,
+      "rel_policy_update": 0.021742178357666342
+    },
+    {
+      "batch": 140.0,
+      "episodes": 8960.0,
+      "env_interactions": 6272000.0,
+      "reach_rate": 0.5133928571428571,
+      "rel_policy_update": 0.02130508923856208
+    },
+    {
+      "batch": 141.0,
+      "episodes": 9024.0,
+      "env_interactions": 6316800.0,
+      "reach_rate": 0.49330357142857145,
+      "rel_policy_update": 0.022623946443301093
+    },
+    {
+      "batch": 142.0,
+      "episodes": 9088.0,
+      "env_interactions": 6361600.0,
+      "reach_rate": 0.5133928571428571,
+      "rel_policy_update": 0.02436838490405461
+    },
+    {
+      "batch": 143.0,
+      "episodes": 9152.0,
+      "env_interactions": 6406400.0,
+      "reach_rate": 0.4955357142857143,
+      "rel_policy_update": 0.01967888660149984
+    },
+    {
+      "batch": 144.0,
+      "episodes": 9216.0,
+      "env_interactions": 6451200.0,
+      "reach_rate": 0.5200892857142857,
+      "rel_policy_update": 0.022090069026078407
+    },
+    {
+      "batch": 145.0,
+      "episodes": 9280.0,
+      "env_interactions": 6496000.0,
+      "reach_rate": 0.5736607142857143,
+      "rel_policy_update": 0.02462341491125354
+    },
+    {
+      "batch": 146.0,
+      "episodes": 9344.0,
+      "env_interactions": 6540800.0,
+      "reach_rate": 0.5491071428571429,
+      "rel_policy_update": 0.026043929498568107
+    },
+    {
+      "batch": 147.0,
+      "episodes": 9408.0,
+      "env_interactions": 6585600.0,
+      "reach_rate": 0.5044642857142857,
+      "rel_policy_update": 0.018177932517322245
+    },
+    {
+      "batch": 148.0,
+      "episodes": 9472.0,
+      "env_interactions": 6630400.0,
+      "reach_rate": 0.5535714285714286,
+      "rel_policy_update": 0.019782172884520652
+    },
+    {
+      "batch": 149.0,
+      "episodes": 9536.0,
+      "env_interactions": 6675200.0,
+      "reach_rate": 0.5714285714285714,
+      "rel_policy_update": 0.024352923451638645
+    },
+    {
+      "batch": 150.0,
+      "episodes": 9600.0,
+      "env_interactions": 6720000.0,
+      "reach_rate": 0.5558035714285714,
+      "rel_policy_update": 0.024379853751690665
+    },
+    {
+      "batch": 151.0,
+      "episodes": 9664.0,
+      "env_interactions": 6764800.0,
+      "reach_rate": 0.5580357142857143,
+      "rel_policy_update": 0.024549374458976654
+    },
+    {
+      "batch": 152.0,
+      "episodes": 9728.0,
+      "env_interactions": 6809600.0,
+      "reach_rate": 0.5513392857142857,
+      "rel_policy_update": 0.020885105004224882
+    },
+    {
+      "batch": 153.0,
+      "episodes": 9792.0,
+      "env_interactions": 6854400.0,
+      "reach_rate": 0.5558035714285714,
+      "rel_policy_update": 0.019650774264542772
+    },
+    {
+      "batch": 154.0,
+      "episodes": 9856.0,
+      "env_interactions": 6899200.0,
+      "reach_rate": 0.5691964285714286,
+      "rel_policy_update": 0.024726463243578956
+    },
+    {
+      "batch": 155.0,
+      "episodes": 9920.0,
+      "env_interactions": 6944000.0,
+      "reach_rate": 0.59375,
+      "rel_policy_update": 0.024507028989364077
+    },
+    {
+      "batch": 156.0,
+      "episodes": 9984.0,
+      "env_interactions": 6988800.0,
+      "reach_rate": 0.5982142857142857,
+      "rel_policy_update": 0.026292115989997644
+    },
+    {
+      "batch": 157.0,
+      "episodes": 10048.0,
+      "env_interactions": 7033600.0,
+      "reach_rate": 0.6160714285714286,
+      "rel_policy_update": 0.024319920254521836
+    },
+    {
+      "batch": 158.0,
+      "episodes": 10112.0,
+      "env_interactions": 7078400.0,
+      "reach_rate": 0.5647321428571429,
+      "rel_policy_update": 0.027374974853446313
+    },
+    {
+      "batch": 159.0,
+      "episodes": 10176.0,
+      "env_interactions": 7123200.0,
+      "reach_rate": 0.6138392857142857,
+      "rel_policy_update": 0.02385893162931455
+    },
+    {
+      "batch": 160.0,
+      "episodes": 10240.0,
+      "env_interactions": 7168000.0,
+      "reach_rate": 0.6160714285714286,
+      "rel_policy_update": 0.027820044411088325
+    },
+    {
+      "batch": 161.0,
+      "episodes": 10304.0,
+      "env_interactions": 7212800.0,
+      "reach_rate": 0.6450892857142857,
+      "rel_policy_update": 0.027373681443311402
+    },
+    {
+      "batch": 162.0,
+      "episodes": 10368.0,
+      "env_interactions": 7257600.0,
+      "reach_rate": 0.6294642857142857,
+      "rel_policy_update": 0.026402674871310514
+    },
+    {
+      "batch": 163.0,
+      "episodes": 10432.0,
+      "env_interactions": 7302400.0,
+      "reach_rate": 0.6383928571428571,
+      "rel_policy_update": 0.02669297262438049
+    },
+    {
+      "batch": 164.0,
+      "episodes": 10496.0,
+      "env_interactions": 7347200.0,
+      "reach_rate": 0.609375,
+      "rel_policy_update": 0.024929111345774597
+    },
+    {
+      "batch": 165.0,
+      "episodes": 10560.0,
+      "env_interactions": 7392000.0,
+      "reach_rate": 0.6049107142857143,
+      "rel_policy_update": 0.02473010187386609
+    },
+    {
+      "batch": 166.0,
+      "episodes": 10624.0,
+      "env_interactions": 7436800.0,
+      "reach_rate": 0.6272321428571429,
+      "rel_policy_update": 0.023136279302432197
+    },
+    {
+      "batch": 167.0,
+      "episodes": 10688.0,
+      "env_interactions": 7481600.0,
+      "reach_rate": 0.6361607142857143,
+      "rel_policy_update": 0.027666005723637067
+    },
+    {
+      "batch": 168.0,
+      "episodes": 10752.0,
+      "env_interactions": 7526400.0,
+      "reach_rate": 0.6473214285714286,
+      "rel_policy_update": 0.028819489374578813
+    },
+    {
+      "batch": 169.0,
+      "episodes": 10816.0,
+      "env_interactions": 7571200.0,
+      "reach_rate": 0.6540178571428571,
+      "rel_policy_update": 0.027079007302012542
+    },
+    {
+      "batch": 170.0,
+      "episodes": 10880.0,
+      "env_interactions": 7616000.0,
+      "reach_rate": 0.625,
+      "rel_policy_update": 0.02702855160729801
+    },
+    {
+      "batch": 171.0,
+      "episodes": 10944.0,
+      "env_interactions": 7660800.0,
+      "reach_rate": 0.6517857142857143,
+      "rel_policy_update": 0.02112731579475113
+    },
+    {
+      "batch": 172.0,
+      "episodes": 11008.0,
+      "env_interactions": 7705600.0,
+      "reach_rate": 0.6875,
+      "rel_policy_update": 0.02454809429792835
+    },
+    {
+      "batch": 173.0,
+      "episodes": 11072.0,
+      "env_interactions": 7750400.0,
+      "reach_rate": 0.6785714285714286,
+      "rel_policy_update": 0.02256191833878174
+    },
+    {
+      "batch": 174.0,
+      "episodes": 11136.0,
+      "env_interactions": 7795200.0,
+      "reach_rate": 0.6696428571428571,
+      "rel_policy_update": 0.02772794387421235
+    },
+    {
+      "batch": 175.0,
+      "episodes": 11200.0,
+      "env_interactions": 7840000.0,
+      "reach_rate": 0.6584821428571429,
+      "rel_policy_update": 0.025488199438083337
+    },
+    {
+      "batch": 176.0,
+      "episodes": 11264.0,
+      "env_interactions": 7884800.0,
+      "reach_rate": 0.6763392857142857,
+      "rel_policy_update": 0.03038797596360596
+    },
+    {
+      "batch": 177.0,
+      "episodes": 11328.0,
+      "env_interactions": 7929600.0,
+      "reach_rate": 0.6495535714285714,
+      "rel_policy_update": 0.029833910934292992
+    },
+    {
+      "batch": 178.0,
+      "episodes": 11392.0,
+      "env_interactions": 7974400.0,
+      "reach_rate": 0.6696428571428571,
+      "rel_policy_update": 0.02405693499232147
+    },
+    {
+      "batch": 179.0,
+      "episodes": 11456.0,
+      "env_interactions": 8019200.0,
+      "reach_rate": 0.6361607142857143,
+      "rel_policy_update": 0.02093553162456876
+    },
+    {
+      "batch": 180.0,
+      "episodes": 11520.0,
+      "env_interactions": 8064000.0,
+      "reach_rate": 0.6696428571428571,
+      "rel_policy_update": 0.022790988331940227
+    },
+    {
+      "batch": 181.0,
+      "episodes": 11584.0,
+      "env_interactions": 8108800.0,
+      "reach_rate": 0.6339285714285714,
+      "rel_policy_update": 0.02828229875955494
+    },
+    {
+      "batch": 182.0,
+      "episodes": 11648.0,
+      "env_interactions": 8153600.0,
+      "reach_rate": 0.6763392857142857,
+      "rel_policy_update": 0.02638733785597019
+    },
+    {
+      "batch": 183.0,
+      "episodes": 11712.0,
+      "env_interactions": 8198400.0,
+      "reach_rate": 0.6919642857142857,
+      "rel_policy_update": 0.02510417661847795
+    },
+    {
+      "batch": 184.0,
+      "episodes": 11776.0,
+      "env_interactions": 8243200.0,
+      "reach_rate": 0.6428571428571429,
+      "rel_policy_update": 0.02506788995992345
+    },
+    {
+      "batch": 185.0,
+      "episodes": 11840.0,
+      "env_interactions": 8288000.0,
+      "reach_rate": 0.6629464285714286,
+      "rel_policy_update": 0.021155900029441496
+    },
+    {
+      "batch": 186.0,
+      "episodes": 11904.0,
+      "env_interactions": 8332800.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.019993593403905587
+    },
+    {
+      "batch": 187.0,
+      "episodes": 11968.0,
+      "env_interactions": 8377600.0,
+      "reach_rate": 0.6517857142857143,
+      "rel_policy_update": 0.024518289706021455
+    },
+    {
+      "batch": 188.0,
+      "episodes": 12032.0,
+      "env_interactions": 8422400.0,
+      "reach_rate": 0.6607142857142857,
+      "rel_policy_update": 0.02131737720853607
+    },
+    {
+      "batch": 189.0,
+      "episodes": 12096.0,
+      "env_interactions": 8467200.0,
+      "reach_rate": 0.671875,
+      "rel_policy_update": 0.02420191142302885
+    },
+    {
+      "batch": 190.0,
+      "episodes": 12160.0,
+      "env_interactions": 8512000.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.023625187865514253
+    },
+    {
+      "batch": 191.0,
+      "episodes": 12224.0,
+      "env_interactions": 8556800.0,
+      "reach_rate": 0.671875,
+      "rel_policy_update": 0.020158829892485346
+    },
+    {
+      "batch": 192.0,
+      "episodes": 12288.0,
+      "env_interactions": 8601600.0,
+      "reach_rate": 0.6674107142857143,
+      "rel_policy_update": 0.0232189484037285
+    },
+    {
+      "batch": 193.0,
+      "episodes": 12352.0,
+      "env_interactions": 8646400.0,
+      "reach_rate": 0.6607142857142857,
+      "rel_policy_update": 0.022788331799069726
+    },
+    {
+      "batch": 194.0,
+      "episodes": 12416.0,
+      "env_interactions": 8691200.0,
+      "reach_rate": 0.6450892857142857,
+      "rel_policy_update": 0.021423389832814797
+    },
+    {
+      "batch": 195.0,
+      "episodes": 12480.0,
+      "env_interactions": 8736000.0,
+      "reach_rate": 0.6986607142857143,
+      "rel_policy_update": 0.02570336455380343
+    },
+    {
+      "batch": 196.0,
+      "episodes": 12544.0,
+      "env_interactions": 8780800.0,
+      "reach_rate": 0.6607142857142857,
+      "rel_policy_update": 0.023686236319280938
+    },
+    {
+      "batch": 197.0,
+      "episodes": 12608.0,
+      "env_interactions": 8825600.0,
+      "reach_rate": 0.6808035714285714,
+      "rel_policy_update": 0.025271074534786463
+    },
+    {
+      "batch": 198.0,
+      "episodes": 12672.0,
+      "env_interactions": 8870400.0,
+      "reach_rate": 0.6361607142857143,
+      "rel_policy_update": 0.024528206717522767
+    },
+    {
+      "batch": 199.0,
+      "episodes": 12736.0,
+      "env_interactions": 8915200.0,
+      "reach_rate": 0.6540178571428571,
+      "rel_policy_update": 0.02314790388295945
+    },
+    {
+      "batch": 200.0,
+      "episodes": 12800.0,
+      "env_interactions": 8960000.0,
+      "reach_rate": 0.6629464285714286,
+      "rel_policy_update": 0.02114977342537651
+    },
+    {
+      "batch": 201.0,
+      "episodes": 12864.0,
+      "env_interactions": 9004800.0,
+      "reach_rate": 0.6383928571428571,
+      "rel_policy_update": 0.02180054426009927
+    },
+    {
+      "batch": 202.0,
+      "episodes": 12928.0,
+      "env_interactions": 9049600.0,
+      "reach_rate": 0.6607142857142857,
+      "rel_policy_update": 0.023220713364683846
+    },
+    {
+      "batch": 203.0,
+      "episodes": 12992.0,
+      "env_interactions": 9094400.0,
+      "reach_rate": 0.671875,
+      "rel_policy_update": 0.020336460428724945
+    },
+    {
+      "batch": 204.0,
+      "episodes": 13056.0,
+      "env_interactions": 9139200.0,
+      "reach_rate": 0.6964285714285714,
+      "rel_policy_update": 0.024147267727014917
+    },
+    {
+      "batch": 205.0,
+      "episodes": 13120.0,
+      "env_interactions": 9184000.0,
+      "reach_rate": 0.6629464285714286,
+      "rel_policy_update": 0.022256912877046835
+    },
+    {
+      "batch": 206.0,
+      "episodes": 13184.0,
+      "env_interactions": 9228800.0,
+      "reach_rate": 0.6674107142857143,
+      "rel_policy_update": 0.02062645611802927
+    },
+    {
+      "batch": 207.0,
+      "episodes": 13248.0,
+      "env_interactions": 9273600.0,
+      "reach_rate": 0.6540178571428571,
+      "rel_policy_update": 0.02002516258041601
+    },
+    {
+      "batch": 208.0,
+      "episodes": 13312.0,
+      "env_interactions": 9318400.0,
+      "reach_rate": 0.6584821428571429,
+      "rel_policy_update": 0.023890645787893818
+    },
+    {
+      "batch": 209.0,
+      "episodes": 13376.0,
+      "env_interactions": 9363200.0,
+      "reach_rate": 0.6339285714285714,
+      "rel_policy_update": 0.02341627280550091
+    },
+    {
+      "batch": 210.0,
+      "episodes": 13440.0,
+      "env_interactions": 9408000.0,
+      "reach_rate": 0.6875,
+      "rel_policy_update": 0.025571223365463556
+    },
+    {
+      "batch": 211.0,
+      "episodes": 13504.0,
+      "env_interactions": 9452800.0,
+      "reach_rate": 0.6696428571428571,
+      "rel_policy_update": 0.024616429429533973
+    },
+    {
+      "batch": 212.0,
+      "episodes": 13568.0,
+      "env_interactions": 9497600.0,
+      "reach_rate": 0.6584821428571429,
+      "rel_policy_update": 0.020012922998886302
+    },
+    {
+      "batch": 213.0,
+      "episodes": 13632.0,
+      "env_interactions": 9542400.0,
+      "reach_rate": 0.6763392857142857,
+      "rel_policy_update": 0.019737767116629824
+    },
+    {
+      "batch": 214.0,
+      "episodes": 13696.0,
+      "env_interactions": 9587200.0,
+      "reach_rate": 0.6540178571428571,
+      "rel_policy_update": 0.022662188795914962
+    },
+    {
+      "batch": 215.0,
+      "episodes": 13760.0,
+      "env_interactions": 9632000.0,
+      "reach_rate": 0.6763392857142857,
+      "rel_policy_update": 0.02701778873784355
+    },
+    {
+      "batch": 216.0,
+      "episodes": 13824.0,
+      "env_interactions": 9676800.0,
+      "reach_rate": 0.6651785714285714,
+      "rel_policy_update": 0.02222643609359366
+    },
+    {
+      "batch": 217.0,
+      "episodes": 13888.0,
+      "env_interactions": 9721600.0,
+      "reach_rate": 0.6763392857142857,
+      "rel_policy_update": 0.023029505328767623
+    },
+    {
+      "batch": 218.0,
+      "episodes": 13952.0,
+      "env_interactions": 9766400.0,
+      "reach_rate": 0.6919642857142857,
+      "rel_policy_update": 0.023836684651522572
+    },
+    {
+      "batch": 219.0,
+      "episodes": 14016.0,
+      "env_interactions": 9811200.0,
+      "reach_rate": 0.7008928571428571,
+      "rel_policy_update": 0.02359346796768108
+    },
+    {
+      "batch": 220.0,
+      "episodes": 14080.0,
+      "env_interactions": 9856000.0,
+      "reach_rate": 0.6674107142857143,
+      "rel_policy_update": 0.026711287661667995
+    },
+    {
+      "batch": 221.0,
+      "episodes": 14144.0,
+      "env_interactions": 9900800.0,
+      "reach_rate": 0.6785714285714286,
+      "rel_policy_update": 0.02485452874763775
+    },
+    {
+      "batch": 222.0,
+      "episodes": 14208.0,
+      "env_interactions": 9945600.0,
+      "reach_rate": 0.6941964285714286,
+      "rel_policy_update": 0.02295866826846333
+    },
+    {
+      "batch": 223.0,
+      "episodes": 14272.0,
+      "env_interactions": 9990400.0,
+      "reach_rate": 0.6785714285714286,
+      "rel_policy_update": 0.022111833256174575
+    },
+    {
+      "batch": 224.0,
+      "episodes": 14336.0,
+      "env_interactions": 10035200.0,
+      "reach_rate": 0.6629464285714286,
+      "rel_policy_update": 0.021385331562661716
+    },
+    {
+      "batch": 225.0,
+      "episodes": 14400.0,
+      "env_interactions": 10080000.0,
+      "reach_rate": 0.6741071428571429,
+      "rel_policy_update": 0.028752054932305142
+    },
+    {
+      "batch": 226.0,
+      "episodes": 14464.0,
+      "env_interactions": 10124800.0,
+      "reach_rate": 0.6852678571428571,
+      "rel_policy_update": 0.020368908089281806
+    },
+    {
+      "batch": 227.0,
+      "episodes": 14528.0,
+      "env_interactions": 10169600.0,
+      "reach_rate": 0.6741071428571429,
+      "rel_policy_update": 0.023203505020498852
+    },
+    {
+      "batch": 228.0,
+      "episodes": 14592.0,
+      "env_interactions": 10214400.0,
+      "reach_rate": 0.6919642857142857,
+      "rel_policy_update": 0.020028905717695576
+    },
+    {
+      "batch": 229.0,
+      "episodes": 14656.0,
+      "env_interactions": 10259200.0,
+      "reach_rate": 0.6852678571428571,
+      "rel_policy_update": 0.026166483777269153
+    },
+    {
+      "batch": 230.0,
+      "episodes": 14720.0,
+      "env_interactions": 10304000.0,
+      "reach_rate": 0.6897321428571429,
+      "rel_policy_update": 0.02296753592375313
+    },
+    {
+      "batch": 231.0,
+      "episodes": 14784.0,
+      "env_interactions": 10348800.0,
+      "reach_rate": 0.6584821428571429,
+      "rel_policy_update": 0.022601747105005426
+    },
+    {
+      "batch": 232.0,
+      "episodes": 14848.0,
+      "env_interactions": 10393600.0,
+      "reach_rate": 0.6584821428571429,
+      "rel_policy_update": 0.022253097366535583
+    },
+    {
+      "batch": 233.0,
+      "episodes": 14912.0,
+      "env_interactions": 10438400.0,
+      "reach_rate": 0.671875,
+      "rel_policy_update": 0.024542227677686816
+    },
+    {
+      "batch": 234.0,
+      "episodes": 14976.0,
+      "env_interactions": 10483200.0,
+      "reach_rate": 0.6495535714285714,
+      "rel_policy_update": 0.024665317040825162
+    },
+    {
+      "batch": 235.0,
+      "episodes": 15040.0,
+      "env_interactions": 10528000.0,
+      "reach_rate": 0.6607142857142857,
+      "rel_policy_update": 0.021685809401625573
+    },
+    {
+      "batch": 236.0,
+      "episodes": 15104.0,
+      "env_interactions": 10572800.0,
+      "reach_rate": 0.6964285714285714,
+      "rel_policy_update": 0.020415104487338027
+    },
+    {
+      "batch": 237.0,
+      "episodes": 15168.0,
+      "env_interactions": 10617600.0,
+      "reach_rate": 0.7053571428571429,
+      "rel_policy_update": 0.021232253661007193
+    },
+    {
+      "batch": 238.0,
+      "episodes": 15232.0,
+      "env_interactions": 10662400.0,
+      "reach_rate": 0.6785714285714286,
+      "rel_policy_update": 0.022578075482079737
+    },
+    {
+      "batch": 239.0,
+      "episodes": 15296.0,
+      "env_interactions": 10707200.0,
+      "reach_rate": 0.6651785714285714,
+      "rel_policy_update": 0.019998683312015385
+    },
+    {
+      "batch": 240.0,
+      "episodes": 15360.0,
+      "env_interactions": 10752000.0,
+      "reach_rate": 0.671875,
+      "rel_policy_update": 0.02206148271844214
+    },
+    {
+      "batch": 241.0,
+      "episodes": 15424.0,
+      "env_interactions": 10796800.0,
+      "reach_rate": 0.6741071428571429,
+      "rel_policy_update": 0.024419218443511997
+    },
+    {
+      "batch": 242.0,
+      "episodes": 15488.0,
+      "env_interactions": 10841600.0,
+      "reach_rate": 0.6897321428571429,
+      "rel_policy_update": 0.02349576402583876
+    },
+    {
+      "batch": 243.0,
+      "episodes": 15552.0,
+      "env_interactions": 10886400.0,
+      "reach_rate": 0.6986607142857143,
+      "rel_policy_update": 0.020489728280876335
+    },
+    {
+      "batch": 244.0,
+      "episodes": 15616.0,
+      "env_interactions": 10931200.0,
+      "reach_rate": 0.6785714285714286,
+      "rel_policy_update": 0.020228320711447687
+    },
+    {
+      "batch": 245.0,
+      "episodes": 15680.0,
+      "env_interactions": 10976000.0,
+      "reach_rate": 0.6897321428571429,
+      "rel_policy_update": 0.021343463463866126
+    },
+    {
+      "batch": 246.0,
+      "episodes": 15744.0,
+      "env_interactions": 11020800.0,
+      "reach_rate": 0.6339285714285714,
+      "rel_policy_update": 0.022455989662888715
+    },
+    {
+      "batch": 247.0,
+      "episodes": 15808.0,
+      "env_interactions": 11065600.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.022588515474873266
+    },
+    {
+      "batch": 248.0,
+      "episodes": 15872.0,
+      "env_interactions": 11110400.0,
+      "reach_rate": 0.6875,
+      "rel_policy_update": 0.019263066752162362
+    },
+    {
+      "batch": 249.0,
+      "episodes": 15936.0,
+      "env_interactions": 11155200.0,
+      "reach_rate": 0.6964285714285714,
+      "rel_policy_update": 0.021834815204664453
+    },
+    {
+      "batch": 250.0,
+      "episodes": 16000.0,
+      "env_interactions": 11200000.0,
+      "reach_rate": 0.6875,
+      "rel_policy_update": 0.022977857368010245
+    },
+    {
+      "batch": 251.0,
+      "episodes": 16064.0,
+      "env_interactions": 11244800.0,
+      "reach_rate": 0.7008928571428571,
+      "rel_policy_update": 0.018773090160789256
+    },
+    {
+      "batch": 252.0,
+      "episodes": 16128.0,
+      "env_interactions": 11289600.0,
+      "reach_rate": 0.6696428571428571,
+      "rel_policy_update": 0.020633023564275408
+    },
+    {
+      "batch": 253.0,
+      "episodes": 16192.0,
+      "env_interactions": 11334400.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.021503611364422748
+    },
+    {
+      "batch": 254.0,
+      "episodes": 16256.0,
+      "env_interactions": 11379200.0,
+      "reach_rate": 0.6607142857142857,
+      "rel_policy_update": 0.02063454920326609
+    },
+    {
+      "batch": 255.0,
+      "episodes": 16320.0,
+      "env_interactions": 11424000.0,
+      "reach_rate": 0.6540178571428571,
+      "rel_policy_update": 0.021281405441064428
+    },
+    {
+      "batch": 256.0,
+      "episodes": 16384.0,
+      "env_interactions": 11468800.0,
+      "reach_rate": 0.6540178571428571,
+      "rel_policy_update": 0.020296084031903104
+    },
+    {
+      "batch": 257.0,
+      "episodes": 16448.0,
+      "env_interactions": 11513600.0,
+      "reach_rate": 0.6941964285714286,
+      "rel_policy_update": 0.025257366126348536
+    },
+    {
+      "batch": 258.0,
+      "episodes": 16512.0,
+      "env_interactions": 11558400.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.020425157934056283
+    },
+    {
+      "batch": 259.0,
+      "episodes": 16576.0,
+      "env_interactions": 11603200.0,
+      "reach_rate": 0.7142857142857143,
+      "rel_policy_update": 0.02135506516664093
+    },
+    {
+      "batch": 260.0,
+      "episodes": 16640.0,
+      "env_interactions": 11648000.0,
+      "reach_rate": 0.6852678571428571,
+      "rel_policy_update": 0.020528905973510102
+    },
+    {
+      "batch": 261.0,
+      "episodes": 16704.0,
+      "env_interactions": 11692800.0,
+      "reach_rate": 0.6897321428571429,
+      "rel_policy_update": 0.0208751723535537
+    },
+    {
+      "batch": 262.0,
+      "episodes": 16768.0,
+      "env_interactions": 11737600.0,
+      "reach_rate": 0.6808035714285714,
+      "rel_policy_update": 0.019130767273907872
+    },
+    {
+      "batch": 263.0,
+      "episodes": 16832.0,
+      "env_interactions": 11782400.0,
+      "reach_rate": 0.6383928571428571,
+      "rel_policy_update": 0.016405152977152032
+    },
+    {
+      "batch": 264.0,
+      "episodes": 16896.0,
+      "env_interactions": 11827200.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.021900842271905575
+    },
+    {
+      "batch": 265.0,
+      "episodes": 16960.0,
+      "env_interactions": 11872000.0,
+      "reach_rate": 0.6897321428571429,
+      "rel_policy_update": 0.018915947885991526
+    },
+    {
+      "batch": 266.0,
+      "episodes": 17024.0,
+      "env_interactions": 11916800.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.02072521111919144
+    },
+    {
+      "batch": 267.0,
+      "episodes": 17088.0,
+      "env_interactions": 11961600.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.022492542026744274
+    },
+    {
+      "batch": 268.0,
+      "episodes": 17152.0,
+      "env_interactions": 12006400.0,
+      "reach_rate": 0.6964285714285714,
+      "rel_policy_update": 0.020417512847677483
+    },
+    {
+      "batch": 269.0,
+      "episodes": 17216.0,
+      "env_interactions": 12051200.0,
+      "reach_rate": 0.6875,
+      "rel_policy_update": 0.021978356340436104
+    },
+    {
+      "batch": 270.0,
+      "episodes": 17280.0,
+      "env_interactions": 12096000.0,
+      "reach_rate": 0.6941964285714286,
+      "rel_policy_update": 0.022047959011526737
+    },
+    {
+      "batch": 271.0,
+      "episodes": 17344.0,
+      "env_interactions": 12140800.0,
+      "reach_rate": 0.6852678571428571,
+      "rel_policy_update": 0.01940911956500325
+    },
+    {
+      "batch": 272.0,
+      "episodes": 17408.0,
+      "env_interactions": 12185600.0,
+      "reach_rate": 0.6763392857142857,
+      "rel_policy_update": 0.02105401515339043
+    },
+    {
+      "batch": 273.0,
+      "episodes": 17472.0,
+      "env_interactions": 12230400.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.022383878947280944
+    },
+    {
+      "batch": 274.0,
+      "episodes": 17536.0,
+      "env_interactions": 12275200.0,
+      "reach_rate": 0.671875,
+      "rel_policy_update": 0.021356549725576705
+    },
+    {
+      "batch": 275.0,
+      "episodes": 17600.0,
+      "env_interactions": 12320000.0,
+      "reach_rate": 0.7142857142857143,
+      "rel_policy_update": 0.022448299418248968
+    },
+    {
+      "batch": 276.0,
+      "episodes": 17664.0,
+      "env_interactions": 12364800.0,
+      "reach_rate": 0.6852678571428571,
+      "rel_policy_update": 0.022513874025634553
+    },
+    {
+      "batch": 277.0,
+      "episodes": 17728.0,
+      "env_interactions": 12409600.0,
+      "reach_rate": 0.6919642857142857,
+      "rel_policy_update": 0.019321894058223394
+    },
+    {
+      "batch": 278.0,
+      "episodes": 17792.0,
+      "env_interactions": 12454400.0,
+      "reach_rate": 0.6941964285714286,
+      "rel_policy_update": 0.021726861370241688
+    },
+    {
+      "batch": 279.0,
+      "episodes": 17856.0,
+      "env_interactions": 12499200.0,
+      "reach_rate": 0.6919642857142857,
+      "rel_policy_update": 0.01981887886266873
+    },
+    {
+      "batch": 280.0,
+      "episodes": 17920.0,
+      "env_interactions": 12544000.0,
+      "reach_rate": 0.6875,
+      "rel_policy_update": 0.020708079209876554
+    },
+    {
+      "batch": 281.0,
+      "episodes": 17984.0,
+      "env_interactions": 12588800.0,
+      "reach_rate": 0.6808035714285714,
+      "rel_policy_update": 0.02071937464747821
+    },
+    {
+      "batch": 282.0,
+      "episodes": 18048.0,
+      "env_interactions": 12633600.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.021808282095703135
+    },
+    {
+      "batch": 283.0,
+      "episodes": 18112.0,
+      "env_interactions": 12678400.0,
+      "reach_rate": 0.6428571428571429,
+      "rel_policy_update": 0.019285801235301585
+    },
+    {
+      "batch": 284.0,
+      "episodes": 18176.0,
+      "env_interactions": 12723200.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.019876175875763163
+    },
+    {
+      "batch": 285.0,
+      "episodes": 18240.0,
+      "env_interactions": 12768000.0,
+      "reach_rate": 0.6964285714285714,
+      "rel_policy_update": 0.02215434918351696
+    },
+    {
+      "batch": 286.0,
+      "episodes": 18304.0,
+      "env_interactions": 12812800.0,
+      "reach_rate": 0.7142857142857143,
+      "rel_policy_update": 0.02684570389951807
+    },
+    {
+      "batch": 287.0,
+      "episodes": 18368.0,
+      "env_interactions": 12857600.0,
+      "reach_rate": 0.6964285714285714,
+      "rel_policy_update": 0.020999804782164604
+    },
+    {
+      "batch": 288.0,
+      "episodes": 18432.0,
+      "env_interactions": 12902400.0,
+      "reach_rate": 0.6607142857142857,
+      "rel_policy_update": 0.020341652190161128
+    },
+    {
+      "batch": 289.0,
+      "episodes": 18496.0,
+      "env_interactions": 12947200.0,
+      "reach_rate": 0.7075892857142857,
+      "rel_policy_update": 0.02003875473561788
+    },
+    {
+      "batch": 290.0,
+      "episodes": 18560.0,
+      "env_interactions": 12992000.0,
+      "reach_rate": 0.7075892857142857,
+      "rel_policy_update": 0.024017275164795193
+    },
+    {
+      "batch": 291.0,
+      "episodes": 18624.0,
+      "env_interactions": 13036800.0,
+      "reach_rate": 0.7165178571428571,
+      "rel_policy_update": 0.021313664486650827
+    },
+    {
+      "batch": 292.0,
+      "episodes": 18688.0,
+      "env_interactions": 13081600.0,
+      "reach_rate": 0.703125,
+      "rel_policy_update": 0.022995783270260885
+    },
+    {
+      "batch": 293.0,
+      "episodes": 18752.0,
+      "env_interactions": 13126400.0,
+      "reach_rate": 0.6897321428571429,
+      "rel_policy_update": 0.01954320911916614
+    },
+    {
+      "batch": 294.0,
+      "episodes": 18816.0,
+      "env_interactions": 13171200.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.020517540769683085
+    },
+    {
+      "batch": 295.0,
+      "episodes": 18880.0,
+      "env_interactions": 13216000.0,
+      "reach_rate": 0.703125,
+      "rel_policy_update": 0.018829197311282245
+    },
+    {
+      "batch": 296.0,
+      "episodes": 18944.0,
+      "env_interactions": 13260800.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.02280659913360979
+    },
+    {
+      "batch": 297.0,
+      "episodes": 19008.0,
+      "env_interactions": 13305600.0,
+      "reach_rate": 0.6629464285714286,
+      "rel_policy_update": 0.018025541540250094
+    },
+    {
+      "batch": 298.0,
+      "episodes": 19072.0,
+      "env_interactions": 13350400.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.020073170065579144
+    },
+    {
+      "batch": 299.0,
+      "episodes": 19136.0,
+      "env_interactions": 13395200.0,
+      "reach_rate": 0.7098214285714286,
+      "rel_policy_update": 0.01807595888924947
+    },
+    {
+      "batch": 300.0,
+      "episodes": 19200.0,
+      "env_interactions": 13440000.0,
+      "reach_rate": 0.6941964285714286,
+      "rel_policy_update": 0.022208451298704267
+    },
+    {
+      "batch": 301.0,
+      "episodes": 19264.0,
+      "env_interactions": 13484800.0,
+      "reach_rate": 0.7053571428571429,
+      "rel_policy_update": 0.02253104983953086
+    },
+    {
+      "batch": 302.0,
+      "episodes": 19328.0,
+      "env_interactions": 13529600.0,
+      "reach_rate": 0.6830357142857143,
+      "rel_policy_update": 0.016745662671191704
+    },
+    {
+      "batch": 303.0,
+      "episodes": 19392.0,
+      "env_interactions": 13574400.0,
+      "reach_rate": 0.7098214285714286,
+      "rel_policy_update": 0.017829813556929412
+    },
+    {
+      "batch": 304.0,
+      "episodes": 19456.0,
+      "env_interactions": 13619200.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.02040005072354659
+    },
+    {
+      "batch": 305.0,
+      "episodes": 19520.0,
+      "env_interactions": 13664000.0,
+      "reach_rate": 0.7165178571428571,
+      "rel_policy_update": 0.021682850690807512
+    },
+    {
+      "batch": 306.0,
+      "episodes": 19584.0,
+      "env_interactions": 13708800.0,
+      "reach_rate": 0.7232142857142857,
+      "rel_policy_update": 0.021201793836177124
+    },
+    {
+      "batch": 307.0,
+      "episodes": 19648.0,
+      "env_interactions": 13753600.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.0203614712609349
+    },
+    {
+      "batch": 308.0,
+      "episodes": 19712.0,
+      "env_interactions": 13798400.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.019003105254920823
+    },
+    {
+      "batch": 309.0,
+      "episodes": 19776.0,
+      "env_interactions": 13843200.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.020614438312137065
+    },
+    {
+      "batch": 310.0,
+      "episodes": 19840.0,
+      "env_interactions": 13888000.0,
+      "reach_rate": 0.7053571428571429,
+      "rel_policy_update": 0.01842543816021261
+    },
+    {
+      "batch": 311.0,
+      "episodes": 19904.0,
+      "env_interactions": 13932800.0,
+      "reach_rate": 0.7165178571428571,
+      "rel_policy_update": 0.022020381785718787
+    },
+    {
+      "batch": 312.0,
+      "episodes": 19968.0,
+      "env_interactions": 13977600.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.021253989232946267
+    },
+    {
+      "batch": 313.0,
+      "episodes": 20032.0,
+      "env_interactions": 14022400.0,
+      "reach_rate": 0.703125,
+      "rel_policy_update": 0.02094373565079451
+    },
+    {
+      "batch": 314.0,
+      "episodes": 20096.0,
+      "env_interactions": 14067200.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.022296170736943732
+    },
+    {
+      "batch": 315.0,
+      "episodes": 20160.0,
+      "env_interactions": 14112000.0,
+      "reach_rate": 0.7232142857142857,
+      "rel_policy_update": 0.019344504428048696
+    },
+    {
+      "batch": 316.0,
+      "episodes": 20224.0,
+      "env_interactions": 14156800.0,
+      "reach_rate": 0.7120535714285714,
+      "rel_policy_update": 0.020268680606236177
+    },
+    {
+      "batch": 317.0,
+      "episodes": 20288.0,
+      "env_interactions": 14201600.0,
+      "reach_rate": 0.7299107142857143,
+      "rel_policy_update": 0.021000027127644143
+    },
+    {
+      "batch": 318.0,
+      "episodes": 20352.0,
+      "env_interactions": 14246400.0,
+      "reach_rate": 0.6986607142857143,
+      "rel_policy_update": 0.018092028306835616
+    },
+    {
+      "batch": 319.0,
+      "episodes": 20416.0,
+      "env_interactions": 14291200.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.019481771904466125
+    },
+    {
+      "batch": 320.0,
+      "episodes": 20480.0,
+      "env_interactions": 14336000.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.02027149406516778
+    },
+    {
+      "batch": 321.0,
+      "episodes": 20544.0,
+      "env_interactions": 14380800.0,
+      "reach_rate": 0.7008928571428571,
+      "rel_policy_update": 0.017038640341081344
+    },
+    {
+      "batch": 322.0,
+      "episodes": 20608.0,
+      "env_interactions": 14425600.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.020578001162216687
+    },
+    {
+      "batch": 323.0,
+      "episodes": 20672.0,
+      "env_interactions": 14470400.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.02229125237598899
+    },
+    {
+      "batch": 324.0,
+      "episodes": 20736.0,
+      "env_interactions": 14515200.0,
+      "reach_rate": 0.703125,
+      "rel_policy_update": 0.0174973619217933
+    },
+    {
+      "batch": 325.0,
+      "episodes": 20800.0,
+      "env_interactions": 14560000.0,
+      "reach_rate": 0.6763392857142857,
+      "rel_policy_update": 0.016556919331350915
+    },
+    {
+      "batch": 326.0,
+      "episodes": 20864.0,
+      "env_interactions": 14604800.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.017806016212180118
+    },
+    {
+      "batch": 327.0,
+      "episodes": 20928.0,
+      "env_interactions": 14649600.0,
+      "reach_rate": 0.703125,
+      "rel_policy_update": 0.018870200809207593
+    },
+    {
+      "batch": 328.0,
+      "episodes": 20992.0,
+      "env_interactions": 14694400.0,
+      "reach_rate": 0.7053571428571429,
+      "rel_policy_update": 0.017840014483607655
+    },
+    {
+      "batch": 329.0,
+      "episodes": 21056.0,
+      "env_interactions": 14739200.0,
+      "reach_rate": 0.703125,
+      "rel_policy_update": 0.023402047574221603
+    },
+    {
+      "batch": 330.0,
+      "episodes": 21120.0,
+      "env_interactions": 14784000.0,
+      "reach_rate": 0.7254464285714286,
+      "rel_policy_update": 0.01619643499804006
+    },
+    {
+      "batch": 331.0,
+      "episodes": 21184.0,
+      "env_interactions": 14828800.0,
+      "reach_rate": 0.65625,
+      "rel_policy_update": 0.019791798360419645
+    },
+    {
+      "batch": 332.0,
+      "episodes": 21248.0,
+      "env_interactions": 14873600.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.017534239346669183
+    },
+    {
+      "batch": 333.0,
+      "episodes": 21312.0,
+      "env_interactions": 14918400.0,
+      "reach_rate": 0.7053571428571429,
+      "rel_policy_update": 0.015813353088685606
+    },
+    {
+      "batch": 334.0,
+      "episodes": 21376.0,
+      "env_interactions": 14963200.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.019888542884653932
+    },
+    {
+      "batch": 335.0,
+      "episodes": 21440.0,
+      "env_interactions": 15008000.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.019578612448085144
+    },
+    {
+      "batch": 336.0,
+      "episodes": 21504.0,
+      "env_interactions": 15052800.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.017842396395722677
+    },
+    {
+      "batch": 337.0,
+      "episodes": 21568.0,
+      "env_interactions": 15097600.0,
+      "reach_rate": 0.7232142857142857,
+      "rel_policy_update": 0.022379563748569236
+    },
+    {
+      "batch": 338.0,
+      "episodes": 21632.0,
+      "env_interactions": 15142400.0,
+      "reach_rate": 0.7053571428571429,
+      "rel_policy_update": 0.020931549382118702
+    },
+    {
+      "batch": 339.0,
+      "episodes": 21696.0,
+      "env_interactions": 15187200.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.019429039525538087
+    },
+    {
+      "batch": 340.0,
+      "episodes": 21760.0,
+      "env_interactions": 15232000.0,
+      "reach_rate": 0.7299107142857143,
+      "rel_policy_update": 0.01868493366066264
+    },
+    {
+      "batch": 341.0,
+      "episodes": 21824.0,
+      "env_interactions": 15276800.0,
+      "reach_rate": 0.7053571428571429,
+      "rel_policy_update": 0.018498799573422698
+    },
+    {
+      "batch": 342.0,
+      "episodes": 21888.0,
+      "env_interactions": 15321600.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.017794471443968733
+    },
+    {
+      "batch": 343.0,
+      "episodes": 21952.0,
+      "env_interactions": 15366400.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.02083121940378783
+    },
+    {
+      "batch": 344.0,
+      "episodes": 22016.0,
+      "env_interactions": 15411200.0,
+      "reach_rate": 0.7232142857142857,
+      "rel_policy_update": 0.01622706182450932
+    },
+    {
+      "batch": 345.0,
+      "episodes": 22080.0,
+      "env_interactions": 15456000.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.018233019625753664
+    },
+    {
+      "batch": 346.0,
+      "episodes": 22144.0,
+      "env_interactions": 15500800.0,
+      "reach_rate": 0.7008928571428571,
+      "rel_policy_update": 0.015279178165800671
+    },
+    {
+      "batch": 347.0,
+      "episodes": 22208.0,
+      "env_interactions": 15545600.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.016861462647251715
+    },
+    {
+      "batch": 348.0,
+      "episodes": 22272.0,
+      "env_interactions": 15590400.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.018437719143036217
+    },
+    {
+      "batch": 349.0,
+      "episodes": 22336.0,
+      "env_interactions": 15635200.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.01589568785598337
+    },
+    {
+      "batch": 350.0,
+      "episodes": 22400.0,
+      "env_interactions": 15680000.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.017770861532854173
+    },
+    {
+      "batch": 351.0,
+      "episodes": 22464.0,
+      "env_interactions": 15724800.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.020264027087594956
+    },
+    {
+      "batch": 352.0,
+      "episodes": 22528.0,
+      "env_interactions": 15769600.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.017570346367698723
+    },
+    {
+      "batch": 353.0,
+      "episodes": 22592.0,
+      "env_interactions": 15814400.0,
+      "reach_rate": 0.7477678571428571,
+      "rel_policy_update": 0.01925744748692404
+    },
+    {
+      "batch": 354.0,
+      "episodes": 22656.0,
+      "env_interactions": 15859200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.02129705512907806
+    },
+    {
+      "batch": 355.0,
+      "episodes": 22720.0,
+      "env_interactions": 15904000.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.020320228894540077
+    },
+    {
+      "batch": 356.0,
+      "episodes": 22784.0,
+      "env_interactions": 15948800.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.015884390737651664
+    },
+    {
+      "batch": 357.0,
+      "episodes": 22848.0,
+      "env_interactions": 15993600.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.02084434328336431
+    },
+    {
+      "batch": 358.0,
+      "episodes": 22912.0,
+      "env_interactions": 16038400.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.01718769120992843
+    },
+    {
+      "batch": 359.0,
+      "episodes": 22976.0,
+      "env_interactions": 16083200.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.017440720203243103
+    },
+    {
+      "batch": 360.0,
+      "episodes": 23040.0,
+      "env_interactions": 16128000.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.018686459028687527
+    },
+    {
+      "batch": 361.0,
+      "episodes": 23104.0,
+      "env_interactions": 16172800.0,
+      "reach_rate": 0.7321428571428571,
+      "rel_policy_update": 0.020030087678123563
+    },
+    {
+      "batch": 362.0,
+      "episodes": 23168.0,
+      "env_interactions": 16217600.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.0187295026813734
+    },
+    {
+      "batch": 363.0,
+      "episodes": 23232.0,
+      "env_interactions": 16262400.0,
+      "reach_rate": 0.7254464285714286,
+      "rel_policy_update": 0.017469731249778794
+    },
+    {
+      "batch": 364.0,
+      "episodes": 23296.0,
+      "env_interactions": 16307200.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.018633077276856383
+    },
+    {
+      "batch": 365.0,
+      "episodes": 23360.0,
+      "env_interactions": 16352000.0,
+      "reach_rate": 0.7209821428571429,
+      "rel_policy_update": 0.016232045205621964
+    },
+    {
+      "batch": 366.0,
+      "episodes": 23424.0,
+      "env_interactions": 16396800.0,
+      "reach_rate": 0.7209821428571429,
+      "rel_policy_update": 0.01889086179167523
+    },
+    {
+      "batch": 367.0,
+      "episodes": 23488.0,
+      "env_interactions": 16441600.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.02082433665365841
+    },
+    {
+      "batch": 368.0,
+      "episodes": 23552.0,
+      "env_interactions": 16486400.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.016038034759308765
+    },
+    {
+      "batch": 369.0,
+      "episodes": 23616.0,
+      "env_interactions": 16531200.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.015560184026916422
+    },
+    {
+      "batch": 370.0,
+      "episodes": 23680.0,
+      "env_interactions": 16576000.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.014924017394113987
+    },
+    {
+      "batch": 371.0,
+      "episodes": 23744.0,
+      "env_interactions": 16620800.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.016901512576676745
+    },
+    {
+      "batch": 372.0,
+      "episodes": 23808.0,
+      "env_interactions": 16665600.0,
+      "reach_rate": 0.7388392857142857,
+      "rel_policy_update": 0.016531727276710838
+    },
+    {
+      "batch": 373.0,
+      "episodes": 23872.0,
+      "env_interactions": 16710400.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.017575870508304708
+    },
+    {
+      "batch": 374.0,
+      "episodes": 23936.0,
+      "env_interactions": 16755200.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.019312225276981197
+    },
+    {
+      "batch": 375.0,
+      "episodes": 24000.0,
+      "env_interactions": 16800000.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.019612074160426016
+    },
+    {
+      "batch": 376.0,
+      "episodes": 24064.0,
+      "env_interactions": 16844800.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.018153618219806333
+    },
+    {
+      "batch": 377.0,
+      "episodes": 24128.0,
+      "env_interactions": 16889600.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.019987951064060563
+    },
+    {
+      "batch": 378.0,
+      "episodes": 24192.0,
+      "env_interactions": 16934400.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.019317399803899238
+    },
+    {
+      "batch": 379.0,
+      "episodes": 24256.0,
+      "env_interactions": 16979200.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.016681206055597347
+    },
+    {
+      "batch": 380.0,
+      "episodes": 24320.0,
+      "env_interactions": 17024000.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.018480679509234522
+    },
+    {
+      "batch": 381.0,
+      "episodes": 24384.0,
+      "env_interactions": 17068800.0,
+      "reach_rate": 0.7142857142857143,
+      "rel_policy_update": 0.01857841715229851
+    },
+    {
+      "batch": 382.0,
+      "episodes": 24448.0,
+      "env_interactions": 17113600.0,
+      "reach_rate": 0.7254464285714286,
+      "rel_policy_update": 0.01818308865774378
+    },
+    {
+      "batch": 383.0,
+      "episodes": 24512.0,
+      "env_interactions": 17158400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.016649935411100165
+    },
+    {
+      "batch": 384.0,
+      "episodes": 24576.0,
+      "env_interactions": 17203200.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.016918116798062703
+    },
+    {
+      "batch": 385.0,
+      "episodes": 24640.0,
+      "env_interactions": 17248000.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.018263917157978884
+    },
+    {
+      "batch": 386.0,
+      "episodes": 24704.0,
+      "env_interactions": 17292800.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.019067134852105077
+    },
+    {
+      "batch": 387.0,
+      "episodes": 24768.0,
+      "env_interactions": 17337600.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.021035236959263688
+    },
+    {
+      "batch": 388.0,
+      "episodes": 24832.0,
+      "env_interactions": 17382400.0,
+      "reach_rate": 0.7388392857142857,
+      "rel_policy_update": 0.02202635309890558
+    },
+    {
+      "batch": 389.0,
+      "episodes": 24896.0,
+      "env_interactions": 17427200.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.015336455769380392
+    },
+    {
+      "batch": 390.0,
+      "episodes": 24960.0,
+      "env_interactions": 17472000.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.016264660566191233
+    },
+    {
+      "batch": 391.0,
+      "episodes": 25024.0,
+      "env_interactions": 17516800.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.016793375857839053
+    },
+    {
+      "batch": 392.0,
+      "episodes": 25088.0,
+      "env_interactions": 17561600.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.017337600391679538
+    },
+    {
+      "batch": 393.0,
+      "episodes": 25152.0,
+      "env_interactions": 17606400.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.0170884944656241
+    },
+    {
+      "batch": 394.0,
+      "episodes": 25216.0,
+      "env_interactions": 17651200.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.01671245906790541
+    },
+    {
+      "batch": 395.0,
+      "episodes": 25280.0,
+      "env_interactions": 17696000.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.018767237810521274
+    },
+    {
+      "batch": 396.0,
+      "episodes": 25344.0,
+      "env_interactions": 17740800.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.01832962201540436
+    },
+    {
+      "batch": 397.0,
+      "episodes": 25408.0,
+      "env_interactions": 17785600.0,
+      "reach_rate": 0.7299107142857143,
+      "rel_policy_update": 0.01825154034123197
+    },
+    {
+      "batch": 398.0,
+      "episodes": 25472.0,
+      "env_interactions": 17830400.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.018208391610874983
+    },
+    {
+      "batch": 399.0,
+      "episodes": 25536.0,
+      "env_interactions": 17875200.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.020164712984885643
+    },
+    {
+      "batch": 400.0,
+      "episodes": 25600.0,
+      "env_interactions": 17920000.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.017570070224181215
+    },
+    {
+      "batch": 401.0,
+      "episodes": 25664.0,
+      "env_interactions": 17964800.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.01572756176290442
+    },
+    {
+      "batch": 402.0,
+      "episodes": 25728.0,
+      "env_interactions": 18009600.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.01747618684183019
+    },
+    {
+      "batch": 403.0,
+      "episodes": 25792.0,
+      "env_interactions": 18054400.0,
+      "reach_rate": 0.7477678571428571,
+      "rel_policy_update": 0.015777378211913648
+    },
+    {
+      "batch": 404.0,
+      "episodes": 25856.0,
+      "env_interactions": 18099200.0,
+      "reach_rate": 0.7254464285714286,
+      "rel_policy_update": 0.01995732707269187
+    },
+    {
+      "batch": 405.0,
+      "episodes": 25920.0,
+      "env_interactions": 18144000.0,
+      "reach_rate": 0.703125,
+      "rel_policy_update": 0.018414056986240653
+    },
+    {
+      "batch": 406.0,
+      "episodes": 25984.0,
+      "env_interactions": 18188800.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.016177423205710924
+    },
+    {
+      "batch": 407.0,
+      "episodes": 26048.0,
+      "env_interactions": 18233600.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.015515644541452841
+    },
+    {
+      "batch": 408.0,
+      "episodes": 26112.0,
+      "env_interactions": 18278400.0,
+      "reach_rate": 0.7299107142857143,
+      "rel_policy_update": 0.016882610192592847
+    },
+    {
+      "batch": 409.0,
+      "episodes": 26176.0,
+      "env_interactions": 18323200.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.015729472479493807
+    },
+    {
+      "batch": 410.0,
+      "episodes": 26240.0,
+      "env_interactions": 18368000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.01751348426072429
+    },
+    {
+      "batch": 411.0,
+      "episodes": 26304.0,
+      "env_interactions": 18412800.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.016412405132907187
+    },
+    {
+      "batch": 412.0,
+      "episodes": 26368.0,
+      "env_interactions": 18457600.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.015315467449120592
+    },
+    {
+      "batch": 413.0,
+      "episodes": 26432.0,
+      "env_interactions": 18502400.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.017194655118947643
+    },
+    {
+      "batch": 414.0,
+      "episodes": 26496.0,
+      "env_interactions": 18547200.0,
+      "reach_rate": 0.71875,
+      "rel_policy_update": 0.017484880027439496
+    },
+    {
+      "batch": 415.0,
+      "episodes": 26560.0,
+      "env_interactions": 18592000.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.019500990175156482
+    },
+    {
+      "batch": 416.0,
+      "episodes": 26624.0,
+      "env_interactions": 18636800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.01924329923373027
+    },
+    {
+      "batch": 417.0,
+      "episodes": 26688.0,
+      "env_interactions": 18681600.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.01936287470100001
+    },
+    {
+      "batch": 418.0,
+      "episodes": 26752.0,
+      "env_interactions": 18726400.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.014927261270923487
+    },
+    {
+      "batch": 419.0,
+      "episodes": 26816.0,
+      "env_interactions": 18771200.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.013811945333334411
+    },
+    {
+      "batch": 420.0,
+      "episodes": 26880.0,
+      "env_interactions": 18816000.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.01382621080613051
+    },
+    {
+      "batch": 421.0,
+      "episodes": 26944.0,
+      "env_interactions": 18860800.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.018238453852197415
+    },
+    {
+      "batch": 422.0,
+      "episodes": 27008.0,
+      "env_interactions": 18905600.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.01552594191616331
+    },
+    {
+      "batch": 423.0,
+      "episodes": 27072.0,
+      "env_interactions": 18950400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.017227372773447602
+    },
+    {
+      "batch": 424.0,
+      "episodes": 27136.0,
+      "env_interactions": 18995200.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.01452797300482772
+    },
+    {
+      "batch": 425.0,
+      "episodes": 27200.0,
+      "env_interactions": 19040000.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.015004715278573083
+    },
+    {
+      "batch": 426.0,
+      "episodes": 27264.0,
+      "env_interactions": 19084800.0,
+      "reach_rate": 0.7321428571428571,
+      "rel_policy_update": 0.014741730028287594
+    },
+    {
+      "batch": 427.0,
+      "episodes": 27328.0,
+      "env_interactions": 19129600.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.016822920995810793
+    },
+    {
+      "batch": 428.0,
+      "episodes": 27392.0,
+      "env_interactions": 19174400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.018066277278158606
+    },
+    {
+      "batch": 429.0,
+      "episodes": 27456.0,
+      "env_interactions": 19219200.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.015389383179960305
+    },
+    {
+      "batch": 430.0,
+      "episodes": 27520.0,
+      "env_interactions": 19264000.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.015053076791316523
+    },
+    {
+      "batch": 431.0,
+      "episodes": 27584.0,
+      "env_interactions": 19308800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.0154998871405504
+    },
+    {
+      "batch": 432.0,
+      "episodes": 27648.0,
+      "env_interactions": 19353600.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.016751086807652166
+    },
+    {
+      "batch": 433.0,
+      "episodes": 27712.0,
+      "env_interactions": 19398400.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.01474945425713249
+    },
+    {
+      "batch": 434.0,
+      "episodes": 27776.0,
+      "env_interactions": 19443200.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.017554117454081395
+    },
+    {
+      "batch": 435.0,
+      "episodes": 27840.0,
+      "env_interactions": 19488000.0,
+      "reach_rate": 0.7477678571428571,
+      "rel_policy_update": 0.018427278144205514
+    },
+    {
+      "batch": 436.0,
+      "episodes": 27904.0,
+      "env_interactions": 19532800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.012465132574136594
+    },
+    {
+      "batch": 437.0,
+      "episodes": 27968.0,
+      "env_interactions": 19577600.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.014806173036581013
+    },
+    {
+      "batch": 438.0,
+      "episodes": 28032.0,
+      "env_interactions": 19622400.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.016224264131647827
+    },
+    {
+      "batch": 439.0,
+      "episodes": 28096.0,
+      "env_interactions": 19667200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.01701164501697231
+    },
+    {
+      "batch": 440.0,
+      "episodes": 28160.0,
+      "env_interactions": 19712000.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.01686269913995655
+    },
+    {
+      "batch": 441.0,
+      "episodes": 28224.0,
+      "env_interactions": 19756800.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.016611247124880227
+    },
+    {
+      "batch": 442.0,
+      "episodes": 28288.0,
+      "env_interactions": 19801600.0,
+      "reach_rate": 0.7254464285714286,
+      "rel_policy_update": 0.018116437715072056
+    },
+    {
+      "batch": 443.0,
+      "episodes": 28352.0,
+      "env_interactions": 19846400.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.017737040838946998
+    },
+    {
+      "batch": 444.0,
+      "episodes": 28416.0,
+      "env_interactions": 19891200.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.015216969552155036
+    },
+    {
+      "batch": 445.0,
+      "episodes": 28480.0,
+      "env_interactions": 19936000.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.017882036540686763
+    },
+    {
+      "batch": 446.0,
+      "episodes": 28544.0,
+      "env_interactions": 19980800.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.014945894268933597
+    },
+    {
+      "batch": 447.0,
+      "episodes": 28608.0,
+      "env_interactions": 20025600.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.014888727970974368
+    },
+    {
+      "batch": 448.0,
+      "episodes": 28672.0,
+      "env_interactions": 20070400.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.016031145478290938
+    },
+    {
+      "batch": 449.0,
+      "episodes": 28736.0,
+      "env_interactions": 20115200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.017578358369652144
+    },
+    {
+      "batch": 450.0,
+      "episodes": 28800.0,
+      "env_interactions": 20160000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.018293822221827568
+    },
+    {
+      "batch": 451.0,
+      "episodes": 28864.0,
+      "env_interactions": 20204800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.017552485641787244
+    },
+    {
+      "batch": 452.0,
+      "episodes": 28928.0,
+      "env_interactions": 20249600.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.016143734093756478
+    },
+    {
+      "batch": 453.0,
+      "episodes": 28992.0,
+      "env_interactions": 20294400.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.017010393026859423
+    },
+    {
+      "batch": 454.0,
+      "episodes": 29056.0,
+      "env_interactions": 20339200.0,
+      "reach_rate": 0.7388392857142857,
+      "rel_policy_update": 0.016057636014423764
+    },
+    {
+      "batch": 455.0,
+      "episodes": 29120.0,
+      "env_interactions": 20384000.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.01729150662307464
+    },
+    {
+      "batch": 456.0,
+      "episodes": 29184.0,
+      "env_interactions": 20428800.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.013763332178107478
+    },
+    {
+      "batch": 457.0,
+      "episodes": 29248.0,
+      "env_interactions": 20473600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.013835060005369711
+    },
+    {
+      "batch": 458.0,
+      "episodes": 29312.0,
+      "env_interactions": 20518400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.017838524469097547
+    },
+    {
+      "batch": 459.0,
+      "episodes": 29376.0,
+      "env_interactions": 20563200.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.015321966655842515
+    },
+    {
+      "batch": 460.0,
+      "episodes": 29440.0,
+      "env_interactions": 20608000.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.018451250477222427
+    },
+    {
+      "batch": 461.0,
+      "episodes": 29504.0,
+      "env_interactions": 20652800.0,
+      "reach_rate": 0.7321428571428571,
+      "rel_policy_update": 0.01538179272560293
+    },
+    {
+      "batch": 462.0,
+      "episodes": 29568.0,
+      "env_interactions": 20697600.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.014421026191980057
+    },
+    {
+      "batch": 463.0,
+      "episodes": 29632.0,
+      "env_interactions": 20742400.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.013260886801042208
+    },
+    {
+      "batch": 464.0,
+      "episodes": 29696.0,
+      "env_interactions": 20787200.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.014002009061490017
+    },
+    {
+      "batch": 465.0,
+      "episodes": 29760.0,
+      "env_interactions": 20832000.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.01627512066355374
+    },
+    {
+      "batch": 466.0,
+      "episodes": 29824.0,
+      "env_interactions": 20876800.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.014154325465959275
+    },
+    {
+      "batch": 467.0,
+      "episodes": 29888.0,
+      "env_interactions": 20921600.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.014809211091532166
+    },
+    {
+      "batch": 468.0,
+      "episodes": 29952.0,
+      "env_interactions": 20966400.0,
+      "reach_rate": 0.7321428571428571,
+      "rel_policy_update": 0.016611829086377653
+    },
+    {
+      "batch": 469.0,
+      "episodes": 30016.0,
+      "env_interactions": 21011200.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.014105974275173253
+    },
+    {
+      "batch": 470.0,
+      "episodes": 30080.0,
+      "env_interactions": 21056000.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.015022235816204965
+    },
+    {
+      "batch": 471.0,
+      "episodes": 30144.0,
+      "env_interactions": 21100800.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.016834394382984917
+    },
+    {
+      "batch": 472.0,
+      "episodes": 30208.0,
+      "env_interactions": 21145600.0,
+      "reach_rate": 0.7477678571428571,
+      "rel_policy_update": 0.016719253921278165
+    },
+    {
+      "batch": 473.0,
+      "episodes": 30272.0,
+      "env_interactions": 21190400.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.015060255593922713
+    },
+    {
+      "batch": 474.0,
+      "episodes": 30336.0,
+      "env_interactions": 21235200.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.01662019326158957
+    },
+    {
+      "batch": 475.0,
+      "episodes": 30400.0,
+      "env_interactions": 21280000.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.014835235300808927
+    },
+    {
+      "batch": 476.0,
+      "episodes": 30464.0,
+      "env_interactions": 21324800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.015350367803184682
+    },
+    {
+      "batch": 477.0,
+      "episodes": 30528.0,
+      "env_interactions": 21369600.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.015192523928392718
+    },
+    {
+      "batch": 478.0,
+      "episodes": 30592.0,
+      "env_interactions": 21414400.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.01688392541447317
+    },
+    {
+      "batch": 479.0,
+      "episodes": 30656.0,
+      "env_interactions": 21459200.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.014851055855207558
+    },
+    {
+      "batch": 480.0,
+      "episodes": 30720.0,
+      "env_interactions": 21504000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.015656075630670712
+    },
+    {
+      "batch": 481.0,
+      "episodes": 30784.0,
+      "env_interactions": 21548800.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.017992752152559164
+    },
+    {
+      "batch": 482.0,
+      "episodes": 30848.0,
+      "env_interactions": 21593600.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.016332374928467185
+    },
+    {
+      "batch": 483.0,
+      "episodes": 30912.0,
+      "env_interactions": 21638400.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.018453308166571314
+    },
+    {
+      "batch": 484.0,
+      "episodes": 30976.0,
+      "env_interactions": 21683200.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.015029585089261315
+    },
+    {
+      "batch": 485.0,
+      "episodes": 31040.0,
+      "env_interactions": 21728000.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.018131348264751178
+    },
+    {
+      "batch": 486.0,
+      "episodes": 31104.0,
+      "env_interactions": 21772800.0,
+      "reach_rate": 0.7254464285714286,
+      "rel_policy_update": 0.017518941857432187
+    },
+    {
+      "batch": 487.0,
+      "episodes": 31168.0,
+      "env_interactions": 21817600.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.018232077695539972
+    },
+    {
+      "batch": 488.0,
+      "episodes": 31232.0,
+      "env_interactions": 21862400.0,
+      "reach_rate": 0.7321428571428571,
+      "rel_policy_update": 0.017333777625632412
+    },
+    {
+      "batch": 489.0,
+      "episodes": 31296.0,
+      "env_interactions": 21907200.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.014090206990311036
+    },
+    {
+      "batch": 490.0,
+      "episodes": 31360.0,
+      "env_interactions": 21952000.0,
+      "reach_rate": 0.7254464285714286,
+      "rel_policy_update": 0.017996612445900294
+    },
+    {
+      "batch": 491.0,
+      "episodes": 31424.0,
+      "env_interactions": 21996800.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.01672503109774296
+    },
+    {
+      "batch": 492.0,
+      "episodes": 31488.0,
+      "env_interactions": 22041600.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.018273444884090134
+    },
+    {
+      "batch": 493.0,
+      "episodes": 31552.0,
+      "env_interactions": 22086400.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.016676247921951427
+    },
+    {
+      "batch": 494.0,
+      "episodes": 31616.0,
+      "env_interactions": 22131200.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.015709976150433524
+    },
+    {
+      "batch": 495.0,
+      "episodes": 31680.0,
+      "env_interactions": 22176000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.016942435650331433
+    },
+    {
+      "batch": 496.0,
+      "episodes": 31744.0,
+      "env_interactions": 22220800.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.019851958532141844
+    },
+    {
+      "batch": 497.0,
+      "episodes": 31808.0,
+      "env_interactions": 22265600.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.016851618112732683
+    },
+    {
+      "batch": 498.0,
+      "episodes": 31872.0,
+      "env_interactions": 22310400.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.017669599479199778
+    },
+    {
+      "batch": 499.0,
+      "episodes": 31936.0,
+      "env_interactions": 22355200.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.014390315936618533
+    },
+    {
+      "batch": 500.0,
+      "episodes": 32000.0,
+      "env_interactions": 22400000.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.014649219538127966
+    },
+    {
+      "batch": 501.0,
+      "episodes": 32064.0,
+      "env_interactions": 22444800.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.016277880186446818
+    },
+    {
+      "batch": 502.0,
+      "episodes": 32128.0,
+      "env_interactions": 22489600.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.015467578032123997
+    },
+    {
+      "batch": 503.0,
+      "episodes": 32192.0,
+      "env_interactions": 22534400.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.017679040347083452
+    },
+    {
+      "batch": 504.0,
+      "episodes": 32256.0,
+      "env_interactions": 22579200.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.018712386656421512
+    },
+    {
+      "batch": 505.0,
+      "episodes": 32320.0,
+      "env_interactions": 22624000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.011846472192374297
+    },
+    {
+      "batch": 506.0,
+      "episodes": 32384.0,
+      "env_interactions": 22668800.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.01874797585405272
+    },
+    {
+      "batch": 507.0,
+      "episodes": 32448.0,
+      "env_interactions": 22713600.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.016479381214370266
+    },
+    {
+      "batch": 508.0,
+      "episodes": 32512.0,
+      "env_interactions": 22758400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.015360066052184509
+    },
+    {
+      "batch": 509.0,
+      "episodes": 32576.0,
+      "env_interactions": 22803200.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.016185560842369353
+    },
+    {
+      "batch": 510.0,
+      "episodes": 32640.0,
+      "env_interactions": 22848000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.01514046947520658
+    },
+    {
+      "batch": 511.0,
+      "episodes": 32704.0,
+      "env_interactions": 22892800.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.01619123306157824
+    },
+    {
+      "batch": 512.0,
+      "episodes": 32768.0,
+      "env_interactions": 22937600.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.01271056889043645
+    },
+    {
+      "batch": 513.0,
+      "episodes": 32832.0,
+      "env_interactions": 22982400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.014177052659955587
+    },
+    {
+      "batch": 514.0,
+      "episodes": 32896.0,
+      "env_interactions": 23027200.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.011760940820066457
+    },
+    {
+      "batch": 515.0,
+      "episodes": 32960.0,
+      "env_interactions": 23072000.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.01464490072813261
+    },
+    {
+      "batch": 516.0,
+      "episodes": 33024.0,
+      "env_interactions": 23116800.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.01769363925212598
+    },
+    {
+      "batch": 517.0,
+      "episodes": 33088.0,
+      "env_interactions": 23161600.0,
+      "reach_rate": 0.7433035714285714,
+      "rel_policy_update": 0.014784530157624707
+    },
+    {
+      "batch": 518.0,
+      "episodes": 33152.0,
+      "env_interactions": 23206400.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.015042440200181906
+    },
+    {
+      "batch": 519.0,
+      "episodes": 33216.0,
+      "env_interactions": 23251200.0,
+      "reach_rate": 0.7276785714285714,
+      "rel_policy_update": 0.01574736886966217
+    },
+    {
+      "batch": 520.0,
+      "episodes": 33280.0,
+      "env_interactions": 23296000.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.01608363540818668
+    },
+    {
+      "batch": 521.0,
+      "episodes": 33344.0,
+      "env_interactions": 23340800.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.015436229297383324
+    },
+    {
+      "batch": 522.0,
+      "episodes": 33408.0,
+      "env_interactions": 23385600.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.017279964488226957
+    },
+    {
+      "batch": 523.0,
+      "episodes": 33472.0,
+      "env_interactions": 23430400.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.01390660138697534
+    },
+    {
+      "batch": 524.0,
+      "episodes": 33536.0,
+      "env_interactions": 23475200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.01770782249374905
+    },
+    {
+      "batch": 525.0,
+      "episodes": 33600.0,
+      "env_interactions": 23520000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.014297961501066245
+    },
+    {
+      "batch": 526.0,
+      "episodes": 33664.0,
+      "env_interactions": 23564800.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.017044633669422535
+    },
+    {
+      "batch": 527.0,
+      "episodes": 33728.0,
+      "env_interactions": 23609600.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.015427037698190557
+    },
+    {
+      "batch": 528.0,
+      "episodes": 33792.0,
+      "env_interactions": 23654400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.017265845845567392
+    },
+    {
+      "batch": 529.0,
+      "episodes": 33856.0,
+      "env_interactions": 23699200.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.01891373859781407
+    },
+    {
+      "batch": 530.0,
+      "episodes": 33920.0,
+      "env_interactions": 23744000.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.016040303313329358
+    },
+    {
+      "batch": 531.0,
+      "episodes": 33984.0,
+      "env_interactions": 23788800.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.014262306395805743
+    },
+    {
+      "batch": 532.0,
+      "episodes": 34048.0,
+      "env_interactions": 23833600.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.01846869514472344
+    },
+    {
+      "batch": 533.0,
+      "episodes": 34112.0,
+      "env_interactions": 23878400.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.01688555245484261
+    },
+    {
+      "batch": 534.0,
+      "episodes": 34176.0,
+      "env_interactions": 23923200.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.01610677214387383
+    },
+    {
+      "batch": 535.0,
+      "episodes": 34240.0,
+      "env_interactions": 23968000.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.017669904747053274
+    },
+    {
+      "batch": 536.0,
+      "episodes": 34304.0,
+      "env_interactions": 24012800.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.01693308944335051
+    },
+    {
+      "batch": 537.0,
+      "episodes": 34368.0,
+      "env_interactions": 24057600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.016296900211078092
+    },
+    {
+      "batch": 538.0,
+      "episodes": 34432.0,
+      "env_interactions": 24102400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.01493994229629099
+    },
+    {
+      "batch": 539.0,
+      "episodes": 34496.0,
+      "env_interactions": 24147200.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.018302256726877294
+    },
+    {
+      "batch": 540.0,
+      "episodes": 34560.0,
+      "env_interactions": 24192000.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.016069820872760106
+    },
+    {
+      "batch": 541.0,
+      "episodes": 34624.0,
+      "env_interactions": 24236800.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.01475808412148582
+    },
+    {
+      "batch": 542.0,
+      "episodes": 34688.0,
+      "env_interactions": 24281600.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.01632643501032678
+    },
+    {
+      "batch": 543.0,
+      "episodes": 34752.0,
+      "env_interactions": 24326400.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.012355495284846448
+    },
+    {
+      "batch": 544.0,
+      "episodes": 34816.0,
+      "env_interactions": 24371200.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.01688332713286664
+    },
+    {
+      "batch": 545.0,
+      "episodes": 34880.0,
+      "env_interactions": 24416000.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.013495394388435123
+    },
+    {
+      "batch": 546.0,
+      "episodes": 34944.0,
+      "env_interactions": 24460800.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.015192207403107212
+    },
+    {
+      "batch": 547.0,
+      "episodes": 35008.0,
+      "env_interactions": 24505600.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.014471624100460302
+    },
+    {
+      "batch": 548.0,
+      "episodes": 35072.0,
+      "env_interactions": 24550400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.012778168205944266
+    },
+    {
+      "batch": 549.0,
+      "episodes": 35136.0,
+      "env_interactions": 24595200.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.015355571071156232
+    },
+    {
+      "batch": 550.0,
+      "episodes": 35200.0,
+      "env_interactions": 24640000.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.016664552647077804
+    },
+    {
+      "batch": 551.0,
+      "episodes": 35264.0,
+      "env_interactions": 24684800.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.014870643059277851
+    },
+    {
+      "batch": 552.0,
+      "episodes": 35328.0,
+      "env_interactions": 24729600.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.015428423379776924
+    },
+    {
+      "batch": 553.0,
+      "episodes": 35392.0,
+      "env_interactions": 24774400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.017723086869537837
+    },
+    {
+      "batch": 554.0,
+      "episodes": 35456.0,
+      "env_interactions": 24819200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.013924061336472985
+    },
+    {
+      "batch": 555.0,
+      "episodes": 35520.0,
+      "env_interactions": 24864000.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.01544003016739635
+    },
+    {
+      "batch": 556.0,
+      "episodes": 35584.0,
+      "env_interactions": 24908800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.016612154060916744
+    },
+    {
+      "batch": 557.0,
+      "episodes": 35648.0,
+      "env_interactions": 24953600.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.016156449182622292
+    },
+    {
+      "batch": 558.0,
+      "episodes": 35712.0,
+      "env_interactions": 24998400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.015806348549994367
+    },
+    {
+      "batch": 559.0,
+      "episodes": 35776.0,
+      "env_interactions": 25043200.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.014607024756973178
+    },
+    {
+      "batch": 560.0,
+      "episodes": 35840.0,
+      "env_interactions": 25088000.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.015594442889869685
+    },
+    {
+      "batch": 561.0,
+      "episodes": 35904.0,
+      "env_interactions": 25132800.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.012521309806345925
+    },
+    {
+      "batch": 562.0,
+      "episodes": 35968.0,
+      "env_interactions": 25177600.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.013569650744967899
+    },
+    {
+      "batch": 563.0,
+      "episodes": 36032.0,
+      "env_interactions": 25222400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.012515131726439236
+    },
+    {
+      "batch": 564.0,
+      "episodes": 36096.0,
+      "env_interactions": 25267200.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.01440410599150972
+    },
+    {
+      "batch": 565.0,
+      "episodes": 36160.0,
+      "env_interactions": 25312000.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.01635592042229621
+    },
+    {
+      "batch": 566.0,
+      "episodes": 36224.0,
+      "env_interactions": 25356800.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.015045238654000597
+    },
+    {
+      "batch": 567.0,
+      "episodes": 36288.0,
+      "env_interactions": 25401600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.012241463963307993
+    },
+    {
+      "batch": 568.0,
+      "episodes": 36352.0,
+      "env_interactions": 25446400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.01498985621457249
+    },
+    {
+      "batch": 569.0,
+      "episodes": 36416.0,
+      "env_interactions": 25491200.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.015442218439790397
+    },
+    {
+      "batch": 570.0,
+      "episodes": 36480.0,
+      "env_interactions": 25536000.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.014521707074573512
+    },
+    {
+      "batch": 571.0,
+      "episodes": 36544.0,
+      "env_interactions": 25580800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.014239694018298487
+    },
+    {
+      "batch": 572.0,
+      "episodes": 36608.0,
+      "env_interactions": 25625600.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.014257426132242469
+    },
+    {
+      "batch": 573.0,
+      "episodes": 36672.0,
+      "env_interactions": 25670400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.017161783266467816
+    },
+    {
+      "batch": 574.0,
+      "episodes": 36736.0,
+      "env_interactions": 25715200.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.012561220704987186
+    },
+    {
+      "batch": 575.0,
+      "episodes": 36800.0,
+      "env_interactions": 25760000.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.01454729713003248
+    },
+    {
+      "batch": 576.0,
+      "episodes": 36864.0,
+      "env_interactions": 25804800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.015743160469188035
+    },
+    {
+      "batch": 577.0,
+      "episodes": 36928.0,
+      "env_interactions": 25849600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.018862114587466772
+    },
+    {
+      "batch": 578.0,
+      "episodes": 36992.0,
+      "env_interactions": 25894400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.01486775969399273
+    },
+    {
+      "batch": 579.0,
+      "episodes": 37056.0,
+      "env_interactions": 25939200.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.018081171365385187
+    },
+    {
+      "batch": 580.0,
+      "episodes": 37120.0,
+      "env_interactions": 25984000.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.016076033183039348
+    },
+    {
+      "batch": 581.0,
+      "episodes": 37184.0,
+      "env_interactions": 26028800.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.01278489425008213
+    },
+    {
+      "batch": 582.0,
+      "episodes": 37248.0,
+      "env_interactions": 26073600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.013691211115321176
+    },
+    {
+      "batch": 583.0,
+      "episodes": 37312.0,
+      "env_interactions": 26118400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.012871389313282534
+    },
+    {
+      "batch": 584.0,
+      "episodes": 37376.0,
+      "env_interactions": 26163200.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.012199763912846023
+    },
+    {
+      "batch": 585.0,
+      "episodes": 37440.0,
+      "env_interactions": 26208000.0,
+      "reach_rate": 0.8102678571428571,
+      "rel_policy_update": 0.014684474995252914
+    },
+    {
+      "batch": 586.0,
+      "episodes": 37504.0,
+      "env_interactions": 26252800.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.012036081293455469
+    },
+    {
+      "batch": 587.0,
+      "episodes": 37568.0,
+      "env_interactions": 26297600.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.015508600735820648
+    },
+    {
+      "batch": 588.0,
+      "episodes": 37632.0,
+      "env_interactions": 26342400.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.016299499054083295
+    },
+    {
+      "batch": 589.0,
+      "episodes": 37696.0,
+      "env_interactions": 26387200.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.014515408894886637
+    },
+    {
+      "batch": 590.0,
+      "episodes": 37760.0,
+      "env_interactions": 26432000.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.015075057568731544
+    },
+    {
+      "batch": 591.0,
+      "episodes": 37824.0,
+      "env_interactions": 26476800.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.015223703050663914
+    },
+    {
+      "batch": 592.0,
+      "episodes": 37888.0,
+      "env_interactions": 26521600.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.015981581515124656
+    },
+    {
+      "batch": 593.0,
+      "episodes": 37952.0,
+      "env_interactions": 26566400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.017975174636252665
+    },
+    {
+      "batch": 594.0,
+      "episodes": 38016.0,
+      "env_interactions": 26611200.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.012512094561369203
+    },
+    {
+      "batch": 595.0,
+      "episodes": 38080.0,
+      "env_interactions": 26656000.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.012262864897330647
+    },
+    {
+      "batch": 596.0,
+      "episodes": 38144.0,
+      "env_interactions": 26700800.0,
+      "reach_rate": 0.8013392857142857,
+      "rel_policy_update": 0.013801078187864121
+    },
+    {
+      "batch": 597.0,
+      "episodes": 38208.0,
+      "env_interactions": 26745600.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.015249705173176866
+    },
+    {
+      "batch": 598.0,
+      "episodes": 38272.0,
+      "env_interactions": 26790400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.013734953083538184
+    },
+    {
+      "batch": 599.0,
+      "episodes": 38336.0,
+      "env_interactions": 26835200.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.015611186980825425
+    },
+    {
+      "batch": 600.0,
+      "episodes": 38400.0,
+      "env_interactions": 26880000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.012491346577595656
+    },
+    {
+      "batch": 601.0,
+      "episodes": 38464.0,
+      "env_interactions": 26924800.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.0154564098366102
+    },
+    {
+      "batch": 602.0,
+      "episodes": 38528.0,
+      "env_interactions": 26969600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.014029406843960646
+    },
+    {
+      "batch": 603.0,
+      "episodes": 38592.0,
+      "env_interactions": 27014400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.012412974317508721
+    },
+    {
+      "batch": 604.0,
+      "episodes": 38656.0,
+      "env_interactions": 27059200.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.012862534302745582
+    },
+    {
+      "batch": 605.0,
+      "episodes": 38720.0,
+      "env_interactions": 27104000.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.01747537855122511
+    },
+    {
+      "batch": 606.0,
+      "episodes": 38784.0,
+      "env_interactions": 27148800.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.015023115536594684
+    },
+    {
+      "batch": 607.0,
+      "episodes": 38848.0,
+      "env_interactions": 27193600.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.01266026183017487
+    },
+    {
+      "batch": 608.0,
+      "episodes": 38912.0,
+      "env_interactions": 27238400.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.014990630678299708
+    },
+    {
+      "batch": 609.0,
+      "episodes": 38976.0,
+      "env_interactions": 27283200.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.013321539005391
+    },
+    {
+      "batch": 610.0,
+      "episodes": 39040.0,
+      "env_interactions": 27328000.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.015525967029159746
+    },
+    {
+      "batch": 611.0,
+      "episodes": 39104.0,
+      "env_interactions": 27372800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.015287906353713113
+    },
+    {
+      "batch": 612.0,
+      "episodes": 39168.0,
+      "env_interactions": 27417600.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.014935247619758375
+    },
+    {
+      "batch": 613.0,
+      "episodes": 39232.0,
+      "env_interactions": 27462400.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.013618551467505553
+    },
+    {
+      "batch": 614.0,
+      "episodes": 39296.0,
+      "env_interactions": 27507200.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.014510036218277476
+    },
+    {
+      "batch": 615.0,
+      "episodes": 39360.0,
+      "env_interactions": 27552000.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.01405306652329573
+    },
+    {
+      "batch": 616.0,
+      "episodes": 39424.0,
+      "env_interactions": 27596800.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.015019783008985847
+    },
+    {
+      "batch": 617.0,
+      "episodes": 39488.0,
+      "env_interactions": 27641600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.013504920981804024
+    },
+    {
+      "batch": 618.0,
+      "episodes": 39552.0,
+      "env_interactions": 27686400.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.014413327587896511
+    },
+    {
+      "batch": 619.0,
+      "episodes": 39616.0,
+      "env_interactions": 27731200.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.01428083644281694
+    },
+    {
+      "batch": 620.0,
+      "episodes": 39680.0,
+      "env_interactions": 27776000.0,
+      "reach_rate": 0.7388392857142857,
+      "rel_policy_update": 0.014751672887632527
+    },
+    {
+      "batch": 621.0,
+      "episodes": 39744.0,
+      "env_interactions": 27820800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.012637438426066157
+    },
+    {
+      "batch": 622.0,
+      "episodes": 39808.0,
+      "env_interactions": 27865600.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.013655952253466608
+    },
+    {
+      "batch": 623.0,
+      "episodes": 39872.0,
+      "env_interactions": 27910400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.01403457793692276
+    },
+    {
+      "batch": 624.0,
+      "episodes": 39936.0,
+      "env_interactions": 27955200.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.01395822132740053
+    },
+    {
+      "batch": 625.0,
+      "episodes": 40000.0,
+      "env_interactions": 28000000.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.013426036695178653
+    },
+    {
+      "batch": 626.0,
+      "episodes": 40064.0,
+      "env_interactions": 28044800.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.013971274925609936
+    },
+    {
+      "batch": 627.0,
+      "episodes": 40128.0,
+      "env_interactions": 28089600.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.012759086515195826
+    },
+    {
+      "batch": 628.0,
+      "episodes": 40192.0,
+      "env_interactions": 28134400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.012353948957680357
+    },
+    {
+      "batch": 629.0,
+      "episodes": 40256.0,
+      "env_interactions": 28179200.0,
+      "reach_rate": 0.734375,
+      "rel_policy_update": 0.013090261782662994
+    },
+    {
+      "batch": 630.0,
+      "episodes": 40320.0,
+      "env_interactions": 28224000.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.013675811975693003
+    },
+    {
+      "batch": 631.0,
+      "episodes": 40384.0,
+      "env_interactions": 28268800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.014062644826243817
+    },
+    {
+      "batch": 632.0,
+      "episodes": 40448.0,
+      "env_interactions": 28313600.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.012589104456341963
+    },
+    {
+      "batch": 633.0,
+      "episodes": 40512.0,
+      "env_interactions": 28358400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.015098457780743979
+    },
+    {
+      "batch": 634.0,
+      "episodes": 40576.0,
+      "env_interactions": 28403200.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.015835259928385272
+    },
+    {
+      "batch": 635.0,
+      "episodes": 40640.0,
+      "env_interactions": 28448000.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.01262520544958395
+    },
+    {
+      "batch": 636.0,
+      "episodes": 40704.0,
+      "env_interactions": 28492800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.012389004126314844
+    },
+    {
+      "batch": 637.0,
+      "episodes": 40768.0,
+      "env_interactions": 28537600.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.01290650385838891
+    },
+    {
+      "batch": 638.0,
+      "episodes": 40832.0,
+      "env_interactions": 28582400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.012140050919565363
+    },
+    {
+      "batch": 639.0,
+      "episodes": 40896.0,
+      "env_interactions": 28627200.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.013236574890900563
+    },
+    {
+      "batch": 640.0,
+      "episodes": 40960.0,
+      "env_interactions": 28672000.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.016510358830492754
+    },
+    {
+      "batch": 641.0,
+      "episodes": 41024.0,
+      "env_interactions": 28716800.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.013132310738497424
+    },
+    {
+      "batch": 642.0,
+      "episodes": 41088.0,
+      "env_interactions": 28761600.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.012991474735088519
+    },
+    {
+      "batch": 643.0,
+      "episodes": 41152.0,
+      "env_interactions": 28806400.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.012563139895378148
+    },
+    {
+      "batch": 644.0,
+      "episodes": 41216.0,
+      "env_interactions": 28851200.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.013565464476582524
+    },
+    {
+      "batch": 645.0,
+      "episodes": 41280.0,
+      "env_interactions": 28896000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.013389477990299917
+    },
+    {
+      "batch": 646.0,
+      "episodes": 41344.0,
+      "env_interactions": 28940800.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.013537113518803935
+    },
+    {
+      "batch": 647.0,
+      "episodes": 41408.0,
+      "env_interactions": 28985600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.013017035584056848
+    },
+    {
+      "batch": 648.0,
+      "episodes": 41472.0,
+      "env_interactions": 29030400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.013465479352586145
+    },
+    {
+      "batch": 649.0,
+      "episodes": 41536.0,
+      "env_interactions": 29075200.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.010137327343215414
+    },
+    {
+      "batch": 650.0,
+      "episodes": 41600.0,
+      "env_interactions": 29120000.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.015345104684277496
+    },
+    {
+      "batch": 651.0,
+      "episodes": 41664.0,
+      "env_interactions": 29164800.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.01339641180680635
+    },
+    {
+      "batch": 652.0,
+      "episodes": 41728.0,
+      "env_interactions": 29209600.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.012981242711202197
+    },
+    {
+      "batch": 653.0,
+      "episodes": 41792.0,
+      "env_interactions": 29254400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.013518392976233895
+    },
+    {
+      "batch": 654.0,
+      "episodes": 41856.0,
+      "env_interactions": 29299200.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.013667201162411326
+    },
+    {
+      "batch": 655.0,
+      "episodes": 41920.0,
+      "env_interactions": 29344000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.01349697845916736
+    },
+    {
+      "batch": 656.0,
+      "episodes": 41984.0,
+      "env_interactions": 29388800.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.012664008115705505
+    },
+    {
+      "batch": 657.0,
+      "episodes": 42048.0,
+      "env_interactions": 29433600.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.013092883938468093
+    },
+    {
+      "batch": 658.0,
+      "episodes": 42112.0,
+      "env_interactions": 29478400.0,
+      "reach_rate": 0.7299107142857143,
+      "rel_policy_update": 0.014420034098108638
+    },
+    {
+      "batch": 659.0,
+      "episodes": 42176.0,
+      "env_interactions": 29523200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.012764554997460844
+    },
+    {
+      "batch": 660.0,
+      "episodes": 42240.0,
+      "env_interactions": 29568000.0,
+      "reach_rate": 0.7477678571428571,
+      "rel_policy_update": 0.012163139295302477
+    },
+    {
+      "batch": 661.0,
+      "episodes": 42304.0,
+      "env_interactions": 29612800.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.01459528451365656
+    },
+    {
+      "batch": 662.0,
+      "episodes": 42368.0,
+      "env_interactions": 29657600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.014022494235609894
+    },
+    {
+      "batch": 663.0,
+      "episodes": 42432.0,
+      "env_interactions": 29702400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.011332694857276995
+    },
+    {
+      "batch": 664.0,
+      "episodes": 42496.0,
+      "env_interactions": 29747200.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.013285319248821401
+    },
+    {
+      "batch": 665.0,
+      "episodes": 42560.0,
+      "env_interactions": 29792000.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.013251858577067283
+    },
+    {
+      "batch": 666.0,
+      "episodes": 42624.0,
+      "env_interactions": 29836800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.011132229505407942
+    },
+    {
+      "batch": 667.0,
+      "episodes": 42688.0,
+      "env_interactions": 29881600.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.013195687743737777
+    },
+    {
+      "batch": 668.0,
+      "episodes": 42752.0,
+      "env_interactions": 29926400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.011768516410917643
+    },
+    {
+      "batch": 669.0,
+      "episodes": 42816.0,
+      "env_interactions": 29971200.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.013425953747764853
+    },
+    {
+      "batch": 670.0,
+      "episodes": 42880.0,
+      "env_interactions": 30016000.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.014617948121028486
+    },
+    {
+      "batch": 671.0,
+      "episodes": 42944.0,
+      "env_interactions": 30060800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.013771707520827434
+    },
+    {
+      "batch": 672.0,
+      "episodes": 43008.0,
+      "env_interactions": 30105600.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.01236395356271835
+    },
+    {
+      "batch": 673.0,
+      "episodes": 43072.0,
+      "env_interactions": 30150400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.011939921458256883
+    },
+    {
+      "batch": 674.0,
+      "episodes": 43136.0,
+      "env_interactions": 30195200.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.011224037598626358
+    },
+    {
+      "batch": 675.0,
+      "episodes": 43200.0,
+      "env_interactions": 30240000.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.013847014842116109
+    },
+    {
+      "batch": 676.0,
+      "episodes": 43264.0,
+      "env_interactions": 30284800.0,
+      "reach_rate": 0.7388392857142857,
+      "rel_policy_update": 0.012937389032507431
+    },
+    {
+      "batch": 677.0,
+      "episodes": 43328.0,
+      "env_interactions": 30329600.0,
+      "reach_rate": 0.8013392857142857,
+      "rel_policy_update": 0.010018930655398222
+    },
+    {
+      "batch": 678.0,
+      "episodes": 43392.0,
+      "env_interactions": 30374400.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.011633992576869083
+    },
+    {
+      "batch": 679.0,
+      "episodes": 43456.0,
+      "env_interactions": 30419200.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.012362301000947757
+    },
+    {
+      "batch": 680.0,
+      "episodes": 43520.0,
+      "env_interactions": 30464000.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.014297066520333522
+    },
+    {
+      "batch": 681.0,
+      "episodes": 43584.0,
+      "env_interactions": 30508800.0,
+      "reach_rate": 0.7566964285714286,
+      "rel_policy_update": 0.013437839834423898
+    },
+    {
+      "batch": 682.0,
+      "episodes": 43648.0,
+      "env_interactions": 30553600.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.011710784109768696
+    },
+    {
+      "batch": 683.0,
+      "episodes": 43712.0,
+      "env_interactions": 30598400.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.011662385173869569
+    },
+    {
+      "batch": 684.0,
+      "episodes": 43776.0,
+      "env_interactions": 30643200.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.012056712349424629
+    },
+    {
+      "batch": 685.0,
+      "episodes": 43840.0,
+      "env_interactions": 30688000.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.016300172486423417
+    },
+    {
+      "batch": 686.0,
+      "episodes": 43904.0,
+      "env_interactions": 30732800.0,
+      "reach_rate": 0.7477678571428571,
+      "rel_policy_update": 0.01177665982508034
+    },
+    {
+      "batch": 687.0,
+      "episodes": 43968.0,
+      "env_interactions": 30777600.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.013570206247078087
+    },
+    {
+      "batch": 688.0,
+      "episodes": 44032.0,
+      "env_interactions": 30822400.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.01181494068209723
+    },
+    {
+      "batch": 689.0,
+      "episodes": 44096.0,
+      "env_interactions": 30867200.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.011813377359511682
+    },
+    {
+      "batch": 690.0,
+      "episodes": 44160.0,
+      "env_interactions": 30912000.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.013999539196944953
+    },
+    {
+      "batch": 691.0,
+      "episodes": 44224.0,
+      "env_interactions": 30956800.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.01379987798861807
+    },
+    {
+      "batch": 692.0,
+      "episodes": 44288.0,
+      "env_interactions": 31001600.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.012704459632473462
+    },
+    {
+      "batch": 693.0,
+      "episodes": 44352.0,
+      "env_interactions": 31046400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.013297180727531745
+    },
+    {
+      "batch": 694.0,
+      "episodes": 44416.0,
+      "env_interactions": 31091200.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.012836815580674706
+    },
+    {
+      "batch": 695.0,
+      "episodes": 44480.0,
+      "env_interactions": 31136000.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.012214585287211683
+    },
+    {
+      "batch": 696.0,
+      "episodes": 44544.0,
+      "env_interactions": 31180800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.01130361586982888
+    },
+    {
+      "batch": 697.0,
+      "episodes": 44608.0,
+      "env_interactions": 31225600.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.010736344947016732
+    },
+    {
+      "batch": 698.0,
+      "episodes": 44672.0,
+      "env_interactions": 31270400.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.010961105851466956
+    },
+    {
+      "batch": 699.0,
+      "episodes": 44736.0,
+      "env_interactions": 31315200.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.012393089443225237
+    },
+    {
+      "batch": 700.0,
+      "episodes": 44800.0,
+      "env_interactions": 31360000.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.012249167647305123
+    },
+    {
+      "batch": 701.0,
+      "episodes": 44864.0,
+      "env_interactions": 31404800.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.012492131144252377
+    },
+    {
+      "batch": 702.0,
+      "episodes": 44928.0,
+      "env_interactions": 31449600.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.010832107679685428
+    },
+    {
+      "batch": 703.0,
+      "episodes": 44992.0,
+      "env_interactions": 31494400.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.01502959482110754
+    },
+    {
+      "batch": 704.0,
+      "episodes": 45056.0,
+      "env_interactions": 31539200.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.013220386444230509
+    },
+    {
+      "batch": 705.0,
+      "episodes": 45120.0,
+      "env_interactions": 31584000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.013193025232024421
+    },
+    {
+      "batch": 706.0,
+      "episodes": 45184.0,
+      "env_interactions": 31628800.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.010243905895169814
+    },
+    {
+      "batch": 707.0,
+      "episodes": 45248.0,
+      "env_interactions": 31673600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.011311687554914582
+    },
+    {
+      "batch": 708.0,
+      "episodes": 45312.0,
+      "env_interactions": 31718400.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.013831835104619104
+    },
+    {
+      "batch": 709.0,
+      "episodes": 45376.0,
+      "env_interactions": 31763200.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.011951725530589413
+    },
+    {
+      "batch": 710.0,
+      "episodes": 45440.0,
+      "env_interactions": 31808000.0,
+      "reach_rate": 0.8125,
+      "rel_policy_update": 0.009554403529882413
+    },
+    {
+      "batch": 711.0,
+      "episodes": 45504.0,
+      "env_interactions": 31852800.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.010821013926131537
+    },
+    {
+      "batch": 712.0,
+      "episodes": 45568.0,
+      "env_interactions": 31897600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.011851567530778402
+    },
+    {
+      "batch": 713.0,
+      "episodes": 45632.0,
+      "env_interactions": 31942400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.01227634344786717
+    },
+    {
+      "batch": 714.0,
+      "episodes": 45696.0,
+      "env_interactions": 31987200.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.012433629280884905
+    },
+    {
+      "batch": 715.0,
+      "episodes": 45760.0,
+      "env_interactions": 32032000.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.012254738851953181
+    },
+    {
+      "batch": 716.0,
+      "episodes": 45824.0,
+      "env_interactions": 32076800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.013391700280065652
+    },
+    {
+      "batch": 717.0,
+      "episodes": 45888.0,
+      "env_interactions": 32121600.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.013168135258271244
+    },
+    {
+      "batch": 718.0,
+      "episodes": 45952.0,
+      "env_interactions": 32166400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010928503331063641
+    },
+    {
+      "batch": 719.0,
+      "episodes": 46016.0,
+      "env_interactions": 32211200.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.011943563513904076
+    },
+    {
+      "batch": 720.0,
+      "episodes": 46080.0,
+      "env_interactions": 32256000.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.013264988765748628
+    },
+    {
+      "batch": 721.0,
+      "episodes": 46144.0,
+      "env_interactions": 32300800.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.010225937867844192
+    },
+    {
+      "batch": 722.0,
+      "episodes": 46208.0,
+      "env_interactions": 32345600.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.012187394438146171
+    },
+    {
+      "batch": 723.0,
+      "episodes": 46272.0,
+      "env_interactions": 32390400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.012754535224686746
+    },
+    {
+      "batch": 724.0,
+      "episodes": 46336.0,
+      "env_interactions": 32435200.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.015640983355612308
+    },
+    {
+      "batch": 725.0,
+      "episodes": 46400.0,
+      "env_interactions": 32480000.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.011430134415046866
+    },
+    {
+      "batch": 726.0,
+      "episodes": 46464.0,
+      "env_interactions": 32524800.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.015021106891917036
+    },
+    {
+      "batch": 727.0,
+      "episodes": 46528.0,
+      "env_interactions": 32569600.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.012573129971654036
+    },
+    {
+      "batch": 728.0,
+      "episodes": 46592.0,
+      "env_interactions": 32614400.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.014370491902048588
+    },
+    {
+      "batch": 729.0,
+      "episodes": 46656.0,
+      "env_interactions": 32659200.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.012390604586142941
+    },
+    {
+      "batch": 730.0,
+      "episodes": 46720.0,
+      "env_interactions": 32704000.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.013465829264132504
+    },
+    {
+      "batch": 731.0,
+      "episodes": 46784.0,
+      "env_interactions": 32748800.0,
+      "reach_rate": 0.8191964285714286,
+      "rel_policy_update": 0.013720708015385287
+    },
+    {
+      "batch": 732.0,
+      "episodes": 46848.0,
+      "env_interactions": 32793600.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.010905809812608507
+    },
+    {
+      "batch": 733.0,
+      "episodes": 46912.0,
+      "env_interactions": 32838400.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.014136511176575743
+    },
+    {
+      "batch": 734.0,
+      "episodes": 46976.0,
+      "env_interactions": 32883200.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.010788545817084777
+    },
+    {
+      "batch": 735.0,
+      "episodes": 47040.0,
+      "env_interactions": 32928000.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.012429017440902718
+    },
+    {
+      "batch": 736.0,
+      "episodes": 47104.0,
+      "env_interactions": 32972800.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.01126023862023667
+    },
+    {
+      "batch": 737.0,
+      "episodes": 47168.0,
+      "env_interactions": 33017600.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.012454041453776316
+    },
+    {
+      "batch": 738.0,
+      "episodes": 47232.0,
+      "env_interactions": 33062400.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.013620917181523367
+    },
+    {
+      "batch": 739.0,
+      "episodes": 47296.0,
+      "env_interactions": 33107200.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.012414066423094035
+    },
+    {
+      "batch": 740.0,
+      "episodes": 47360.0,
+      "env_interactions": 33152000.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.013073219134333187
+    },
+    {
+      "batch": 741.0,
+      "episodes": 47424.0,
+      "env_interactions": 33196800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.014371369791101214
+    },
+    {
+      "batch": 742.0,
+      "episodes": 47488.0,
+      "env_interactions": 33241600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010647492195956544
+    },
+    {
+      "batch": 743.0,
+      "episodes": 47552.0,
+      "env_interactions": 33286400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.012337722466507595
+    },
+    {
+      "batch": 744.0,
+      "episodes": 47616.0,
+      "env_interactions": 33331200.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.012364849053250249
+    },
+    {
+      "batch": 745.0,
+      "episodes": 47680.0,
+      "env_interactions": 33376000.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.01190301076350252
+    },
+    {
+      "batch": 746.0,
+      "episodes": 47744.0,
+      "env_interactions": 33420800.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.013277166572377099
+    },
+    {
+      "batch": 747.0,
+      "episodes": 47808.0,
+      "env_interactions": 33465600.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.013845495102078846
+    },
+    {
+      "batch": 748.0,
+      "episodes": 47872.0,
+      "env_interactions": 33510400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.01314407777727332
+    },
+    {
+      "batch": 749.0,
+      "episodes": 47936.0,
+      "env_interactions": 33555200.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.011986869848017041
+    },
+    {
+      "batch": 750.0,
+      "episodes": 48000.0,
+      "env_interactions": 33600000.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.011590074167903953
+    },
+    {
+      "batch": 751.0,
+      "episodes": 48064.0,
+      "env_interactions": 33644800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.012005302626462612
+    },
+    {
+      "batch": 752.0,
+      "episodes": 48128.0,
+      "env_interactions": 33689600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.012498075718408025
+    },
+    {
+      "batch": 753.0,
+      "episodes": 48192.0,
+      "env_interactions": 33734400.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.012168771656078568
+    },
+    {
+      "batch": 754.0,
+      "episodes": 48256.0,
+      "env_interactions": 33779200.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.01081390467796226
+    },
+    {
+      "batch": 755.0,
+      "episodes": 48320.0,
+      "env_interactions": 33824000.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.011459587625382848
+    },
+    {
+      "batch": 756.0,
+      "episodes": 48384.0,
+      "env_interactions": 33868800.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.011774852199643042
+    },
+    {
+      "batch": 757.0,
+      "episodes": 48448.0,
+      "env_interactions": 33913600.0,
+      "reach_rate": 0.8013392857142857,
+      "rel_policy_update": 0.011733592879557605
+    },
+    {
+      "batch": 758.0,
+      "episodes": 48512.0,
+      "env_interactions": 33958400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.01101039546133681
+    },
+    {
+      "batch": 759.0,
+      "episodes": 48576.0,
+      "env_interactions": 34003200.0,
+      "reach_rate": 0.7477678571428571,
+      "rel_policy_update": 0.01182025031469635
+    },
+    {
+      "batch": 760.0,
+      "episodes": 48640.0,
+      "env_interactions": 34048000.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.012675041024182612
+    },
+    {
+      "batch": 761.0,
+      "episodes": 48704.0,
+      "env_interactions": 34092800.0,
+      "reach_rate": 0.7366071428571429,
+      "rel_policy_update": 0.013460124184545424
+    },
+    {
+      "batch": 762.0,
+      "episodes": 48768.0,
+      "env_interactions": 34137600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.009992145845877157
+    },
+    {
+      "batch": 763.0,
+      "episodes": 48832.0,
+      "env_interactions": 34182400.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.01089717048393919
+    },
+    {
+      "batch": 764.0,
+      "episodes": 48896.0,
+      "env_interactions": 34227200.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.010703890804787666
+    },
+    {
+      "batch": 765.0,
+      "episodes": 48960.0,
+      "env_interactions": 34272000.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.011893766356997557
+    },
+    {
+      "batch": 766.0,
+      "episodes": 49024.0,
+      "env_interactions": 34316800.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.011746788695228366
+    },
+    {
+      "batch": 767.0,
+      "episodes": 49088.0,
+      "env_interactions": 34361600.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.012143295094235411
+    },
+    {
+      "batch": 768.0,
+      "episodes": 49152.0,
+      "env_interactions": 34406400.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.010913297141755074
+    },
+    {
+      "batch": 769.0,
+      "episodes": 49216.0,
+      "env_interactions": 34451200.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.010821653084975435
+    },
+    {
+      "batch": 770.0,
+      "episodes": 49280.0,
+      "env_interactions": 34496000.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.012287488998948439
+    },
+    {
+      "batch": 771.0,
+      "episodes": 49344.0,
+      "env_interactions": 34540800.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.013231382778757154
+    },
+    {
+      "batch": 772.0,
+      "episodes": 49408.0,
+      "env_interactions": 34585600.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.011514535447864857
+    },
+    {
+      "batch": 773.0,
+      "episodes": 49472.0,
+      "env_interactions": 34630400.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.012636549538999776
+    },
+    {
+      "batch": 774.0,
+      "episodes": 49536.0,
+      "env_interactions": 34675200.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.0093528739345686
+    },
+    {
+      "batch": 775.0,
+      "episodes": 49600.0,
+      "env_interactions": 34720000.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.011636857208269133
+    },
+    {
+      "batch": 776.0,
+      "episodes": 49664.0,
+      "env_interactions": 34764800.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.012209222613040374
+    },
+    {
+      "batch": 777.0,
+      "episodes": 49728.0,
+      "env_interactions": 34809600.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.010332218529433812
+    },
+    {
+      "batch": 778.0,
+      "episodes": 49792.0,
+      "env_interactions": 34854400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.014026874224112288
+    },
+    {
+      "batch": 779.0,
+      "episodes": 49856.0,
+      "env_interactions": 34899200.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.011265455294929828
+    },
+    {
+      "batch": 780.0,
+      "episodes": 49920.0,
+      "env_interactions": 34944000.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.010929902739690661
+    },
+    {
+      "batch": 781.0,
+      "episodes": 49984.0,
+      "env_interactions": 34988800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.011801352834655228
+    },
+    {
+      "batch": 782.0,
+      "episodes": 50048.0,
+      "env_interactions": 35033600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.011833778396459032
+    },
+    {
+      "batch": 783.0,
+      "episodes": 50112.0,
+      "env_interactions": 35078400.0,
+      "reach_rate": 0.7388392857142857,
+      "rel_policy_update": 0.012534969950123409
+    },
+    {
+      "batch": 784.0,
+      "episodes": 50176.0,
+      "env_interactions": 35123200.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.011625016802467449
+    },
+    {
+      "batch": 785.0,
+      "episodes": 50240.0,
+      "env_interactions": 35168000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.010904443674099148
+    },
+    {
+      "batch": 786.0,
+      "episodes": 50304.0,
+      "env_interactions": 35212800.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.011895649036454382
+    },
+    {
+      "batch": 787.0,
+      "episodes": 50368.0,
+      "env_interactions": 35257600.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.012297124841659002
+    },
+    {
+      "batch": 788.0,
+      "episodes": 50432.0,
+      "env_interactions": 35302400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010595256967249722
+    },
+    {
+      "batch": 789.0,
+      "episodes": 50496.0,
+      "env_interactions": 35347200.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.012656798552476062
+    },
+    {
+      "batch": 790.0,
+      "episodes": 50560.0,
+      "env_interactions": 35392000.0,
+      "reach_rate": 0.8102678571428571,
+      "rel_policy_update": 0.011754829648210086
+    },
+    {
+      "batch": 791.0,
+      "episodes": 50624.0,
+      "env_interactions": 35436800.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.010574442116378025
+    },
+    {
+      "batch": 792.0,
+      "episodes": 50688.0,
+      "env_interactions": 35481600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.009516878399691623
+    },
+    {
+      "batch": 793.0,
+      "episodes": 50752.0,
+      "env_interactions": 35526400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.011425971389469372
+    },
+    {
+      "batch": 794.0,
+      "episodes": 50816.0,
+      "env_interactions": 35571200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.013096114781848195
+    },
+    {
+      "batch": 795.0,
+      "episodes": 50880.0,
+      "env_interactions": 35616000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.011522450448572839
+    },
+    {
+      "batch": 796.0,
+      "episodes": 50944.0,
+      "env_interactions": 35660800.0,
+      "reach_rate": 0.7611607142857143,
+      "rel_policy_update": 0.013700343454551456
+    },
+    {
+      "batch": 797.0,
+      "episodes": 51008.0,
+      "env_interactions": 35705600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.010556658382658436
+    },
+    {
+      "batch": 798.0,
+      "episodes": 51072.0,
+      "env_interactions": 35750400.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.010122498397952387
+    },
+    {
+      "batch": 799.0,
+      "episodes": 51136.0,
+      "env_interactions": 35795200.0,
+      "reach_rate": 0.8102678571428571,
+      "rel_policy_update": 0.012634238860497169
+    },
+    {
+      "batch": 800.0,
+      "episodes": 51200.0,
+      "env_interactions": 35840000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.011304248530157053
+    },
+    {
+      "batch": 801.0,
+      "episodes": 51264.0,
+      "env_interactions": 35884800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010052976725598552
+    },
+    {
+      "batch": 802.0,
+      "episodes": 51328.0,
+      "env_interactions": 35929600.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.010950201880348806
+    },
+    {
+      "batch": 803.0,
+      "episodes": 51392.0,
+      "env_interactions": 35974400.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.013757460938019802
+    },
+    {
+      "batch": 804.0,
+      "episodes": 51456.0,
+      "env_interactions": 36019200.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.01120047562358647
+    },
+    {
+      "batch": 805.0,
+      "episodes": 51520.0,
+      "env_interactions": 36064000.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.010586041859187422
+    },
+    {
+      "batch": 806.0,
+      "episodes": 51584.0,
+      "env_interactions": 36108800.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.010309097612676035
+    },
+    {
+      "batch": 807.0,
+      "episodes": 51648.0,
+      "env_interactions": 36153600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.011664033130377772
+    },
+    {
+      "batch": 808.0,
+      "episodes": 51712.0,
+      "env_interactions": 36198400.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.009926728801589138
+    },
+    {
+      "batch": 809.0,
+      "episodes": 51776.0,
+      "env_interactions": 36243200.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.012516349040657496
+    },
+    {
+      "batch": 810.0,
+      "episodes": 51840.0,
+      "env_interactions": 36288000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.01337260895335876
+    },
+    {
+      "batch": 811.0,
+      "episodes": 51904.0,
+      "env_interactions": 36332800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.00989249765368791
+    },
+    {
+      "batch": 812.0,
+      "episodes": 51968.0,
+      "env_interactions": 36377600.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.013938251572947993
+    },
+    {
+      "batch": 813.0,
+      "episodes": 52032.0,
+      "env_interactions": 36422400.0,
+      "reach_rate": 0.7455357142857143,
+      "rel_policy_update": 0.0111260970902018
+    },
+    {
+      "batch": 814.0,
+      "episodes": 52096.0,
+      "env_interactions": 36467200.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.011450581573865592
+    },
+    {
+      "batch": 815.0,
+      "episodes": 52160.0,
+      "env_interactions": 36512000.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.011172555739247964
+    },
+    {
+      "batch": 816.0,
+      "episodes": 52224.0,
+      "env_interactions": 36556800.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.012517297837181357
+    },
+    {
+      "batch": 817.0,
+      "episodes": 52288.0,
+      "env_interactions": 36601600.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.012765292920033849
+    },
+    {
+      "batch": 818.0,
+      "episodes": 52352.0,
+      "env_interactions": 36646400.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.01231308033410292
+    },
+    {
+      "batch": 819.0,
+      "episodes": 52416.0,
+      "env_interactions": 36691200.0,
+      "reach_rate": 0.7522321428571429,
+      "rel_policy_update": 0.01160781130331702
+    },
+    {
+      "batch": 820.0,
+      "episodes": 52480.0,
+      "env_interactions": 36736000.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.013769941921025795
+    },
+    {
+      "batch": 821.0,
+      "episodes": 52544.0,
+      "env_interactions": 36780800.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.01049934847761794
+    },
+    {
+      "batch": 822.0,
+      "episodes": 52608.0,
+      "env_interactions": 36825600.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.011211318568732842
+    },
+    {
+      "batch": 823.0,
+      "episodes": 52672.0,
+      "env_interactions": 36870400.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.010575826924133254
+    },
+    {
+      "batch": 824.0,
+      "episodes": 52736.0,
+      "env_interactions": 36915200.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.008500252539617495
+    },
+    {
+      "batch": 825.0,
+      "episodes": 52800.0,
+      "env_interactions": 36960000.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.012311511038962835
+    },
+    {
+      "batch": 826.0,
+      "episodes": 52864.0,
+      "env_interactions": 37004800.0,
+      "reach_rate": 0.8102678571428571,
+      "rel_policy_update": 0.01414719695218095
+    },
+    {
+      "batch": 827.0,
+      "episodes": 52928.0,
+      "env_interactions": 37049600.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.011783848419749774
+    },
+    {
+      "batch": 828.0,
+      "episodes": 52992.0,
+      "env_interactions": 37094400.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.013858771058790883
+    },
+    {
+      "batch": 829.0,
+      "episodes": 53056.0,
+      "env_interactions": 37139200.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.013090520395818156
+    },
+    {
+      "batch": 830.0,
+      "episodes": 53120.0,
+      "env_interactions": 37184000.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.010875470012795095
+    },
+    {
+      "batch": 831.0,
+      "episodes": 53184.0,
+      "env_interactions": 37228800.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.00955193615777529
+    },
+    {
+      "batch": 832.0,
+      "episodes": 53248.0,
+      "env_interactions": 37273600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.011119428968259484
+    },
+    {
+      "batch": 833.0,
+      "episodes": 53312.0,
+      "env_interactions": 37318400.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.012063324199237554
+    },
+    {
+      "batch": 834.0,
+      "episodes": 53376.0,
+      "env_interactions": 37363200.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.011729430563007634
+    },
+    {
+      "batch": 835.0,
+      "episodes": 53440.0,
+      "env_interactions": 37408000.0,
+      "reach_rate": 0.8169642857142857,
+      "rel_policy_update": 0.009916797230989902
+    },
+    {
+      "batch": 836.0,
+      "episodes": 53504.0,
+      "env_interactions": 37452800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.010940921119047892
+    },
+    {
+      "batch": 837.0,
+      "episodes": 53568.0,
+      "env_interactions": 37497600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010459248305822804
+    },
+    {
+      "batch": 838.0,
+      "episodes": 53632.0,
+      "env_interactions": 37542400.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.010356404848921653
+    },
+    {
+      "batch": 839.0,
+      "episodes": 53696.0,
+      "env_interactions": 37587200.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.011266559798750825
+    },
+    {
+      "batch": 840.0,
+      "episodes": 53760.0,
+      "env_interactions": 37632000.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.011390863778845291
+    },
+    {
+      "batch": 841.0,
+      "episodes": 53824.0,
+      "env_interactions": 37676800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.011350991138317734
+    },
+    {
+      "batch": 842.0,
+      "episodes": 53888.0,
+      "env_interactions": 37721600.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.013829026337457301
+    },
+    {
+      "batch": 843.0,
+      "episodes": 53952.0,
+      "env_interactions": 37766400.0,
+      "reach_rate": 0.8013392857142857,
+      "rel_policy_update": 0.010532170166417797
+    },
+    {
+      "batch": 844.0,
+      "episodes": 54016.0,
+      "env_interactions": 37811200.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.01091477655393724
+    },
+    {
+      "batch": 845.0,
+      "episodes": 54080.0,
+      "env_interactions": 37856000.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.010377411662273461
+    },
+    {
+      "batch": 846.0,
+      "episodes": 54144.0,
+      "env_interactions": 37900800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.010577215973776132
+    },
+    {
+      "batch": 847.0,
+      "episodes": 54208.0,
+      "env_interactions": 37945600.0,
+      "reach_rate": 0.7410714285714286,
+      "rel_policy_update": 0.012489265673318074
+    },
+    {
+      "batch": 848.0,
+      "episodes": 54272.0,
+      "env_interactions": 37990400.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.010886460684666758
+    },
+    {
+      "batch": 849.0,
+      "episodes": 54336.0,
+      "env_interactions": 38035200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.01180737885243392
+    },
+    {
+      "batch": 850.0,
+      "episodes": 54400.0,
+      "env_interactions": 38080000.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.008874875481656387
+    },
+    {
+      "batch": 851.0,
+      "episodes": 54464.0,
+      "env_interactions": 38124800.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.012335227384006737
+    },
+    {
+      "batch": 852.0,
+      "episodes": 54528.0,
+      "env_interactions": 38169600.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.009543481780336427
+    },
+    {
+      "batch": 853.0,
+      "episodes": 54592.0,
+      "env_interactions": 38214400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.010080523998845332
+    },
+    {
+      "batch": 854.0,
+      "episodes": 54656.0,
+      "env_interactions": 38259200.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.011104014117237382
+    },
+    {
+      "batch": 855.0,
+      "episodes": 54720.0,
+      "env_interactions": 38304000.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.011524741887272838
+    },
+    {
+      "batch": 856.0,
+      "episodes": 54784.0,
+      "env_interactions": 38348800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.011092771022965492
+    },
+    {
+      "batch": 857.0,
+      "episodes": 54848.0,
+      "env_interactions": 38393600.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.012373350217686518
+    },
+    {
+      "batch": 858.0,
+      "episodes": 54912.0,
+      "env_interactions": 38438400.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.00942998414415281
+    },
+    {
+      "batch": 859.0,
+      "episodes": 54976.0,
+      "env_interactions": 38483200.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.0112777273574519
+    },
+    {
+      "batch": 860.0,
+      "episodes": 55040.0,
+      "env_interactions": 38528000.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.012287286542542134
+    },
+    {
+      "batch": 861.0,
+      "episodes": 55104.0,
+      "env_interactions": 38572800.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.010986176413225765
+    },
+    {
+      "batch": 862.0,
+      "episodes": 55168.0,
+      "env_interactions": 38617600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010437459406766235
+    },
+    {
+      "batch": 863.0,
+      "episodes": 55232.0,
+      "env_interactions": 38662400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.010829026844863782
+    },
+    {
+      "batch": 864.0,
+      "episodes": 55296.0,
+      "env_interactions": 38707200.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.012463456022866073
+    },
+    {
+      "batch": 865.0,
+      "episodes": 55360.0,
+      "env_interactions": 38752000.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.010639265913666148
+    },
+    {
+      "batch": 866.0,
+      "episodes": 55424.0,
+      "env_interactions": 38796800.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.012511242796105998
+    },
+    {
+      "batch": 867.0,
+      "episodes": 55488.0,
+      "env_interactions": 38841600.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.01101833041007828
+    },
+    {
+      "batch": 868.0,
+      "episodes": 55552.0,
+      "env_interactions": 38886400.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.010854121453228761
+    },
+    {
+      "batch": 869.0,
+      "episodes": 55616.0,
+      "env_interactions": 38931200.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.012792386041148062
+    },
+    {
+      "batch": 870.0,
+      "episodes": 55680.0,
+      "env_interactions": 38976000.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.01059228512371094
+    },
+    {
+      "batch": 871.0,
+      "episodes": 55744.0,
+      "env_interactions": 39020800.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.012480262764761059
+    },
+    {
+      "batch": 872.0,
+      "episodes": 55808.0,
+      "env_interactions": 39065600.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.010216784893034181
+    },
+    {
+      "batch": 873.0,
+      "episodes": 55872.0,
+      "env_interactions": 39110400.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.009613106848465676
+    },
+    {
+      "batch": 874.0,
+      "episodes": 55936.0,
+      "env_interactions": 39155200.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.010158490624988309
+    },
+    {
+      "batch": 875.0,
+      "episodes": 56000.0,
+      "env_interactions": 39200000.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.01174671291118002
+    },
+    {
+      "batch": 876.0,
+      "episodes": 56064.0,
+      "env_interactions": 39244800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.012115417775342174
+    },
+    {
+      "batch": 877.0,
+      "episodes": 56128.0,
+      "env_interactions": 39289600.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.009904107104690793
+    },
+    {
+      "batch": 878.0,
+      "episodes": 56192.0,
+      "env_interactions": 39334400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.009475767245328842
+    },
+    {
+      "batch": 879.0,
+      "episodes": 56256.0,
+      "env_interactions": 39379200.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.012365812147429966
+    },
+    {
+      "batch": 880.0,
+      "episodes": 56320.0,
+      "env_interactions": 39424000.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.012178679962422974
+    },
+    {
+      "batch": 881.0,
+      "episodes": 56384.0,
+      "env_interactions": 39468800.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.011806290522353852
+    },
+    {
+      "batch": 882.0,
+      "episodes": 56448.0,
+      "env_interactions": 39513600.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.010556298671637354
+    },
+    {
+      "batch": 883.0,
+      "episodes": 56512.0,
+      "env_interactions": 39558400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.010150683390218273
+    },
+    {
+      "batch": 884.0,
+      "episodes": 56576.0,
+      "env_interactions": 39603200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.011338510297554122
+    },
+    {
+      "batch": 885.0,
+      "episodes": 56640.0,
+      "env_interactions": 39648000.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.009420780202162334
+    },
+    {
+      "batch": 886.0,
+      "episodes": 56704.0,
+      "env_interactions": 39692800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.01092019569930059
+    },
+    {
+      "batch": 887.0,
+      "episodes": 56768.0,
+      "env_interactions": 39737600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.008971730663366114
+    },
+    {
+      "batch": 888.0,
+      "episodes": 56832.0,
+      "env_interactions": 39782400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.011466942810636658
+    },
+    {
+      "batch": 889.0,
+      "episodes": 56896.0,
+      "env_interactions": 39827200.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.011230515945646467
+    },
+    {
+      "batch": 890.0,
+      "episodes": 56960.0,
+      "env_interactions": 39872000.0,
+      "reach_rate": 0.8013392857142857,
+      "rel_policy_update": 0.008907002076929968
+    },
+    {
+      "batch": 891.0,
+      "episodes": 57024.0,
+      "env_interactions": 39916800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.011767041378196388
+    },
+    {
+      "batch": 892.0,
+      "episodes": 57088.0,
+      "env_interactions": 39961600.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.010807470935048196
+    },
+    {
+      "batch": 893.0,
+      "episodes": 57152.0,
+      "env_interactions": 40006400.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.010550128586805317
+    },
+    {
+      "batch": 894.0,
+      "episodes": 57216.0,
+      "env_interactions": 40051200.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.010940401317399187
+    },
+    {
+      "batch": 895.0,
+      "episodes": 57280.0,
+      "env_interactions": 40096000.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.01298315187365196
+    },
+    {
+      "batch": 896.0,
+      "episodes": 57344.0,
+      "env_interactions": 40140800.0,
+      "reach_rate": 0.75,
+      "rel_policy_update": 0.010993428144565191
+    },
+    {
+      "batch": 897.0,
+      "episodes": 57408.0,
+      "env_interactions": 40185600.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.008769344655446216
+    },
+    {
+      "batch": 898.0,
+      "episodes": 57472.0,
+      "env_interactions": 40230400.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.009711186847590722
+    },
+    {
+      "batch": 899.0,
+      "episodes": 57536.0,
+      "env_interactions": 40275200.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.01105858246927674
+    },
+    {
+      "batch": 900.0,
+      "episodes": 57600.0,
+      "env_interactions": 40320000.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.011083341813569111
+    },
+    {
+      "batch": 901.0,
+      "episodes": 57664.0,
+      "env_interactions": 40364800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.011041888149719887
+    },
+    {
+      "batch": 902.0,
+      "episodes": 57728.0,
+      "env_interactions": 40409600.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.010972293474978577
+    },
+    {
+      "batch": 903.0,
+      "episodes": 57792.0,
+      "env_interactions": 40454400.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.01081587491217336
+    },
+    {
+      "batch": 904.0,
+      "episodes": 57856.0,
+      "env_interactions": 40499200.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.010799264079927847
+    },
+    {
+      "batch": 905.0,
+      "episodes": 57920.0,
+      "env_interactions": 40544000.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.009820512761213738
+    },
+    {
+      "batch": 906.0,
+      "episodes": 57984.0,
+      "env_interactions": 40588800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010915414831656485
+    },
+    {
+      "batch": 907.0,
+      "episodes": 58048.0,
+      "env_interactions": 40633600.0,
+      "reach_rate": 0.8147321428571429,
+      "rel_policy_update": 0.011245163794218579
+    },
+    {
+      "batch": 908.0,
+      "episodes": 58112.0,
+      "env_interactions": 40678400.0,
+      "reach_rate": 0.8236607142857143,
+      "rel_policy_update": 0.010478713543292481
+    },
+    {
+      "batch": 909.0,
+      "episodes": 58176.0,
+      "env_interactions": 40723200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.011818784584830924
+    },
+    {
+      "batch": 910.0,
+      "episodes": 58240.0,
+      "env_interactions": 40768000.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.008957656863902898
+    },
+    {
+      "batch": 911.0,
+      "episodes": 58304.0,
+      "env_interactions": 40812800.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.010560639356901543
+    },
+    {
+      "batch": 912.0,
+      "episodes": 58368.0,
+      "env_interactions": 40857600.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.010105020960749734
+    },
+    {
+      "batch": 913.0,
+      "episodes": 58432.0,
+      "env_interactions": 40902400.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.009439508401737136
+    },
+    {
+      "batch": 914.0,
+      "episodes": 58496.0,
+      "env_interactions": 40947200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.012095403315411115
+    },
+    {
+      "batch": 915.0,
+      "episodes": 58560.0,
+      "env_interactions": 40992000.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.010816871351116118
+    },
+    {
+      "batch": 916.0,
+      "episodes": 58624.0,
+      "env_interactions": 41036800.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.0106239863330428
+    },
+    {
+      "batch": 917.0,
+      "episodes": 58688.0,
+      "env_interactions": 41081600.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.01263292241060422
+    },
+    {
+      "batch": 918.0,
+      "episodes": 58752.0,
+      "env_interactions": 41126400.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.009399719093493393
+    },
+    {
+      "batch": 919.0,
+      "episodes": 58816.0,
+      "env_interactions": 41171200.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.010164074513235468
+    },
+    {
+      "batch": 920.0,
+      "episodes": 58880.0,
+      "env_interactions": 41216000.0,
+      "reach_rate": 0.8125,
+      "rel_policy_update": 0.011175408964926444
+    },
+    {
+      "batch": 921.0,
+      "episodes": 58944.0,
+      "env_interactions": 41260800.0,
+      "reach_rate": 0.8013392857142857,
+      "rel_policy_update": 0.010126454921061945
+    },
+    {
+      "batch": 922.0,
+      "episodes": 59008.0,
+      "env_interactions": 41305600.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.009333913451827503
+    },
+    {
+      "batch": 923.0,
+      "episodes": 59072.0,
+      "env_interactions": 41350400.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.008382976798257074
+    },
+    {
+      "batch": 924.0,
+      "episodes": 59136.0,
+      "env_interactions": 41395200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.012410804853883699
+    },
+    {
+      "batch": 925.0,
+      "episodes": 59200.0,
+      "env_interactions": 41440000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.010767548402332499
+    },
+    {
+      "batch": 926.0,
+      "episodes": 59264.0,
+      "env_interactions": 41484800.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.010889724693254993
+    },
+    {
+      "batch": 927.0,
+      "episodes": 59328.0,
+      "env_interactions": 41529600.0,
+      "reach_rate": 0.8102678571428571,
+      "rel_policy_update": 0.01137069766850823
+    },
+    {
+      "batch": 928.0,
+      "episodes": 59392.0,
+      "env_interactions": 41574400.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.009936760710392125
+    },
+    {
+      "batch": 929.0,
+      "episodes": 59456.0,
+      "env_interactions": 41619200.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.01154150111553023
+    },
+    {
+      "batch": 930.0,
+      "episodes": 59520.0,
+      "env_interactions": 41664000.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.012059932433346668
+    },
+    {
+      "batch": 931.0,
+      "episodes": 59584.0,
+      "env_interactions": 41708800.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.011272242456272471
+    },
+    {
+      "batch": 932.0,
+      "episodes": 59648.0,
+      "env_interactions": 41753600.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.011315300800411637
+    },
+    {
+      "batch": 933.0,
+      "episodes": 59712.0,
+      "env_interactions": 41798400.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.009740896024072646
+    },
+    {
+      "batch": 934.0,
+      "episodes": 59776.0,
+      "env_interactions": 41843200.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.008839790321313734
+    },
+    {
+      "batch": 935.0,
+      "episodes": 59840.0,
+      "env_interactions": 41888000.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.010363562387724696
+    },
+    {
+      "batch": 936.0,
+      "episodes": 59904.0,
+      "env_interactions": 41932800.0,
+      "reach_rate": 0.7544642857142857,
+      "rel_policy_update": 0.011018216799770953
+    },
+    {
+      "batch": 937.0,
+      "episodes": 59968.0,
+      "env_interactions": 41977600.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.01087976680616322
+    },
+    {
+      "batch": 938.0,
+      "episodes": 60032.0,
+      "env_interactions": 42022400.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.011868968532307261
+    },
+    {
+      "batch": 939.0,
+      "episodes": 60096.0,
+      "env_interactions": 42067200.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.011655988966198716
+    },
+    {
+      "batch": 940.0,
+      "episodes": 60160.0,
+      "env_interactions": 42112000.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.009931952068676055
+    },
+    {
+      "batch": 941.0,
+      "episodes": 60224.0,
+      "env_interactions": 42156800.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.010701972537504342
+    },
+    {
+      "batch": 942.0,
+      "episodes": 60288.0,
+      "env_interactions": 42201600.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.011530650279491485
+    },
+    {
+      "batch": 943.0,
+      "episodes": 60352.0,
+      "env_interactions": 42246400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.01141134498553714
+    },
+    {
+      "batch": 944.0,
+      "episodes": 60416.0,
+      "env_interactions": 42291200.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.010029397229648913
+    },
+    {
+      "batch": 945.0,
+      "episodes": 60480.0,
+      "env_interactions": 42336000.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.010755522412435244
+    },
+    {
+      "batch": 946.0,
+      "episodes": 60544.0,
+      "env_interactions": 42380800.0,
+      "reach_rate": 0.7678571428571429,
+      "rel_policy_update": 0.010195005865868412
+    },
+    {
+      "batch": 947.0,
+      "episodes": 60608.0,
+      "env_interactions": 42425600.0,
+      "reach_rate": 0.8169642857142857,
+      "rel_policy_update": 0.01089383456060234
+    },
+    {
+      "batch": 948.0,
+      "episodes": 60672.0,
+      "env_interactions": 42470400.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.011429400976414275
+    },
+    {
+      "batch": 949.0,
+      "episodes": 60736.0,
+      "env_interactions": 42515200.0,
+      "reach_rate": 0.7745535714285714,
+      "rel_policy_update": 0.010671690076442206
+    },
+    {
+      "batch": 950.0,
+      "episodes": 60800.0,
+      "env_interactions": 42560000.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.010218293452003395
+    },
+    {
+      "batch": 951.0,
+      "episodes": 60864.0,
+      "env_interactions": 42604800.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.012425318297378484
+    },
+    {
+      "batch": 952.0,
+      "episodes": 60928.0,
+      "env_interactions": 42649600.0,
+      "reach_rate": 0.7589285714285714,
+      "rel_policy_update": 0.010460345306650406
+    },
+    {
+      "batch": 953.0,
+      "episodes": 60992.0,
+      "env_interactions": 42694400.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.01039562559514236
+    },
+    {
+      "batch": 954.0,
+      "episodes": 61056.0,
+      "env_interactions": 42739200.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.01267939837778952
+    },
+    {
+      "batch": 955.0,
+      "episodes": 61120.0,
+      "env_interactions": 42784000.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.013459531294036608
+    },
+    {
+      "batch": 956.0,
+      "episodes": 61184.0,
+      "env_interactions": 42828800.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.010635675882835462
+    },
+    {
+      "batch": 957.0,
+      "episodes": 61248.0,
+      "env_interactions": 42873600.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.009952122129184383
+    },
+    {
+      "batch": 958.0,
+      "episodes": 61312.0,
+      "env_interactions": 42918400.0,
+      "reach_rate": 0.796875,
+      "rel_policy_update": 0.009428891819294669
+    },
+    {
+      "batch": 959.0,
+      "episodes": 61376.0,
+      "env_interactions": 42963200.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.011286459282762916
+    },
+    {
+      "batch": 960.0,
+      "episodes": 61440.0,
+      "env_interactions": 43008000.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.012504111890796834
+    },
+    {
+      "batch": 961.0,
+      "episodes": 61504.0,
+      "env_interactions": 43052800.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.010060703055049679
+    },
+    {
+      "batch": 962.0,
+      "episodes": 61568.0,
+      "env_interactions": 43097600.0,
+      "reach_rate": 0.8236607142857143,
+      "rel_policy_update": 0.010573140103627336
+    },
+    {
+      "batch": 963.0,
+      "episodes": 61632.0,
+      "env_interactions": 43142400.0,
+      "reach_rate": 0.7946428571428571,
+      "rel_policy_update": 0.0109472942148506
+    },
+    {
+      "batch": 964.0,
+      "episodes": 61696.0,
+      "env_interactions": 43187200.0,
+      "reach_rate": 0.7767857142857143,
+      "rel_policy_update": 0.011805382952461765
+    },
+    {
+      "batch": 965.0,
+      "episodes": 61760.0,
+      "env_interactions": 43232000.0,
+      "reach_rate": 0.7790178571428571,
+      "rel_policy_update": 0.009423307202754874
+    },
+    {
+      "batch": 966.0,
+      "episodes": 61824.0,
+      "env_interactions": 43276800.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.01000000562882339
+    },
+    {
+      "batch": 967.0,
+      "episodes": 61888.0,
+      "env_interactions": 43321600.0,
+      "reach_rate": 0.8191964285714286,
+      "rel_policy_update": 0.011807734840974941
+    },
+    {
+      "batch": 968.0,
+      "episodes": 61952.0,
+      "env_interactions": 43366400.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.01053244991379212
+    },
+    {
+      "batch": 969.0,
+      "episodes": 62016.0,
+      "env_interactions": 43411200.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.009425201977378412
+    },
+    {
+      "batch": 970.0,
+      "episodes": 62080.0,
+      "env_interactions": 43456000.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.00968078902539012
+    },
+    {
+      "batch": 971.0,
+      "episodes": 62144.0,
+      "env_interactions": 43500800.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.010485328808841917
+    },
+    {
+      "batch": 972.0,
+      "episodes": 62208.0,
+      "env_interactions": 43545600.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.011333420030823427
+    },
+    {
+      "batch": 973.0,
+      "episodes": 62272.0,
+      "env_interactions": 43590400.0,
+      "reach_rate": 0.8125,
+      "rel_policy_update": 0.010164564960395963
+    },
+    {
+      "batch": 974.0,
+      "episodes": 62336.0,
+      "env_interactions": 43635200.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.010655588075670209
+    },
+    {
+      "batch": 975.0,
+      "episodes": 62400.0,
+      "env_interactions": 43680000.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.009512043890450947
+    },
+    {
+      "batch": 976.0,
+      "episodes": 62464.0,
+      "env_interactions": 43724800.0,
+      "reach_rate": 0.8035714285714286,
+      "rel_policy_update": 0.010422711109223494
+    },
+    {
+      "batch": 977.0,
+      "episodes": 62528.0,
+      "env_interactions": 43769600.0,
+      "reach_rate": 0.765625,
+      "rel_policy_update": 0.011613413641520574
+    },
+    {
+      "batch": 978.0,
+      "episodes": 62592.0,
+      "env_interactions": 43814400.0,
+      "reach_rate": 0.8147321428571429,
+      "rel_policy_update": 0.01137597146714343
+    },
+    {
+      "batch": 979.0,
+      "episodes": 62656.0,
+      "env_interactions": 43859200.0,
+      "reach_rate": 0.8125,
+      "rel_policy_update": 0.010279441761318708
+    },
+    {
+      "batch": 980.0,
+      "episodes": 62720.0,
+      "env_interactions": 43904000.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.009945676457176521
+    },
+    {
+      "batch": 981.0,
+      "episodes": 62784.0,
+      "env_interactions": 43948800.0,
+      "reach_rate": 0.7700892857142857,
+      "rel_policy_update": 0.01081236305846287
+    },
+    {
+      "batch": 982.0,
+      "episodes": 62848.0,
+      "env_interactions": 43993600.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.01198325791765039
+    },
+    {
+      "batch": 983.0,
+      "episodes": 62912.0,
+      "env_interactions": 44038400.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.009483706872235114
+    },
+    {
+      "batch": 984.0,
+      "episodes": 62976.0,
+      "env_interactions": 44083200.0,
+      "reach_rate": 0.7924107142857143,
+      "rel_policy_update": 0.01272118107414798
+    },
+    {
+      "batch": 985.0,
+      "episodes": 63040.0,
+      "env_interactions": 44128000.0,
+      "reach_rate": 0.8080357142857143,
+      "rel_policy_update": 0.010303697587493258
+    },
+    {
+      "batch": 986.0,
+      "episodes": 63104.0,
+      "env_interactions": 44172800.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.011608180925731218
+    },
+    {
+      "batch": 987.0,
+      "episodes": 63168.0,
+      "env_interactions": 44217600.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.011088517074500297
+    },
+    {
+      "batch": 988.0,
+      "episodes": 63232.0,
+      "env_interactions": 44262400.0,
+      "reach_rate": 0.78125,
+      "rel_policy_update": 0.009109951921405363
+    },
+    {
+      "batch": 989.0,
+      "episodes": 63296.0,
+      "env_interactions": 44307200.0,
+      "reach_rate": 0.7723214285714286,
+      "rel_policy_update": 0.009748634194053004
+    },
+    {
+      "batch": 990.0,
+      "episodes": 63360.0,
+      "env_interactions": 44352000.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.010020401943689621
+    },
+    {
+      "batch": 991.0,
+      "episodes": 63424.0,
+      "env_interactions": 44396800.0,
+      "reach_rate": 0.7901785714285714,
+      "rel_policy_update": 0.011527637637037569
+    },
+    {
+      "batch": 992.0,
+      "episodes": 63488.0,
+      "env_interactions": 44441600.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.01017783544852839
+    },
+    {
+      "batch": 993.0,
+      "episodes": 63552.0,
+      "env_interactions": 44486400.0,
+      "reach_rate": 0.7879464285714286,
+      "rel_policy_update": 0.010538360107995479
+    },
+    {
+      "batch": 994.0,
+      "episodes": 63616.0,
+      "env_interactions": 44531200.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.011815612304324074
+    },
+    {
+      "batch": 995.0,
+      "episodes": 63680.0,
+      "env_interactions": 44576000.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.009895982035698258
+    },
+    {
+      "batch": 996.0,
+      "episodes": 63744.0,
+      "env_interactions": 44620800.0,
+      "reach_rate": 0.7991071428571429,
+      "rel_policy_update": 0.011127032365041643
+    },
+    {
+      "batch": 997.0,
+      "episodes": 63808.0,
+      "env_interactions": 44665600.0,
+      "reach_rate": 0.7857142857142857,
+      "rel_policy_update": 0.010300070432374887
+    },
+    {
+      "batch": 998.0,
+      "episodes": 63872.0,
+      "env_interactions": 44710400.0,
+      "reach_rate": 0.7633928571428571,
+      "rel_policy_update": 0.010446264878572059
+    },
+    {
+      "batch": 999.0,
+      "episodes": 63936.0,
+      "env_interactions": 44755200.0,
+      "reach_rate": 0.8058035714285714,
+      "rel_policy_update": 0.00926497245371589
+    },
+    {
+      "batch": 1000.0,
+      "episodes": 64000.0,
+      "env_interactions": 44800000.0,
+      "reach_rate": 0.7834821428571429,
+      "rel_policy_update": 0.007938861321075947
+    }
+  ]
+}

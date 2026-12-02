@@ -1,0 +1,29 @@
+{
+  "algorithm": "QMIX",
+  "episodes": 64000,
+  "n_agents": 7,
+  "n_targets": 7,
+  "noise_kind": "individual",
+  "p": 0.1,
+  "qmix_config": {
+    "gamma": 0.98,
+    "hidden_size": 64,
+    "mixer_embed": 32,
+    "lr": 0.0003,
+    "batch_episodes": 64,
+    "n_batches": 1000,
+    "target_update_every": 50,
+    "obs_mode": "relative_targets",
+    "eps_start": 0.5,
+    "eps_end": 0.05,
+    "eps_decay_episodes": 32000,
+    "replay_capacity": 100000,
+    "min_replay_size": 2048,
+    "batch_size": 512,
+    "updates_per_batch": 8,
+    "double_q": true
+  },
+  "obs_mode": "relative_targets",
+  "env_interactions": 44800000,
+  "mean_reward_last10": -457.071875
+}

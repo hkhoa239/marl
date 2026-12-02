@@ -1,0 +1,1552 @@
+[2026-12-01 12:22:27.606968]: *info* [timestep=0] Preprocessing success
+[2026-12-01 12:22:27.607029]: *info* Task 0 is revealed
+[2026-12-01 12:22:27.607032]: *info* Task 1 is revealed
+[2026-12-01 12:22:27.607033]: *info* Task 2 is revealed
+[2026-12-01 12:22:27.607034]: *info* Task 3 is revealed
+[2026-12-01 12:22:27.607037]: *info* Task 4 is revealed
+[2026-12-01 12:22:27.607038]: *info* Task 5 is revealed
+[2026-12-01 12:22:27.607039]: *info* Task 6 is revealed
+[2026-12-01 12:22:27.607040]: *info* Task 7 is revealed
+[2026-12-01 12:22:27.607041]: *info* Task 8 is revealed
+[2026-12-01 12:22:27.607041]: *info* Task 9 is revealed
+[2026-12-01 12:22:27.607043]: *info* Task 10 is revealed
+[2026-12-01 12:22:27.607044]: *info* Task 11 is revealed
+[2026-12-01 12:22:27.607045]: *info* Task 12 is revealed
+[2026-12-01 12:22:27.607046]: *info* Task 13 is revealed
+[2026-12-01 12:22:27.607047]: *info* Task 14 is revealed
+[2026-12-01 12:22:27.607049]: *info* Task 15 is revealed
+[2026-12-01 12:22:27.607050]: *info* Task 16 is revealed
+[2026-12-01 12:22:27.607051]: *info* Task 17 is revealed
+[2026-12-01 12:22:27.607052]: *info* Task 18 is revealed
+[2026-12-01 12:22:27.607052]: *info* Task 19 is revealed
+[2026-12-01 12:22:27.607053]: *info* Task 20 is revealed
+[2026-12-01 12:22:27.607054]: *info* Task 21 is revealed
+[2026-12-01 12:22:27.607055]: *info* Task 22 is revealed
+[2026-12-01 12:22:27.607055]: *info* Task 23 is revealed
+[2026-12-01 12:22:27.607056]: *info* Task 24 is revealed
+[2026-12-01 12:22:27.607057]: *info* Task 25 is revealed
+[2026-12-01 12:22:27.607058]: *info* Task 26 is revealed
+[2026-12-01 12:22:27.607059]: *info* Task 27 is revealed
+[2026-12-01 12:22:27.607059]: *info* Task 28 is revealed
+[2026-12-01 12:22:27.607060]: *info* Task 29 is revealed
+[2026-12-01 12:22:27.607061]: *info* Task 30 is revealed
+[2026-12-01 12:22:27.607062]: *info* Task 31 is revealed
+[2026-12-01 12:22:27.607063]: *info* Task 32 is revealed
+[2026-12-01 12:22:27.607064]: *info* Task 33 is revealed
+[2026-12-01 12:22:27.607064]: *info* Task 34 is revealed
+[2026-12-01 12:22:27.607065]: *info* Task 35 is revealed
+[2026-12-01 12:22:27.607067]: *info* Task 36 is revealed
+[2026-12-01 12:22:27.607068]: *info* Task 37 is revealed
+[2026-12-01 12:22:27.607068]: *info* Task 38 is revealed
+[2026-12-01 12:22:27.607069]: *info* Task 39 is revealed
+[2026-12-01 12:22:27.607070]: *info* Task 40 is revealed
+[2026-12-01 12:22:27.607071]: *info* Task 41 is revealed
+[2026-12-01 12:22:27.607073]: *info* Task 42 is revealed
+[2026-12-01 12:22:27.607073]: *info* Task 43 is revealed
+[2026-12-01 12:22:27.607074]: *info* Task 44 is revealed
+[2026-12-01 12:22:27.607075]: *info* Task 45 is revealed
+[2026-12-01 12:22:27.607076]: *info* Task 46 is revealed
+[2026-12-01 12:22:27.607077]: *info* Task 47 is revealed
+[2026-12-01 12:22:27.607077]: *info* Task 48 is revealed
+[2026-12-01 12:22:27.607078]: *info* Task 49 is revealed
+[2026-12-01 12:22:27.607079]: *info* Task 50 is revealed
+[2026-12-01 12:22:27.607080]: *info* Task 51 is revealed
+[2026-12-01 12:22:27.607081]: *info* Task 52 is revealed
+[2026-12-01 12:22:27.607081]: *info* Task 53 is revealed
+[2026-12-01 12:22:27.607082]: *info* Task 54 is revealed
+[2026-12-01 12:22:27.607083]: *info* Task 55 is revealed
+[2026-12-01 12:22:27.607084]: *info* Task 56 is revealed
+[2026-12-01 12:22:27.607084]: *info* Task 57 is revealed
+[2026-12-01 12:22:27.607085]: *info* Task 58 is revealed
+[2026-12-01 12:22:27.607086]: *info* Task 59 is revealed
+[2026-12-01 12:22:27.607087]: *info* Task 60 is revealed
+[2026-12-01 12:22:27.607088]: *info* Task 61 is revealed
+[2026-12-01 12:22:27.607089]: *info* Task 62 is revealed
+[2026-12-01 12:22:27.607089]: *info* Task 63 is revealed
+[2026-12-01 12:22:27.607090]: *info* Task 64 is revealed
+[2026-12-01 12:22:27.607091]: *info* Task 65 is revealed
+[2026-12-01 12:22:27.607093]: *info* Task 66 is revealed
+[2026-12-01 12:22:27.607093]: *info* Task 67 is revealed
+[2026-12-01 12:22:27.607094]: *info* Task 68 is revealed
+[2026-12-01 12:22:27.607095]: *info* Task 69 is revealed
+[2026-12-01 12:22:27.607096]: *info* Task 70 is revealed
+[2026-12-01 12:22:27.607097]: *info* Task 71 is revealed
+[2026-12-01 12:22:27.607097]: *info* Task 72 is revealed
+[2026-12-01 12:22:27.607098]: *info* Task 73 is revealed
+[2026-12-01 12:22:27.607099]: *info* Task 74 is revealed
+[2026-12-01 12:22:27.607100]: *info* Task 75 is revealed
+[2026-12-01 12:22:27.607101]: *info* Task 76 is revealed
+[2026-12-01 12:22:27.607101]: *info* Task 77 is revealed
+[2026-12-01 12:22:27.607102]: *info* Task 78 is revealed
+[2026-12-01 12:22:27.607103]: *info* Task 79 is revealed
+[2026-12-01 12:22:27.607104]: *info* Task 80 is revealed
+[2026-12-01 12:22:27.607105]: *info* Task 81 is revealed
+[2026-12-01 12:22:27.607105]: *info* Task 82 is revealed
+[2026-12-01 12:22:27.607106]: *info* Task 83 is revealed
+[2026-12-01 12:22:27.607107]: *info* Task 84 is revealed
+[2026-12-01 12:22:27.607108]: *info* Task 85 is revealed
+[2026-12-01 12:22:27.607108]: *info* Task 86 is revealed
+[2026-12-01 12:22:27.607109]: *info* Task 87 is revealed
+[2026-12-01 12:22:27.607110]: *info* Task 88 is revealed
+[2026-12-01 12:22:27.607111]: *info* Task 89 is revealed
+[2026-12-01 12:22:27.607112]: *info* Task 90 is revealed
+[2026-12-01 12:22:27.607113]: *info* Task 91 is revealed
+[2026-12-01 12:22:27.607114]: *info* Task 92 is revealed
+[2026-12-01 12:22:27.607115]: *info* Task 93 is revealed
+[2026-12-01 12:22:27.607116]: *info* Task 94 is revealed
+[2026-12-01 12:22:27.607116]: *info* Task 95 is revealed
+[2026-12-01 12:22:27.607117]: *info* Task 96 is revealed
+[2026-12-01 12:22:27.607118]: *info* Task 97 is revealed
+[2026-12-01 12:22:27.607120]: *info* Task 98 is revealed
+[2026-12-01 12:22:27.607120]: *info* Task 99 is revealed
+[2026-12-01 12:22:27.607121]: *info* Task 100 is revealed
+[2026-12-01 12:22:27.607122]: *info* Task 101 is revealed
+[2026-12-01 12:22:27.607123]: *info* Task 102 is revealed
+[2026-12-01 12:22:27.607124]: *info* Task 103 is revealed
+[2026-12-01 12:22:27.607124]: *info* Task 104 is revealed
+[2026-12-01 12:22:27.607125]: *info* Task 105 is revealed
+[2026-12-01 12:22:27.607126]: *info* Task 106 is revealed
+[2026-12-01 12:22:27.607127]: *info* Task 107 is revealed
+[2026-12-01 12:22:27.607128]: *info* Task 108 is revealed
+[2026-12-01 12:22:27.607128]: *info* Task 109 is revealed
+[2026-12-01 12:22:27.607129]: *info* Task 110 is revealed
+[2026-12-01 12:22:27.607130]: *info* Task 111 is revealed
+[2026-12-01 12:22:27.607131]: *info* Task 112 is revealed
+[2026-12-01 12:22:27.607132]: *info* Task 113 is revealed
+[2026-12-01 12:22:27.607132]: *info* Task 114 is revealed
+[2026-12-01 12:22:27.607133]: *info* Task 115 is revealed
+[2026-12-01 12:22:27.607134]: *info* Task 116 is revealed
+[2026-12-01 12:22:27.607135]: *info* Task 117 is revealed
+[2026-12-01 12:22:27.607135]: *info* Task 118 is revealed
+[2026-12-01 12:22:27.607136]: *info* Task 119 is revealed
+[2026-12-01 12:22:27.607137]: *info* Task 120 is revealed
+[2026-12-01 12:22:27.607138]: *info* Task 121 is revealed
+[2026-12-01 12:22:27.607139]: *info* Task 122 is revealed
+[2026-12-01 12:22:27.607139]: *info* Task 123 is revealed
+[2026-12-01 12:22:27.607140]: *info* Task 124 is revealed
+[2026-12-01 12:22:27.607141]: *info* Task 125 is revealed
+[2026-12-01 12:22:27.607142]: *info* Task 126 is revealed
+[2026-12-01 12:22:27.607144]: *info* Task 127 is revealed
+[2026-12-01 12:22:27.607145]: *info* Task 128 is revealed
+[2026-12-01 12:22:27.607146]: *info* Task 129 is revealed
+[2026-12-01 12:22:27.607147]: *info* Task 130 is revealed
+[2026-12-01 12:22:27.607147]: *info* Task 131 is revealed
+[2026-12-01 12:22:27.607148]: *info* Task 132 is revealed
+[2026-12-01 12:22:27.607149]: *info* Task 133 is revealed
+[2026-12-01 12:22:27.607150]: *info* Task 134 is revealed
+[2026-12-01 12:22:27.607151]: *info* Task 135 is revealed
+[2026-12-01 12:22:27.607151]: *info* Task 136 is revealed
+[2026-12-01 12:22:27.607152]: *info* Task 137 is revealed
+[2026-12-01 12:22:27.607154]: *info* Task 138 is revealed
+[2026-12-01 12:22:27.607154]: *info* Task 139 is revealed
+[2026-12-01 12:22:27.607155]: *info* Task 140 is revealed
+[2026-12-01 12:22:27.607156]: *info* Task 141 is revealed
+[2026-12-01 12:22:27.607157]: *info* Task 142 is revealed
+[2026-12-01 12:22:27.607158]: *info* Task 143 is revealed
+[2026-12-01 12:22:27.607165]: *info* Task 144 is revealed
+[2026-12-01 12:22:27.607166]: *info* Task 145 is revealed
+[2026-12-01 12:22:27.607167]: *info* Task 146 is revealed
+[2026-12-01 12:22:27.607168]: *info* Task 147 is revealed
+[2026-12-01 12:22:27.607169]: *info* Task 148 is revealed
+[2026-12-01 12:22:27.607169]: *info* Task 149 is revealed
+[2026-12-01 12:22:27.607170]: *info* Task 150 is revealed
+[2026-12-01 12:22:27.607171]: *info* Task 151 is revealed
+[2026-12-01 12:22:27.607172]: *info* Task 152 is revealed
+[2026-12-01 12:22:27.607172]: *info* Task 153 is revealed
+[2026-12-01 12:22:27.607173]: *info* Task 154 is revealed
+[2026-12-01 12:22:27.607174]: *info* Task 155 is revealed
+[2026-12-01 12:22:27.607175]: *info* Task 156 is revealed
+[2026-12-01 12:22:27.607175]: *info* Task 157 is revealed
+[2026-12-01 12:22:27.607176]: *info* Task 158 is revealed
+[2026-12-01 12:22:27.607177]: *info* Task 159 is revealed
+[2026-12-01 12:22:27.607178]: *info* Task 160 is revealed
+[2026-12-01 12:22:27.607178]: *info* Task 161 is revealed
+[2026-12-01 12:22:27.607179]: *info* Task 162 is revealed
+[2026-12-01 12:22:27.607180]: *info* Task 163 is revealed
+[2026-12-01 12:22:27.607181]: *info* Task 164 is revealed
+[2026-12-01 12:22:27.607181]: *info* Task 165 is revealed
+[2026-12-01 12:22:27.607182]: *info* Task 166 is revealed
+[2026-12-01 12:22:27.607183]: *info* Task 167 is revealed
+[2026-12-01 12:22:27.607184]: *info* Task 168 is revealed
+[2026-12-01 12:22:27.607184]: *info* Task 169 is revealed
+[2026-12-01 12:22:27.607186]: *info* Task 170 is revealed
+[2026-12-01 12:22:27.607187]: *info* Task 171 is revealed
+[2026-12-01 12:22:27.607188]: *info* Task 172 is revealed
+[2026-12-01 12:22:27.607188]: *info* Task 173 is revealed
+[2026-12-01 12:22:27.607189]: *info* Task 174 is revealed
+[2026-12-01 12:22:27.607190]: *info* Task 175 is revealed
+[2026-12-01 12:22:27.607191]: *info* Task 176 is revealed
+[2026-12-01 12:22:27.607191]: *info* Task 177 is revealed
+[2026-12-01 12:22:27.607192]: *info* Task 178 is revealed
+[2026-12-01 12:22:27.607193]: *info* Task 179 is revealed
+[2026-12-01 12:22:27.607194]: *info* Task 180 is revealed
+[2026-12-01 12:22:27.607194]: *info* Task 181 is revealed
+[2026-12-01 12:22:27.607195]: *info* Task 182 is revealed
+[2026-12-01 12:22:27.607196]: *info* Task 183 is revealed
+[2026-12-01 12:22:27.607197]: *info* Task 184 is revealed
+[2026-12-01 12:22:27.607197]: *info* Task 185 is revealed
+[2026-12-01 12:22:27.607198]: *info* Task 186 is revealed
+[2026-12-01 12:22:27.607199]: *info* Task 187 is revealed
+[2026-12-01 12:22:27.607200]: *info* Task 188 is revealed
+[2026-12-01 12:22:27.607200]: *info* Task 189 is revealed
+[2026-12-01 12:22:27.607201]: *info* Task 190 is revealed
+[2026-12-01 12:22:27.607202]: *info* Task 191 is revealed
+[2026-12-01 12:22:27.607203]: *info* Task 192 is revealed
+[2026-12-01 12:22:27.607203]: *info* Task 193 is revealed
+[2026-12-01 12:22:27.607204]: *info* Task 194 is revealed
+[2026-12-01 12:22:27.607205]: *info* Task 195 is revealed
+[2026-12-01 12:22:27.607206]: *info* Task 196 is revealed
+[2026-12-01 12:22:27.607206]: *info* Task 197 is revealed
+[2026-12-01 12:22:27.607207]: *info* Task 198 is revealed
+[2026-12-01 12:22:27.607208]: *info* Task 199 is revealed
+[2026-12-01 12:22:27.607209]: *info* Task 200 is revealed
+[2026-12-01 12:22:27.607209]: *info* Task 201 is revealed
+[2026-12-01 12:22:27.607211]: *info* Task 202 is revealed
+[2026-12-01 12:22:27.607212]: *info* Task 203 is revealed
+[2026-12-01 12:22:27.607213]: *info* Task 204 is revealed
+[2026-12-01 12:22:27.607213]: *info* Task 205 is revealed
+[2026-12-01 12:22:27.607214]: *info* Task 206 is revealed
+[2026-12-01 12:22:27.607215]: *info* Task 207 is revealed
+[2026-12-01 12:22:27.607216]: *info* Task 208 is revealed
+[2026-12-01 12:22:27.607216]: *info* Task 209 is revealed
+[2026-12-01 12:22:27.607217]: *info* Task 210 is revealed
+[2026-12-01 12:22:27.607218]: *info* Task 211 is revealed
+[2026-12-01 12:22:27.607219]: *info* Task 212 is revealed
+[2026-12-01 12:22:27.607219]: *info* Task 213 is revealed
+[2026-12-01 12:22:27.607220]: *info* Task 214 is revealed
+[2026-12-01 12:22:27.607221]: *info* Task 215 is revealed
+[2026-12-01 12:22:27.607222]: *info* Task 216 is revealed
+[2026-12-01 12:22:27.607222]: *info* Task 217 is revealed
+[2026-12-01 12:22:27.607223]: *info* Task 218 is revealed
+[2026-12-01 12:22:27.607224]: *info* Task 219 is revealed
+[2026-12-01 12:22:27.607225]: *info* Task 220 is revealed
+[2026-12-01 12:22:27.607225]: *info* Task 221 is revealed
+[2026-12-01 12:22:27.607226]: *info* Task 222 is revealed
+[2026-12-01 12:22:27.607227]: *info* Task 223 is revealed
+[2026-12-01 12:22:27.607228]: *info* Task 224 is revealed
+[2026-12-01 12:22:27.607228]: *info* Task 225 is revealed
+[2026-12-01 12:22:27.607229]: *info* Task 226 is revealed
+[2026-12-01 12:22:27.607230]: *info* Task 227 is revealed
+[2026-12-01 12:22:27.607231]: *info* Task 228 is revealed
+[2026-12-01 12:22:27.607231]: *info* Task 229 is revealed
+[2026-12-01 12:22:27.607232]: *info* Task 230 is revealed
+[2026-12-01 12:22:27.607233]: *info* Task 231 is revealed
+[2026-12-01 12:22:27.607234]: *info* Task 232 is revealed
+[2026-12-01 12:22:27.607234]: *info* Task 233 is revealed
+[2026-12-01 12:22:27.607237]: *info* Task 234 is revealed
+[2026-12-01 12:22:27.607238]: *info* Task 235 is revealed
+[2026-12-01 12:22:27.607239]: *info* Task 236 is revealed
+[2026-12-01 12:22:27.607239]: *info* Task 237 is revealed
+[2026-12-01 12:22:27.607240]: *info* Task 238 is revealed
+[2026-12-01 12:22:27.607241]: *info* Task 239 is revealed
+[2026-12-01 12:22:27.607241]: *info* Task 240 is revealed
+[2026-12-01 12:22:27.607242]: *info* Task 241 is revealed
+[2026-12-01 12:22:27.607243]: *info* Task 242 is revealed
+[2026-12-01 12:22:27.607244]: *info* Task 243 is revealed
+[2026-12-01 12:22:27.607244]: *info* Task 244 is revealed
+[2026-12-01 12:22:27.607245]: *info* Task 245 is revealed
+[2026-12-01 12:22:27.607246]: *info* Task 246 is revealed
+[2026-12-01 12:22:27.607247]: *info* Task 247 is revealed
+[2026-12-01 12:22:27.607247]: *info* Task 248 is revealed
+[2026-12-01 12:22:27.607248]: *info* Task 249 is revealed
+[2026-12-01 12:22:27.607249]: *info* Task 250 is revealed
+[2026-12-01 12:22:27.607250]: *info* Task 251 is revealed
+[2026-12-01 12:22:27.607250]: *info* Task 252 is revealed
+[2026-12-01 12:22:27.607251]: *info* Task 253 is revealed
+[2026-12-01 12:22:27.607252]: *info* Task 254 is revealed
+[2026-12-01 12:22:27.607253]: *info* Task 255 is revealed
+[2026-12-01 12:22:27.607256]: *info* Task 256 is revealed
+[2026-12-01 12:22:27.607259]: *info* Task 257 is revealed
+[2026-12-01 12:22:27.607260]: *info* Task 258 is revealed
+[2026-12-01 12:22:27.607260]: *info* Task 259 is revealed
+[2026-12-01 12:22:27.607261]: *info* Task 260 is revealed
+[2026-12-01 12:22:27.607262]: *info* Task 261 is revealed
+[2026-12-01 12:22:27.607263]: *info* Task 262 is revealed
+[2026-12-01 12:22:27.607263]: *info* Task 263 is revealed
+[2026-12-01 12:22:27.607264]: *info* Task 264 is revealed
+[2026-12-01 12:22:27.607265]: *info* Task 265 is revealed
+[2026-12-01 12:22:27.607266]: *info* Task 266 is revealed
+[2026-12-01 12:22:27.607266]: *info* Task 267 is revealed
+[2026-12-01 12:22:27.607267]: *info* Task 268 is revealed
+[2026-12-01 12:22:27.607268]: *info* Task 269 is revealed
+[2026-12-01 12:22:27.607269]: *info* Task 270 is revealed
+[2026-12-01 12:22:27.607269]: *info* Task 271 is revealed
+[2026-12-01 12:22:27.607270]: *info* Task 272 is revealed
+[2026-12-01 12:22:27.607271]: *info* Task 273 is revealed
+[2026-12-01 12:22:27.607272]: *info* Task 274 is revealed
+[2026-12-01 12:22:27.607273]: *info* Task 275 is revealed
+[2026-12-01 12:22:27.607273]: *info* Task 276 is revealed
+[2026-12-01 12:22:27.607274]: *info* Task 277 is revealed
+[2026-12-01 12:22:27.607275]: *info* Task 278 is revealed
+[2026-12-01 12:22:27.607276]: *info* Task 279 is revealed
+[2026-12-01 12:22:27.607276]: *info* Task 280 is revealed
+[2026-12-01 12:22:27.607277]: *info* Task 281 is revealed
+[2026-12-01 12:22:27.607278]: *info* Task 282 is revealed
+[2026-12-01 12:22:27.607279]: *info* Task 283 is revealed
+[2026-12-01 12:22:27.607279]: *info* Task 284 is revealed
+[2026-12-01 12:22:27.607280]: *info* Task 285 is revealed
+[2026-12-01 12:22:27.607284]: *info* Task 286 is revealed
+[2026-12-01 12:22:27.607284]: *info* Task 287 is revealed
+[2026-12-01 12:22:27.607285]: *info* Task 288 is revealed
+[2026-12-01 12:22:27.607286]: *info* Task 289 is revealed
+[2026-12-01 12:22:27.607287]: *info* Task 290 is revealed
+[2026-12-01 12:22:27.607287]: *info* Task 291 is revealed
+[2026-12-01 12:22:27.607288]: *info* Task 292 is revealed
+[2026-12-01 12:22:27.607289]: *info* Task 293 is revealed
+[2026-12-01 12:22:27.607290]: *info* Task 294 is revealed
+[2026-12-01 12:22:27.607290]: *info* Task 295 is revealed
+[2026-12-01 12:22:27.607292]: *info* Task 296 is revealed
+[2026-12-01 12:22:27.607293]: *info* Task 297 is revealed
+[2026-12-01 12:22:27.607294]: *info* Task 298 is revealed
+[2026-12-01 12:22:27.607294]: *info* Task 299 is revealed
+[2026-12-01 12:22:28.526309]: *info* [timestep=0] planner returns
+[2026-12-01 12:22:28.526423]: *info* [timestep=1] Agent 2 opens task 161
+[2026-12-01 12:22:28.526428]: *info* [timestep=1] Agent 3 opens task 230
+[2026-12-01 12:22:28.526431]: *info* [timestep=1] Agent 10 opens task 220
+[2026-12-01 12:22:28.526433]: *info* [timestep=1] Agent 11 opens task 254
+[2026-12-01 12:22:28.526436]: *info* [timestep=1] Agent 31 opens task 163
+[2026-12-01 12:22:28.526438]: *info* [timestep=1] Agent 39 opens task 138
+[2026-12-01 12:22:28.526441]: *info* [timestep=1] Agent 76 opens task 147
+[2026-12-01 12:22:28.526443]: *info* [timestep=1] Agent 87 opens task 151
+[2026-12-01 12:22:28.526445]: *info* [timestep=1] Agent 90 opens task 0
+[2026-12-01 12:22:28.526448]: *info* [timestep=1] Agent 110 opens task 153
+[2026-12-01 12:22:28.526450]: *info* [timestep=1] Agent 119 opens task 205
+[2026-12-01 12:22:28.526453]: *info* [timestep=1] Agent 135 opens task 6
+[2026-12-01 12:22:28.526455]: *info* [timestep=1] Agent 136 opens task 13
+[2026-12-01 12:22:28.526457]: *info* [timestep=1] Agent 137 opens task 285
+[2026-12-01 12:22:28.526460]: *info* [timestep=1] Agent 140 opens task 48
+[2026-12-01 12:22:28.526462]: *info* [timestep=1] Agent 149 opens task 293
+[2026-12-01 12:22:28.526464]: *info* [timestep=1] Agent 169 opens task 292
+[2026-12-01 12:22:28.526467]: *info* [timestep=1] Agent 177 opens task 38
+[2026-12-01 12:22:28.526469]: *info* [timestep=1] Agent 185 opens task 265
+[2026-12-01 12:22:28.526472]: *info* [timestep=1] Agent 189 opens task 124
+[2026-12-01 12:22:29.445383]: *info* [timestep=1] planner returns
+[2026-12-01 12:22:29.445502]: *info* [timestep=2] Agent 5 opens task 193
+[2026-12-01 12:22:29.445507]: *info* [timestep=2] Agent 12 opens task 197
+[2026-12-01 12:22:29.445510]: *info* [timestep=2] Agent 25 opens task 155
+[2026-12-01 12:22:29.445513]: *info* [timestep=2] Agent 30 opens task 198
+[2026-12-01 12:22:29.445515]: *info* [timestep=2] Agent 34 opens task 241
+[2026-12-01 12:22:29.445518]: *info* [timestep=2] Agent 44 opens task 235
+[2026-12-01 12:22:29.445520]: *info* [timestep=2] Agent 52 opens task 245
+[2026-12-01 12:22:29.445523]: *info* [timestep=2] Agent 88 opens task 21
+[2026-12-01 12:22:29.445525]: *info* [timestep=2] Agent 92 opens task 282
+[2026-12-01 12:22:29.445527]: *info* [timestep=2] Agent 94 opens task 141
+[2026-12-01 12:22:29.445529]: *info* [timestep=2] Agent 96 opens task 30
+[2026-12-01 12:22:29.445532]: *info* [timestep=2] Agent 97 opens task 217
+[2026-12-01 12:22:29.445534]: *info* [timestep=2] Agent 114 opens task 84
+[2026-12-01 12:22:29.445537]: *info* [timestep=2] Agent 141 opens task 188
+[2026-12-01 12:22:29.445539]: *info* [timestep=2] Agent 148 opens task 51
+[2026-12-01 12:22:29.445541]: *info* [timestep=2] Agent 152 opens task 32
+[2026-12-01 12:22:29.445544]: *info* [timestep=2] Agent 154 opens task 290
+[2026-12-01 12:22:29.445546]: *info* [timestep=2] Agent 157 opens task 146
+[2026-12-01 12:22:29.445548]: *info* [timestep=2] Agent 167 opens task 233
+[2026-12-01 12:22:29.445551]: *info* [timestep=2] Agent 183 opens task 96
+[2026-12-01 12:22:30.364233]: *info* [timestep=2] planner returns
+[2026-12-01 12:22:30.364357]: *info* [timestep=3] Agent 22 opens task 210
+[2026-12-01 12:22:30.364361]: *info* [timestep=3] Agent 37 opens task 255
+[2026-12-01 12:22:30.364364]: *info* [timestep=3] Agent 40 opens task 143
+[2026-12-01 12:22:30.364366]: *info* [timestep=3] Agent 47 opens task 46
+[2026-12-01 12:22:30.364369]: *info* [timestep=3] Agent 54 opens task 3
+[2026-12-01 12:22:30.364371]: *info* [timestep=3] Agent 74 opens task 158
+[2026-12-01 12:22:30.364374]: *info* [timestep=3] Agent 89 opens task 181
+[2026-12-01 12:22:30.364376]: *info* [timestep=3] Agent 93 opens task 184
+[2026-12-01 12:22:30.364379]: *info* [timestep=3] Agent 103 opens task 229
+[2026-12-01 12:22:30.364381]: *info* [timestep=3] Agent 115 opens task 183
+[2026-12-01 12:22:30.364383]: *info* [timestep=3] Agent 116 opens task 215
+[2026-12-01 12:22:30.364386]: *info* [timestep=3] Agent 126 opens task 209
+[2026-12-01 12:22:30.364388]: *info* [timestep=3] Agent 129 opens task 276
+[2026-12-01 12:22:30.364391]: *info* [timestep=3] Agent 139 opens task 43
+[2026-12-01 12:22:30.364393]: *info* [timestep=3] Agent 150 opens task 257
+[2026-12-01 12:22:30.364395]: *info* [timestep=3] Agent 171 opens task 189
+[2026-12-01 12:22:31.283024]: *info* [timestep=3] planner returns
+[2026-12-01 12:22:31.283146]: *info* [timestep=4] Agent 13 opens task 243
+[2026-12-01 12:22:31.283151]: *info* [timestep=4] Agent 14 opens task 169
+[2026-12-01 12:22:31.283153]: *info* [timestep=4] Agent 19 opens task 167
+[2026-12-01 12:22:31.283156]: *info* [timestep=4] Agent 35 opens task 238
+[2026-12-01 12:22:31.283158]: *info* [timestep=4] Agent 38 opens task 194
+[2026-12-01 12:22:31.283161]: *info* [timestep=4] Agent 41 opens task 223
+[2026-12-01 12:22:31.283163]: *info* [timestep=4] Agent 53 opens task 136
+[2026-12-01 12:22:31.283165]: *info* [timestep=4] Agent 77 opens task 55
+[2026-12-01 12:22:31.283168]: *info* [timestep=4] Agent 99 opens task 208
+[2026-12-01 12:22:31.283170]: *info* [timestep=4] Agent 104 opens task 172
+[2026-12-01 12:22:31.283172]: *info* [timestep=4] Agent 107 opens task 71
+[2026-12-01 12:22:31.283175]: *info* [timestep=4] Agent 127 opens task 222
+[2026-12-01 12:22:31.283177]: *info* [timestep=4] Agent 156 opens task 57
+[2026-12-01 12:22:31.283180]: *info* [timestep=4] Agent 173 opens task 175
+[2026-12-01 12:22:31.283182]: *info* [timestep=4] Agent 187 opens task 77
+[2026-12-01 12:22:31.283184]: *info* [timestep=4] Agent 191 opens task 267
+[2026-12-01 12:22:31.283186]: *info* [timestep=4] Agent 196 opens task 266
+[2026-12-01 12:22:32.201919]: *info* [timestep=4] planner returns
+[2026-12-01 12:22:32.202029]: *info* [timestep=5] Agent 26 opens task 206
+[2026-12-01 12:22:32.202033]: *info* [timestep=5] Agent 43 opens task 240
+[2026-12-01 12:22:32.202039]: *info* [timestep=5] Agent 46 opens task 130
+[2026-12-01 12:22:32.202042]: *info* [timestep=5] Agent 49 opens task 256
+[2026-12-01 12:22:32.202044]: *info* [timestep=5] Agent 56 opens task 200
+[2026-12-01 12:22:32.202065]: *info* [timestep=5] Agent 63 opens task 87
+[2026-12-01 12:22:32.202067]: *info* [timestep=5] Agent 67 opens task 224
+[2026-12-01 12:22:32.202068]: *info* [timestep=5] Agent 71 opens task 17
+[2026-12-01 12:22:32.202069]: *info* [timestep=5] Agent 72 opens task 14
+[2026-12-01 12:22:32.202069]: *info* [timestep=5] Agent 73 opens task 202
+[2026-12-01 12:22:32.202070]: *info* [timestep=5] Agent 75 opens task 42
+[2026-12-01 12:22:32.202072]: *info* [timestep=5] Agent 105 opens task 128
+[2026-12-01 12:22:32.202072]: *info* [timestep=5] Agent 108 opens task 33
+[2026-12-01 12:22:32.202073]: *info* [timestep=5] Agent 111 opens task 234
+[2026-12-01 12:22:32.202074]: *info* [timestep=5] Agent 122 opens task 29
+[2026-12-01 12:22:32.202075]: *info* [timestep=5] Agent 123 opens task 93
+[2026-12-01 12:22:32.202076]: *info* [timestep=5] Agent 124 opens task 134
+[2026-12-01 12:22:32.202077]: *info* [timestep=5] Agent 138 opens task 95
+[2026-12-01 12:22:32.202077]: *info* [timestep=5] Agent 155 opens task 263
+[2026-12-01 12:22:32.202078]: *info* [timestep=5] Agent 178 opens task 152
+[2026-12-01 12:22:32.202079]: *info* [timestep=5] Agent 190 opens task 91
+[2026-12-01 12:22:32.202080]: *info* [timestep=5] Agent 192 opens task 83
+[2026-12-01 12:22:32.202081]: *info* [timestep=5] Agent 197 opens task 49
+[2026-12-01 12:22:32.202106]: *info* [timestep=5] Agent 198 opens task 272
+[2026-12-01 12:22:33.120984]: *info* [timestep=5] planner returns
+[2026-12-01 12:22:33.121092]: *info* [timestep=6] Agent 4 opens task 242
+[2026-12-01 12:22:33.121097]: *info* [timestep=6] Agent 17 opens task 164
+[2026-12-01 12:22:33.121099]: *info* [timestep=6] Agent 18 opens task 182
+[2026-12-01 12:22:33.121101]: *info* [timestep=6] Agent 21 opens task 244
+[2026-12-01 12:22:33.121103]: *info* [timestep=6] Agent 32 opens task 177
+[2026-12-01 12:22:33.121105]: *info* [timestep=6] Agent 48 opens task 25
+[2026-12-01 12:22:33.121107]: *info* [timestep=6] Agent 50 opens task 248
+[2026-12-01 12:22:33.121109]: *info* [timestep=6] Agent 57 opens task 129
+[2026-12-01 12:22:33.121111]: *info* [timestep=6] Agent 68 opens task 191
+[2026-12-01 12:22:33.121113]: *info* [timestep=6] Agent 70 opens task 133
+[2026-12-01 12:22:33.121115]: *info* [timestep=6] Agent 78 opens task 54
+[2026-12-01 12:22:33.121116]: *info* [timestep=6] Agent 80 opens task 26
+[2026-12-01 12:22:33.121118]: *info* [timestep=6] Agent 86 opens task 173
+[2026-12-01 12:22:33.121120]: *info* [timestep=6] Agent 112 opens task 247
+[2026-12-01 12:22:33.121122]: *info* [timestep=6] Agent 117 opens task 59
+[2026-12-01 12:22:33.121124]: *info* [timestep=6] Agent 118 opens task 228
+[2026-12-01 12:22:33.121126]: *info* [timestep=6] Agent 131 opens task 61
+[2026-12-01 12:22:33.121128]: *info* [timestep=6] Agent 132 opens task 40
+[2026-12-01 12:22:33.121130]: *info* [timestep=6] Agent 133 opens task 211
+[2026-12-01 12:22:33.121132]: *info* [timestep=6] Agent 160 opens task 178
+[2026-12-01 12:22:33.121134]: *info* [timestep=6] Agent 161 opens task 165
+[2026-12-01 12:22:33.121136]: *info* [timestep=6] Agent 163 opens task 4
+[2026-12-01 12:22:33.121138]: *info* [timestep=6] Agent 168 opens task 216
+[2026-12-01 12:22:34.040103]: *info* [timestep=6] planner returns
+[2026-12-01 12:22:34.040205]: *info* [timestep=7] Agent 0 opens task 227
+[2026-12-01 12:22:34.040209]: *info* [timestep=7] Agent 23 opens task 185
+[2026-12-01 12:22:34.040211]: *info* [timestep=7] Agent 24 opens task 236
+[2026-12-01 12:22:34.040212]: *info* [timestep=7] Agent 27 opens task 154
+[2026-12-01 12:22:34.040214]: *info* [timestep=7] Agent 29 opens task 150
+[2026-12-01 12:22:34.040216]: *info* [timestep=7] Agent 33 opens task 225
+[2026-12-01 12:22:34.040218]: *info* [timestep=7] Agent 100 opens task 231
+[2026-12-01 12:22:34.040220]: *info* [timestep=7] Agent 153 opens task 179
+[2026-12-01 12:22:34.040222]: *info* [timestep=7] Agent 159 opens task 56
+[2026-12-01 12:22:34.040223]: *info* [timestep=7] Agent 162 opens task 60
+[2026-12-01 12:22:34.040225]: *info* [timestep=7] Agent 170 opens task 31
+[2026-12-01 12:22:34.040227]: *info* [timestep=7] Agent 184 opens task 269
+[2026-12-01 12:22:34.040229]: *info* [timestep=7] Agent 186 opens task 127
+[2026-12-01 12:22:34.040230]: *info* [timestep=7] Agent 199 opens task 39
+[2026-12-01 12:22:34.958961]: *info* [timestep=7] planner returns
+[2026-12-01 12:22:34.959050]: *info* [timestep=8] Agent 1 opens task 195
+[2026-12-01 12:22:34.959052]: *info* [timestep=8] Agent 9 opens task 252
+[2026-12-01 12:22:34.959053]: *info* [timestep=8] Agent 15 opens task 214
+[2026-12-01 12:22:34.959054]: *info* [timestep=8] Agent 60 opens task 219
+[2026-12-01 12:22:34.959055]: *info* [timestep=8] Agent 85 opens task 199
+[2026-12-01 12:22:34.959056]: *info* [timestep=8] Agent 91 opens task 156
+[2026-12-01 12:22:34.959057]: *info* [timestep=8] Agent 95 opens task 162
+[2026-12-01 12:22:34.959057]: *info* [timestep=8] Agent 98 opens task 148
+[2026-12-01 12:22:34.959058]: *info* [timestep=8] Agent 106 opens task 251
+[2026-12-01 12:22:34.959059]: *info* [timestep=8] Agent 109 opens task 10
+[2026-12-01 12:22:34.959060]: *info* [timestep=8] Agent 158 opens task 79
+[2026-12-01 12:22:34.959061]: *info* [timestep=8] Agent 180 opens task 36
+[2026-12-01 12:22:34.959062]: *info* [timestep=8] Agent 194 opens task 280
+[2026-12-01 12:22:35.877572]: *info* [timestep=8] planner returns
+[2026-12-01 12:22:35.877681]: *info* [timestep=9] Agent 6 opens task 159
+[2026-12-01 12:22:35.877684]: *info* [timestep=9] Agent 36 opens task 186
+[2026-12-01 12:22:35.877686]: *info* [timestep=9] Agent 128 opens task 140
+[2026-12-01 12:22:35.877688]: *info* [timestep=9] Agent 134 opens task 149
+[2026-12-01 12:22:35.877689]: *info* [timestep=9] Agent 144 opens task 65
+[2026-12-01 12:22:35.877691]: *info* [timestep=9] Agent 145 opens task 139
+[2026-12-01 12:22:35.877692]: *info* [timestep=9] Agent 151 opens task 262
+[2026-12-01 12:22:35.877694]: *info* [timestep=9] Agent 182 opens task 18
+[2026-12-01 12:22:36.796187]: *info* [timestep=9] planner returns
+[2026-12-01 12:22:36.796267]: *info* [timestep=10] Agent 7 opens task 45
+[2026-12-01 12:22:36.796270]: *info* [timestep=10] Agent 25 finishes task 155
+[2026-12-01 12:22:36.796298]: *info* [timestep=10] Agent 45 opens task 168
+[2026-12-01 12:22:36.796299]: *info* [timestep=10] Agent 65 opens task 160
+[2026-12-01 12:22:36.796300]: *info* [timestep=10] Agent 66 opens task 58
+[2026-12-01 12:22:36.796301]: *info* [timestep=10] Agent 79 opens task 213
+[2026-12-01 12:22:36.796302]: *info* [timestep=10] Agent 81 opens task 190
+[2026-12-01 12:22:36.796304]: *info* [timestep=10] Agent 174 opens task 113
+[2026-12-01 12:22:36.796305]: *info* [timestep=10] Agent 188 opens task 78
+[2026-12-01 12:22:36.796306]: *info* Task 300 is revealed
+[2026-12-01 12:22:37.714819]: *info* [timestep=10] planner returns
+[2026-12-01 12:22:37.714924]: *info* [timestep=11] Agent 59 opens task 212
+[2026-12-01 12:22:37.714928]: *info* [timestep=11] Agent 64 opens task 27
+[2026-12-01 12:22:37.714930]: *info* [timestep=11] Agent 82 opens task 28
+[2026-12-01 12:22:37.714932]: *info* [timestep=11] Agent 121 opens task 64
+[2026-12-01 12:22:37.714933]: *info* [timestep=11] Agent 125 opens task 131
+[2026-12-01 12:22:37.714935]: *info* [timestep=11] Agent 172 opens task 201
+[2026-12-01 12:22:37.714937]: *info* [timestep=11] Agent 176 opens task 174
+[2026-12-01 12:22:37.714939]: *info* [timestep=11] Agent 193 opens task 196
+[2026-12-01 12:22:38.633377]: *info* [timestep=11] planner returns
+[2026-12-01 12:22:38.633497]: *info* [timestep=12] Agent 16 opens task 171
+[2026-12-01 12:22:38.633501]: *info* [timestep=12] Agent 20 opens task 157
+[2026-12-01 12:22:38.633504]: *info* [timestep=12] Agent 62 opens task 12
+[2026-12-01 12:22:38.633507]: *info* [timestep=12] Agent 84 opens task 85
+[2026-12-01 12:22:38.633510]: *info* [timestep=12] Agent 130 opens task 144
+[2026-12-01 12:22:38.633512]: *info* [timestep=12] Agent 146 opens task 226
+[2026-12-01 12:22:38.633515]: *info* [timestep=12] Agent 175 opens task 284
+[2026-12-01 12:22:38.633518]: *info* [timestep=12] Agent 195 opens task 106
+[2026-12-01 12:22:39.551909]: *info* [timestep=12] planner returns
+[2026-12-01 12:22:39.552019]: *info* [timestep=13] Agent 51 opens task 97
+[2026-12-01 12:22:39.552024]: *info* [timestep=13] Agent 94 finishes task 141
+[2026-12-01 12:22:39.552070]: *info* [timestep=13] Agent 143 opens task 73
+[2026-12-01 12:22:39.552080]: *info* [timestep=13] Agent 147 opens task 253
+[2026-12-01 12:22:39.552081]: *info* [timestep=13] Agent 179 opens task 249
+[2026-12-01 12:22:39.552082]: *info* [timestep=13] Agent 181 opens task 15
+[2026-12-01 12:22:39.552084]: *info* Task 301 is revealed
+[2026-12-01 12:22:40.471120]: *info* [timestep=13] planner returns
+[2026-12-01 12:22:40.471206]: *info* [timestep=14] Agent 8 opens task 246
+[2026-12-01 12:22:40.471209]: *info* [timestep=14] Agent 37 finishes task 255
+[2026-12-01 12:22:40.471224]: *info* [timestep=14] Agent 61 opens task 137
+[2026-12-01 12:22:40.471226]: *info* [timestep=14] Agent 150 finishes task 257
+[2026-12-01 12:22:40.471228]: *info* [timestep=14] Agent 165 opens task 142
+[2026-12-01 12:22:40.471228]: *info* [timestep=14] Agent 166 opens task 237
+[2026-12-01 12:22:40.471230]: *info* Task 302 is revealed
+[2026-12-01 12:22:40.471232]: *info* Task 303 is revealed
+[2026-12-01 12:22:41.390518]: *info* [timestep=14] planner returns
+[2026-12-01 12:22:41.390612]: *info* [timestep=15] Agent 58 opens task 166
+[2026-12-01 12:22:41.390615]: *info* [timestep=15] Agent 101 opens task 94
+[2026-12-01 12:22:41.390616]: *info* [timestep=15] Agent 102 opens task 180
+[2026-12-01 12:22:41.390617]: *info* [timestep=15] Agent 113 opens task 90
+[2026-12-01 12:22:41.390618]: *info* [timestep=15] Agent 164 opens task 207
+[2026-12-01 12:22:41.390619]: *info* [timestep=15] Agent 192 finishes task 83
+[2026-12-01 12:22:41.390639]: *info* Task 304 is revealed
+[2026-12-01 12:22:42.309669]: *info* [timestep=15] planner returns
+[2026-12-01 12:22:42.309746]: *info* [timestep=16] Agent 33 finishes task 225
+[2026-12-01 12:22:42.309765]: *info* [timestep=16] Agent 47 finishes task 46
+[2026-12-01 12:22:42.309768]: *info* Task 305 is revealed
+[2026-12-01 12:22:42.309769]: *info* Task 306 is revealed
+[2026-12-01 12:22:43.228947]: *info* [timestep=16] planner returns
+[2026-12-01 12:22:43.229025]: *info* [timestep=17] Agent 1 finishes task 195
+[2026-12-01 12:22:43.229048]: *info* [timestep=17] Agent 42 opens task 250
+[2026-12-01 12:22:43.229050]: *info* [timestep=17] Agent 89 finishes task 181
+[2026-12-01 12:22:43.229052]: *info* [timestep=17] Agent 114 finishes task 84
+[2026-12-01 12:22:43.229053]: *info* [timestep=17] Agent 189 finishes task 124
+[2026-12-01 12:22:43.229056]: *info* Task 307 is revealed
+[2026-12-01 12:22:43.229057]: *info* Task 308 is revealed
+[2026-12-01 12:22:43.229058]: *info* Task 309 is revealed
+[2026-12-01 12:22:43.229058]: *info* Task 310 is revealed
+[2026-12-01 12:22:44.147487]: *info* [timestep=17] planner returns
+[2026-12-01 12:22:44.147582]: *info* [timestep=18] Agent 28 opens task 111
+[2026-12-01 12:22:44.147584]: *info* [timestep=18] Agent 55 opens task 239
+[2026-12-01 12:22:44.147587]: *info* [timestep=18] Agent 76 finishes task 147
+[2026-12-01 12:22:44.147600]: *info* [timestep=18] Agent 83 opens task 62
+[2026-12-01 12:22:44.147603]: *info* Task 311 is revealed
+[2026-12-01 12:22:45.067030]: *info* [timestep=18] planner returns
+[2026-12-01 12:22:45.067142]: *info* [timestep=19] Agent 12 finishes task 197
+[2026-12-01 12:22:45.067162]: *info* [timestep=19] Agent 34 finishes task 241
+[2026-12-01 12:22:45.067165]: *info* [timestep=19] Agent 45 finishes task 168
+[2026-12-01 12:22:45.067168]: *info* [timestep=19] Agent 170 finishes task 31
+[2026-12-01 12:22:45.067172]: *info* Task 312 is revealed
+[2026-12-01 12:22:45.067174]: *info* Task 313 is revealed
+[2026-12-01 12:22:45.067176]: *info* Task 314 is revealed
+[2026-12-01 12:22:45.067177]: *info* Task 315 is revealed
+[2026-12-01 12:22:45.986510]: *info* [timestep=19] planner returns
+[2026-12-01 12:22:45.986620]: *info* [timestep=20] Agent 2 finishes task 161
+[2026-12-01 12:22:45.986640]: *info* [timestep=20] Agent 69 opens task 221
+[2026-12-01 12:22:45.986643]: *info* [timestep=20] Agent 120 opens task 41
+[2026-12-01 12:22:45.986645]: *info* [timestep=20] Agent 173 finishes task 175
+[2026-12-01 12:22:45.986647]: *info* [timestep=20] Agent 185 finishes task 265
+[2026-12-01 12:22:45.986651]: *info* Task 316 is revealed
+[2026-12-01 12:22:45.986653]: *info* Task 317 is revealed
+[2026-12-01 12:22:45.986655]: *info* Task 318 is revealed
+[2026-12-01 12:22:46.906032]: *info* [timestep=20] planner returns
+[2026-12-01 12:22:46.906140]: *info* [timestep=21] Agent 26 finishes task 206
+[2026-12-01 12:22:46.906162]: *info* Task 319 is revealed
+[2026-12-01 12:22:47.825485]: *info* [timestep=21] planner returns
+[2026-12-01 12:22:47.825566]: *info* [timestep=22] Agent 93 finishes task 184
+[2026-12-01 12:22:47.825581]: *info* [timestep=22] Agent 94 opens task 132
+[2026-12-01 12:22:47.825583]: *info* Task 320 is revealed
+[2026-12-01 12:22:48.745030]: *info* [timestep=22] planner returns
+[2026-12-01 12:22:48.745159]: *info* [timestep=23] Agent 18 finishes task 182
+[2026-12-01 12:22:48.745180]: *info* [timestep=23] Agent 33 opens task 102
+[2026-12-01 12:22:48.745182]: *info* [timestep=23] Agent 35 finishes task 238
+[2026-12-01 12:22:48.745185]: *info* [timestep=23] Agent 41 finishes task 223
+[2026-12-01 12:22:48.745204]: *info* [timestep=23] Agent 149 finishes task 293
+[2026-12-01 12:22:48.745208]: *info* Task 321 is revealed
+[2026-12-01 12:22:48.745210]: *info* Task 322 is revealed
+[2026-12-01 12:22:48.745212]: *info* Task 323 is revealed
+[2026-12-01 12:22:48.745214]: *info* Task 324 is revealed
+[2026-12-01 12:22:49.664146]: *info* [timestep=23] planner returns
+[2026-12-01 12:22:49.664287]: *info* [timestep=24] Agent 48 finishes task 25
+[2026-12-01 12:22:49.664316]: *info* [timestep=24] Agent 75 finishes task 42
+[2026-12-01 12:22:49.664323]: *info* [timestep=24] Agent 114 opens task 70
+[2026-12-01 12:22:49.664327]: *info* [timestep=24] Agent 116 finishes task 215
+[2026-12-01 12:22:49.664332]: *info* [timestep=24] Agent 165 finishes task 142
+[2026-12-01 12:22:49.664338]: *info* [timestep=24] Agent 191 finishes task 267
+[2026-12-01 12:22:49.664343]: *info* Task 325 is revealed
+[2026-12-01 12:22:49.664347]: *info* Task 326 is revealed
+[2026-12-01 12:22:49.664350]: *info* Task 327 is revealed
+[2026-12-01 12:22:49.664353]: *info* Task 328 is revealed
+[2026-12-01 12:22:49.664356]: *info* Task 329 is revealed
+[2026-12-01 12:22:50.583091]: *info* [timestep=24] planner returns
+[2026-12-01 12:22:50.583213]: *info* [timestep=25] Agent 5 finishes task 193
+[2026-12-01 12:22:50.583239]: *info* [timestep=25] Agent 21 finishes task 244
+[2026-12-01 12:22:50.583246]: *info* [timestep=25] Agent 97 finishes task 217
+[2026-12-01 12:22:50.583252]: *info* [timestep=25] Agent 193 finishes task 196
+[2026-12-01 12:22:50.583257]: *info* Task 330 is revealed
+[2026-12-01 12:22:50.583261]: *info* Task 331 is revealed
+[2026-12-01 12:22:50.583263]: *info* Task 332 is revealed
+[2026-12-01 12:22:50.583266]: *info* Task 333 is revealed
+[2026-12-01 12:22:51.501701]: *info* [timestep=25] planner returns
+[2026-12-01 12:22:51.501814]: *info* [timestep=26] Agent 1 opens task 66
+[2026-12-01 12:22:51.501819]: *info* [timestep=26] Agent 31 finishes task 163
+[2026-12-01 12:22:51.501843]: *info* [timestep=26] Agent 45 opens task 7
+[2026-12-01 12:22:51.501847]: *info* [timestep=26] Agent 57 finishes task 129
+[2026-12-01 12:22:51.501851]: *info* [timestep=26] Agent 79 finishes task 213
+[2026-12-01 12:22:51.501855]: *info* [timestep=26] Agent 85 finishes task 199
+[2026-12-01 12:22:51.501860]: *info* [timestep=26] Agent 121 finishes task 64
+[2026-12-01 12:22:51.501866]: *info* [timestep=26] Agent 132 finishes task 40
+[2026-12-01 12:22:51.501872]: *info* Task 334 is revealed
+[2026-12-01 12:22:51.501875]: *info* Task 335 is revealed
+[2026-12-01 12:22:51.501878]: *info* Task 336 is revealed
+[2026-12-01 12:22:51.501880]: *info* Task 337 is revealed
+[2026-12-01 12:22:51.501882]: *info* Task 338 is revealed
+[2026-12-01 12:22:51.501885]: *info* Task 339 is revealed
+[2026-12-01 12:22:52.420501]: *info* [timestep=26] planner returns
+[2026-12-01 12:22:52.420611]: *info* [timestep=27] Agent 25 opens task 326
+[2026-12-01 12:22:52.420617]: *info* [timestep=27] Agent 169 finishes task 292
+[2026-12-01 12:22:52.420639]: *info* [timestep=27] Agent 170 opens task 101
+[2026-12-01 12:22:52.420643]: *info* [timestep=27] Agent 178 finishes task 152
+[2026-12-01 12:22:52.420647]: *info* [timestep=27] Agent 181 finishes task 15
+[2026-12-01 12:22:52.420653]: *info* Task 340 is revealed
+[2026-12-01 12:22:52.420656]: *info* Task 341 is revealed
+[2026-12-01 12:22:52.420658]: *info* Task 342 is revealed
+[2026-12-01 12:22:53.339227]: *info* [timestep=27] planner returns
+[2026-12-01 12:22:53.339358]: *info* [timestep=28] Agent 34 opens task 44
+[2026-12-01 12:22:53.339364]: *info* [timestep=28] Agent 39 finishes task 138
+[2026-12-01 12:22:53.339389]: *info* [timestep=28] Agent 90 finishes task 0
+[2026-12-01 12:22:53.339395]: *info* [timestep=28] Agent 102 finishes task 180
+[2026-12-01 12:22:53.339402]: *info* [timestep=28] Agent 150 opens task 203
+[2026-12-01 12:22:53.339405]: *info* [timestep=28] Agent 173 opens task 337
+[2026-12-01 12:22:53.339408]: *info* [timestep=28] Agent 177 finishes task 38
+[2026-12-01 12:22:53.339413]: *info* [timestep=28] Agent 192 opens task 314
+[2026-12-01 12:22:53.339418]: *info* Task 343 is revealed
+[2026-12-01 12:22:53.339421]: *info* Task 344 is revealed
+[2026-12-01 12:22:53.339423]: *info* Task 345 is revealed
+[2026-12-01 12:22:53.339426]: *info* Task 346 is revealed
+[2026-12-01 12:22:54.257903]: *info* [timestep=28] planner returns
+[2026-12-01 12:22:54.258023]: *info* [timestep=29] Agent 78 finishes task 54
+[2026-12-01 12:22:54.258061]: *info* [timestep=29] Agent 88 finishes task 21
+[2026-12-01 12:22:54.258068]: *info* [timestep=29] Agent 103 finishes task 229
+[2026-12-01 12:22:54.258074]: *info* [timestep=29] Agent 155 finishes task 263
+[2026-12-01 12:22:54.258078]: *info* [timestep=29] Agent 160 finishes task 178
+[2026-12-01 12:22:54.258083]: *info* Task 347 is revealed
+[2026-12-01 12:22:54.258087]: *info* Task 348 is revealed
+[2026-12-01 12:22:54.258089]: *info* Task 349 is revealed
+[2026-12-01 12:22:54.258091]: *info* Task 350 is revealed
+[2026-12-01 12:22:54.258093]: *info* Task 351 is revealed
+[2026-12-01 12:22:55.176533]: *info* [timestep=29] planner returns
+[2026-12-01 12:22:55.176659]: *info* [timestep=30] Agent 11 finishes task 254
+[2026-12-01 12:22:55.176678]: *info* [timestep=30] Agent 37 opens task 261
+[2026-12-01 12:22:55.176684]: *info* [timestep=30] Agent 135 finishes task 6
+[2026-12-01 12:22:55.176688]: *info* [timestep=30] Agent 156 finishes task 57
+[2026-12-01 12:22:55.176694]: *info* Task 352 is revealed
+[2026-12-01 12:22:55.176697]: *info* Task 353 is revealed
+[2026-12-01 12:22:55.176700]: *info* Task 354 is revealed
+[2026-12-01 12:22:56.095328]: *info* [timestep=30] planner returns
+[2026-12-01 12:22:56.095462]: *info* [timestep=31] Agent 0 finishes task 227
+[2026-12-01 12:22:56.095491]: *info* [timestep=31] Agent 41 opens task 89
+[2026-12-01 12:22:56.095496]: *info* [timestep=31] Agent 47 opens task 308
+[2026-12-01 12:22:56.095499]: *info* [timestep=31] Agent 48 opens task 278
+[2026-12-01 12:22:56.095502]: *info* [timestep=31] Agent 59 finishes task 212
+[2026-12-01 12:22:56.095507]: *info* [timestep=31] Agent 95 finishes task 162
+[2026-12-01 12:22:56.095512]: *info* [timestep=31] Agent 140 finishes task 48
+[2026-12-01 12:22:56.095517]: *info* [timestep=31] Agent 166 finishes task 237
+[2026-12-01 12:22:56.095522]: *info* [timestep=31] Agent 190 finishes task 91
+[2026-12-01 12:22:56.095527]: *info* Task 355 is revealed
+[2026-12-01 12:22:56.095531]: *info* Task 356 is revealed
+[2026-12-01 12:22:56.095534]: *info* Task 357 is revealed
+[2026-12-01 12:22:56.095537]: *info* Task 358 is revealed
+[2026-12-01 12:22:56.095539]: *info* Task 359 is revealed
+[2026-12-01 12:22:56.095542]: *info* Task 360 is revealed
+[2026-12-01 12:22:57.014301]: *info* [timestep=31] planner returns
+[2026-12-01 12:22:57.014428]: *info* [timestep=32] Agent 36 finishes task 186
+[2026-12-01 12:22:57.014459]: *info* [timestep=32] Agent 81 finishes task 190
+[2026-12-01 12:22:57.014465]: *info* [timestep=32] Agent 93 opens task 304
+[2026-12-01 12:22:57.014468]: *info* [timestep=32] Agent 110 finishes task 153
+[2026-12-01 12:22:57.014472]: *info* [timestep=32] Agent 119 finishes task 205
+[2026-12-01 12:22:57.014477]: *info* [timestep=32] Agent 124 finishes task 134
+[2026-12-01 12:22:57.014481]: *info* [timestep=32] Agent 138 finishes task 95
+[2026-12-01 12:22:57.014487]: *info* [timestep=32] Agent 199 finishes task 39
+[2026-12-01 12:22:57.014492]: *info* Task 361 is revealed
+[2026-12-01 12:22:57.014495]: *info* Task 362 is revealed
+[2026-12-01 12:22:57.014498]: *info* Task 363 is revealed
+[2026-12-01 12:22:57.014500]: *info* Task 364 is revealed
+[2026-12-01 12:22:57.014503]: *info* Task 365 is revealed
+[2026-12-01 12:22:57.014506]: *info* Task 366 is revealed
+[2026-12-01 12:22:57.014508]: *info* Task 367 is revealed
+[2026-12-01 12:22:57.933712]: *info* [timestep=32] planner returns
+[2026-12-01 12:22:57.933833]: *info* [timestep=33] Agent 38 finishes task 194
+[2026-12-01 12:22:57.933861]: *info* [timestep=33] Agent 57 opens task 22
+[2026-12-01 12:22:57.933864]: *info* [timestep=33] Agent 71 finishes task 17
+[2026-12-01 12:22:57.933870]: *info* [timestep=33] Agent 101 finishes task 94
+[2026-12-01 12:22:57.933886]: *info* [timestep=33] Agent 105 finishes task 128
+[2026-12-01 12:22:57.933891]: *info* [timestep=33] Agent 118 finishes task 228
+[2026-12-01 12:22:57.933896]: *info* [timestep=33] Agent 185 opens task 204
+[2026-12-01 12:22:57.933900]: *info* Task 368 is revealed
+[2026-12-01 12:22:57.933903]: *info* Task 369 is revealed
+[2026-12-01 12:22:57.933906]: *info* Task 370 is revealed
+[2026-12-01 12:22:57.933908]: *info* Task 371 is revealed
+[2026-12-01 12:22:57.933910]: *info* Task 372 is revealed
+[2026-12-01 12:22:58.852448]: *info* [timestep=33] planner returns
+[2026-12-01 12:22:58.852584]: *info* [timestep=34] Agent 12 opens task 69
+[2026-12-01 12:22:58.852589]: *info* [timestep=34] Agent 29 finishes task 150
+[2026-12-01 12:22:58.852615]: *info* [timestep=34] Agent 63 finishes task 87
+[2026-12-01 12:22:58.852620]: *info* [timestep=34] Agent 69 finishes task 221
+[2026-12-01 12:22:58.852624]: *info* [timestep=34] Agent 76 opens task 86
+[2026-12-01 12:22:58.852628]: *info* [timestep=34] Agent 142 opens task 9
+[2026-12-01 12:22:58.852631]: *info* [timestep=34] Agent 187 finishes task 77
+[2026-12-01 12:22:58.852637]: *info* Task 373 is revealed
+[2026-12-01 12:22:58.852640]: *info* Task 374 is revealed
+[2026-12-01 12:22:58.852642]: *info* Task 375 is revealed
+[2026-12-01 12:22:58.852645]: *info* Task 376 is revealed
+[2026-12-01 12:22:59.771264]: *info* [timestep=34] planner returns
+[2026-12-01 12:22:59.771385]: *info* [timestep=35] Agent 44 finishes task 235
+[2026-12-01 12:22:59.771423]: *info* [timestep=35] Agent 75 opens task 324
+[2026-12-01 12:22:59.771433]: *info* [timestep=35] Agent 77 finishes task 55
+[2026-12-01 12:22:59.771438]: *info* [timestep=35] Agent 116 opens task 374
+[2026-12-01 12:22:59.771439]: *info* [timestep=35] Agent 117 finishes task 59
+[2026-12-01 12:22:59.771441]: *info* [timestep=35] Agent 136 finishes task 13
+[2026-12-01 12:22:59.771443]: *info* [timestep=35] Agent 179 finishes task 249
+[2026-12-01 12:22:59.771444]: *info* [timestep=35] Agent 182 finishes task 18
+[2026-12-01 12:22:59.771662]: *info* [timestep=35] Agent 189 opens task 112
+[2026-12-01 12:22:59.771663]: *info* [timestep=35] Agent 193 opens task 270
+[2026-12-01 12:22:59.771665]: *info* Task 377 is revealed
+[2026-12-01 12:22:59.771666]: *info* Task 378 is revealed
+[2026-12-01 12:22:59.771667]: *info* Task 379 is revealed
+[2026-12-01 12:22:59.771668]: *info* Task 380 is revealed
+[2026-12-01 12:22:59.771669]: *info* Task 381 is revealed
+[2026-12-01 12:22:59.771670]: *info* Task 382 is revealed
+[2026-12-01 12:23:00.690681]: *info* [timestep=35] planner returns
+[2026-12-01 12:23:00.690784]: *info* [timestep=36] Agent 9 finishes task 252
+[2026-12-01 12:23:00.690803]: *info* [timestep=36] Agent 23 finishes task 185
+[2026-12-01 12:23:00.690807]: *info* [timestep=36] Agent 83 finishes task 62
+[2026-12-01 12:23:00.690809]: *info* [timestep=36] Agent 86 finishes task 173
+[2026-12-01 12:23:00.690811]: *info* [timestep=36] Agent 90 opens task 37
+[2026-12-01 12:23:00.690814]: *info* [timestep=36] Agent 143 finishes task 73
+[2026-12-01 12:23:00.690817]: *info* Task 383 is revealed
+[2026-12-01 12:23:00.690819]: *info* Task 384 is revealed
+[2026-12-01 12:23:00.690821]: *info* Task 385 is revealed
+[2026-12-01 12:23:00.690823]: *info* Task 386 is revealed
+[2026-12-01 12:23:00.690824]: *info* Task 387 is revealed
+[2026-12-01 12:23:01.609306]: *info* [timestep=36] planner returns
+[2026-12-01 12:23:01.609409]: *info* [timestep=37] Agent 21 opens task 301
+[2026-12-01 12:23:01.609411]: *info* [timestep=37] Agent 78 opens task 283
+[2026-12-01 12:23:01.609413]: *info* [timestep=37] Agent 99 finishes task 208
+[2026-12-01 12:23:01.609430]: *info* Task 388 is revealed
+[2026-12-01 12:23:02.528140]: *info* [timestep=37] planner returns
+[2026-12-01 12:23:02.528214]: *info* [timestep=38] Agent 39 opens task 349
+[2026-12-01 12:23:02.528216]: *info* [timestep=38] Agent 95 opens task 68
+[2026-12-01 12:23:02.528217]: *info* [timestep=38] Agent 199 opens task 176
+[2026-12-01 12:23:03.446794]: *info* [timestep=38] planner returns
+[2026-12-01 12:23:03.446869]: *info* [timestep=39] Agent 13 finishes task 243
+[2026-12-01 12:23:03.446894]: *info* [timestep=39] Agent 22 finishes task 210
+[2026-12-01 12:23:03.446896]: *info* [timestep=39] Agent 50 finishes task 248
+[2026-12-01 12:23:03.446897]: *info* [timestep=39] Agent 59 opens task 23
+[2026-12-01 12:23:03.446898]: *info* [timestep=39] Agent 98 finishes task 148
+[2026-12-01 12:23:03.446900]: *info* [timestep=39] Agent 111 finishes task 234
+[2026-12-01 12:23:03.446901]: *info* [timestep=39] Agent 112 finishes task 247
+[2026-12-01 12:23:03.446902]: *info* [timestep=39] Agent 118 opens task 218
+[2026-12-01 12:23:03.446904]: *info* Task 389 is revealed
+[2026-12-01 12:23:03.446905]: *info* Task 390 is revealed
+[2026-12-01 12:23:03.446906]: *info* Task 391 is revealed
+[2026-12-01 12:23:03.446907]: *info* Task 392 is revealed
+[2026-12-01 12:23:03.446908]: *info* Task 393 is revealed
+[2026-12-01 12:23:03.446909]: *info* Task 394 is revealed
+[2026-12-01 12:23:04.365494]: *info* [timestep=39] planner returns
+[2026-12-01 12:23:04.365584]: *info* [timestep=40] Agent 18 opens task 373
+[2026-12-01 12:23:04.365587]: *info* [timestep=40] Agent 19 finishes task 167
+[2026-12-01 12:23:04.365606]: *info* [timestep=40] Agent 54 finishes task 3
+[2026-12-01 12:23:04.365608]: *info* [timestep=40] Agent 88 opens task 330
+[2026-12-01 12:23:04.365609]: *info* [timestep=40] Agent 102 opens task 357
+[2026-12-01 12:23:04.365610]: *info* [timestep=40] Agent 104 finishes task 172
+[2026-12-01 12:23:04.365612]: *info* [timestep=40] Agent 178 opens task 309
+[2026-12-01 12:23:04.365613]: *info* Task 395 is revealed
+[2026-12-01 12:23:04.365615]: *info* Task 396 is revealed
+[2026-12-01 12:23:04.365616]: *info* Task 397 is revealed
+[2026-12-01 12:23:05.284037]: *info* [timestep=40] planner returns
+[2026-12-01 12:23:05.284120]: *info* [timestep=41] Agent 56 finishes task 200
+[2026-12-01 12:23:05.284134]: *info* [timestep=41] Agent 123 finishes task 93
+[2026-12-01 12:23:05.284135]: *info* [timestep=41] Agent 133 finishes task 211
+[2026-12-01 12:23:05.284137]: *info* [timestep=41] Agent 192 finishes task 314
+[2026-12-01 12:23:05.284138]: *info* [timestep=41] Agent 198 finishes task 272
+[2026-12-01 12:23:05.284140]: *info* Task 398 is revealed
+[2026-12-01 12:23:05.284141]: *info* Task 399 is revealed
+[2026-12-01 12:23:05.284142]: *info* Task 400 is revealed
+[2026-12-01 12:23:05.284143]: *info* Task 401 is revealed
+[2026-12-01 12:23:05.284144]: *info* Task 402 is revealed
+[2026-12-01 12:23:06.203400]: *info* [timestep=41] planner returns
+[2026-12-01 12:23:06.203497]: *info* [timestep=42] Agent 4 finishes task 242
+[2026-12-01 12:23:06.203512]: *info* [timestep=42] Agent 40 finishes task 143
+[2026-12-01 12:23:06.203514]: *info* [timestep=42] Agent 44 opens task 348
+[2026-12-01 12:23:06.203515]: *info* [timestep=42] Agent 131 finishes task 61
+[2026-12-01 12:23:06.203517]: *info* [timestep=42] Agent 135 opens task 115
+[2026-12-01 12:23:06.203518]: *info* [timestep=42] Agent 188 finishes task 78
+[2026-12-01 12:23:06.203520]: *info* Task 403 is revealed
+[2026-12-01 12:23:06.203521]: *info* Task 404 is revealed
+[2026-12-01 12:23:06.203522]: *info* Task 405 is revealed
+[2026-12-01 12:23:06.203523]: *info* Task 406 is revealed
+[2026-12-01 12:23:07.122142]: *info* [timestep=42] planner returns
+[2026-12-01 12:23:07.122246]: *info* [timestep=43] Agent 57 finishes task 22
+[2026-12-01 12:23:07.122262]: *info* [timestep=43] Agent 71 opens task 232
+[2026-12-01 12:23:07.122264]: *info* [timestep=43] Agent 77 opens task 47
+[2026-12-01 12:23:07.122266]: *info* [timestep=43] Agent 122 finishes task 29
+[2026-12-01 12:23:07.122269]: *info* [timestep=43] Agent 140 opens task 356
+[2026-12-01 12:23:07.122270]: *info* [timestep=43] Agent 179 opens task 81
+[2026-12-01 12:23:07.122272]: *info* [timestep=43] Agent 190 opens task 291
+[2026-12-01 12:23:07.122274]: *info* Task 407 is revealed
+[2026-12-01 12:23:07.122276]: *info* Task 408 is revealed
+[2026-12-01 12:23:08.040956]: *info* [timestep=43] planner returns
+[2026-12-01 12:23:08.041059]: *info* [timestep=44] Agent 14 finishes task 169
+[2026-12-01 12:23:08.041095]: *info* [timestep=44] Agent 69 opens task 258
+[2026-12-01 12:23:08.041098]: *info* [timestep=44] Agent 83 opens task 365
+[2026-12-01 12:23:08.041100]: *info* [timestep=44] Agent 115 finishes task 183
+[2026-12-01 12:23:08.041104]: *info* [timestep=44] Agent 162 finishes task 60
+[2026-12-01 12:23:08.041107]: *info* [timestep=44] Agent 183 finishes task 96
+[2026-12-01 12:23:08.041110]: *info* Task 409 is revealed
+[2026-12-01 12:23:08.041113]: *info* Task 410 is revealed
+[2026-12-01 12:23:08.041115]: *info* Task 411 is revealed
+[2026-12-01 12:23:08.041117]: *info* Task 412 is revealed
+[2026-12-01 12:23:08.959800]: *info* [timestep=44] planner returns
+[2026-12-01 12:23:08.959881]: *info* [timestep=45] Agent 23 opens task 411
+[2026-12-01 12:23:08.959883]: *info* [timestep=45] Agent 29 opens task 119
+[2026-12-01 12:23:08.959884]: *info* [timestep=45] Agent 105 opens task 391
+[2026-12-01 12:23:08.959885]: *info* [timestep=45] Agent 132 opens task 302
+[2026-12-01 12:23:08.959887]: *info* [timestep=45] Agent 139 finishes task 43
+[2026-12-01 12:23:08.959901]: *info* [timestep=45] Agent 184 finishes task 269
+[2026-12-01 12:23:08.959903]: *info* Task 413 is revealed
+[2026-12-01 12:23:08.959905]: *info* Task 414 is revealed
+[2026-12-01 12:23:09.878501]: *info* [timestep=45] planner returns
+[2026-12-01 12:23:09.878587]: *info* [timestep=46] Agent 0 opens task 80
+[2026-12-01 12:23:09.878589]: *info* [timestep=46] Agent 15 finishes task 214
+[2026-12-01 12:23:09.878602]: *info* [timestep=46] Agent 37 finishes task 261
+[2026-12-01 12:23:09.878603]: *info* [timestep=46] Agent 45 finishes task 7
+[2026-12-01 12:23:09.878605]: *info* [timestep=46] Agent 51 finishes task 97
+[2026-12-01 12:23:09.878607]: *info* [timestep=46] Agent 82 finishes task 28
+[2026-12-01 12:23:09.878609]: *info* [timestep=46] Agent 155 opens task 325
+[2026-12-01 12:23:09.878610]: *info* [timestep=46] Agent 174 finishes task 113
+[2026-12-01 12:23:09.878612]: *info* Task 415 is revealed
+[2026-12-01 12:23:09.878614]: *info* Task 416 is revealed
+[2026-12-01 12:23:09.878614]: *info* Task 417 is revealed
+[2026-12-01 12:23:09.878615]: *info* Task 418 is revealed
+[2026-12-01 12:23:09.878616]: *info* Task 419 is revealed
+[2026-12-01 12:23:09.878617]: *info* Task 420 is revealed
+[2026-12-01 12:23:10.797245]: *info* [timestep=46] planner returns
+[2026-12-01 12:23:10.797333]: *info* [timestep=47] Agent 2 opens task 358
+[2026-12-01 12:23:10.797336]: *info* [timestep=47] Agent 10 finishes task 220
+[2026-12-01 12:23:10.797351]: *info* [timestep=47] Agent 32 finishes task 177
+[2026-12-01 12:23:10.797353]: *info* [timestep=47] Agent 55 finishes task 239
+[2026-12-01 12:23:10.797355]: *info* [timestep=47] Agent 62 finishes task 12
+[2026-12-01 12:23:10.797357]: *info* [timestep=47] Agent 64 finishes task 27
+[2026-12-01 12:23:10.797358]: *info* [timestep=47] Agent 86 opens task 125
+[2026-12-01 12:23:10.797359]: *info* [timestep=47] Agent 89 opens task 98
+[2026-12-01 12:23:10.797361]: *info* [timestep=47] Agent 104 opens task 336
+[2026-12-01 12:23:10.797362]: *info* [timestep=47] Agent 127 finishes task 222
+[2026-12-01 12:23:10.797365]: *info* Task 421 is revealed
+[2026-12-01 12:23:10.797366]: *info* Task 422 is revealed
+[2026-12-01 12:23:10.797367]: *info* Task 423 is revealed
+[2026-12-01 12:23:10.797368]: *info* Task 424 is revealed
+[2026-12-01 12:23:10.797369]: *info* Task 425 is revealed
+[2026-12-01 12:23:10.797370]: *info* Task 426 is revealed
+[2026-12-01 12:23:11.716045]: *info* [timestep=47] planner returns
+[2026-12-01 12:23:11.716126]: *info* [timestep=48] Agent 30 finishes task 198
+[2026-12-01 12:23:11.716140]: *info* [timestep=48] Agent 67 finishes task 224
+[2026-12-01 12:23:11.716142]: *info* [timestep=48] Agent 120 finishes task 41
+[2026-12-01 12:23:11.716144]: *info* [timestep=48] Agent 134 finishes task 149
+[2026-12-01 12:23:11.716146]: *info* [timestep=48] Agent 143 opens task 300
+[2026-12-01 12:23:11.716147]: *info* [timestep=48] Agent 144 finishes task 65
+[2026-12-01 12:23:11.716148]: *info* [timestep=48] Agent 154 finishes task 290
+[2026-12-01 12:23:11.716158]: *info* [timestep=48] Agent 164 finishes task 207
+[2026-12-01 12:23:11.716159]: *info* [timestep=48] Agent 197 finishes task 49
+[2026-12-01 12:23:11.716162]: *info* Task 427 is revealed
+[2026-12-01 12:23:11.716163]: *info* Task 428 is revealed
+[2026-12-01 12:23:11.716164]: *info* Task 429 is revealed
+[2026-12-01 12:23:11.716165]: *info* Task 430 is revealed
+[2026-12-01 12:23:11.716165]: *info* Task 431 is revealed
+[2026-12-01 12:23:11.716166]: *info* Task 432 is revealed
+[2026-12-01 12:23:11.716167]: *info* Task 433 is revealed
+[2026-12-01 12:23:11.716168]: *info* Task 434 is revealed
+[2026-12-01 12:23:12.635166]: *info* [timestep=48] planner returns
+[2026-12-01 12:23:12.635284]: *info* [timestep=49] Agent 3 finishes task 230
+[2026-12-01 12:23:12.635308]: *info* [timestep=49] Agent 7 finishes task 45
+[2026-12-01 12:23:12.635311]: *info* [timestep=49] Agent 25 finishes task 326
+[2026-12-01 12:23:12.635314]: *info* [timestep=49] Agent 40 opens task 320
+[2026-12-01 12:23:12.635315]: *info* [timestep=49] Agent 53 finishes task 136
+[2026-12-01 12:23:12.635318]: *info* [timestep=49] Agent 70 finishes task 133
+[2026-12-01 12:23:12.635321]: *info* [timestep=49] Agent 129 finishes task 276
+[2026-12-01 12:23:12.635323]: *info* [timestep=49] Agent 146 finishes task 226
+[2026-12-01 12:23:12.635325]: *info* [timestep=49] Agent 148 finishes task 51
+[2026-12-01 12:23:12.635328]: *info* [timestep=49] Agent 165 opens task 275
+[2026-12-01 12:23:12.635329]: *info* [timestep=49] Agent 169 opens task 370
+[2026-12-01 12:23:12.635331]: *info* [timestep=49] Agent 172 finishes task 201
+[2026-12-01 12:23:12.635333]: *info* [timestep=49] Agent 198 opens task 387
+[2026-12-01 12:23:12.635336]: *info* Task 435 is revealed
+[2026-12-01 12:23:12.635338]: *info* Task 436 is revealed
+[2026-12-01 12:23:12.635339]: *info* Task 437 is revealed
+[2026-12-01 12:23:12.635341]: *info* Task 438 is revealed
+[2026-12-01 12:23:12.635342]: *info* Task 439 is revealed
+[2026-12-01 12:23:12.635344]: *info* Task 440 is revealed
+[2026-12-01 12:23:12.635345]: *info* Task 441 is revealed
+[2026-12-01 12:23:12.635347]: *info* Task 442 is revealed
+[2026-12-01 12:23:12.635348]: *info* Task 443 is revealed
+[2026-12-01 12:23:13.554418]: *info* [timestep=49] planner returns
+[2026-12-01 12:23:13.554520]: *info* [timestep=50] Agent 8 finishes task 246
+[2026-12-01 12:23:13.554537]: *info* [timestep=50] Agent 33 finishes task 102
+[2026-12-01 12:23:13.554539]: *info* [timestep=50] Agent 57 opens task 108
+[2026-12-01 12:23:13.554540]: *info* [timestep=50] Agent 79 opens task 439
+[2026-12-01 12:23:13.554541]: *info* [timestep=50] Agent 87 finishes task 151
+[2026-12-01 12:23:13.554542]: *info* [timestep=50] Agent 97 opens task 427
+[2026-12-01 12:23:13.554543]: *info* [timestep=50] Agent 115 opens task 104
+[2026-12-01 12:23:13.554544]: *info* [timestep=50] Agent 119 opens task 408
+[2026-12-01 12:23:13.554546]: *info* [timestep=50] Agent 137 finishes task 285
+[2026-12-01 12:23:13.554547]: *info* [timestep=50] Agent 171 finishes task 189
+[2026-12-01 12:23:13.554549]: *info* [timestep=50] Agent 177 opens task 273
+[2026-12-01 12:23:13.554550]: *info* [timestep=50] Agent 192 opens task 419
+[2026-12-01 12:23:13.554551]: *info* Task 444 is revealed
+[2026-12-01 12:23:13.554553]: *info* Task 445 is revealed
+[2026-12-01 12:23:13.554554]: *info* Task 446 is revealed
+[2026-12-01 12:23:13.554555]: *info* Task 447 is revealed
+[2026-12-01 12:23:13.554555]: *info* Task 448 is revealed
+[2026-12-01 12:23:14.473157]: *info* [timestep=50] planner returns
+[2026-12-01 12:23:14.473242]: *info* [timestep=51] Agent 26 opens task 424
+[2026-12-01 12:23:14.473244]: *info* [timestep=51] Agent 31 opens task 401
+[2026-12-01 12:23:14.473245]: *info* [timestep=51] Agent 50 opens task 322
+[2026-12-01 12:23:14.473247]: *info* [timestep=51] Agent 73 finishes task 202
+[2026-12-01 12:23:14.473260]: *info* [timestep=51] Agent 81 opens task 317
+[2026-12-01 12:23:14.473261]: *info* [timestep=51] Agent 96 finishes task 30
+[2026-12-01 12:23:14.473263]: *info* [timestep=51] Agent 124 opens task 428
+[2026-12-01 12:23:14.473264]: *info* [timestep=51] Agent 139 opens task 395
+[2026-12-01 12:23:14.473265]: *info* [timestep=51] Agent 176 finishes task 174
+[2026-12-01 12:23:14.473275]: *info* [timestep=51] Agent 187 opens task 92
+[2026-12-01 12:23:14.473277]: *info* Task 449 is revealed
+[2026-12-01 12:23:14.473278]: *info* Task 450 is revealed
+[2026-12-01 12:23:14.473279]: *info* Task 451 is revealed
+[2026-12-01 12:23:15.391921]: *info* [timestep=51] planner returns
+[2026-12-01 12:23:15.392055]: *info* [timestep=52] Agent 6 finishes task 159
+[2026-12-01 12:23:15.392084]: *info* [timestep=52] Agent 37 opens task 307
+[2026-12-01 12:23:15.392090]: *info* [timestep=52] Agent 114 finishes task 70
+[2026-12-01 12:23:15.392095]: *info* [timestep=52] Agent 121 opens task 430
+[2026-12-01 12:23:15.392099]: *info* [timestep=52] Agent 150 finishes task 203
+[2026-12-01 12:23:15.392105]: *info* Task 452 is revealed
+[2026-12-01 12:23:15.392109]: *info* Task 453 is revealed
+[2026-12-01 12:23:15.392111]: *info* Task 454 is revealed
+[2026-12-01 12:23:16.310986]: *info* [timestep=52] planner returns
+[2026-12-01 12:23:16.311128]: *info* [timestep=53] Agent 9 opens task 105
+[2026-12-01 12:23:16.311133]: *info* [timestep=53] Agent 22 opens task 423
+[2026-12-01 12:23:16.311136]: *info* [timestep=53] Agent 36 opens task 11
+[2026-12-01 12:23:16.311140]: *info* [timestep=53] Agent 56 opens task 321
+[2026-12-01 12:23:16.311143]: *info* [timestep=53] Agent 72 finishes task 14
+[2026-12-01 12:23:16.311168]: *info* [timestep=53] Agent 128 finishes task 140
+[2026-12-01 12:23:16.311174]: *info* [timestep=53] Agent 152 finishes task 32
+[2026-12-01 12:23:16.311178]: *info* [timestep=53] Agent 157 finishes task 146
+[2026-12-01 12:23:16.311182]: *info* [timestep=53] Agent 168 finishes task 216
+[2026-12-01 12:23:16.311186]: *info* [timestep=53] Agent 173 finishes task 337
+[2026-12-01 12:23:16.311190]: *info* [timestep=53] Agent 182 opens task 341
+[2026-12-01 12:23:16.311193]: *info* [timestep=53] Agent 193 finishes task 270
+[2026-12-01 12:23:16.311197]: *info* Task 455 is revealed
+[2026-12-01 12:23:16.311200]: *info* Task 456 is revealed
+[2026-12-01 12:23:16.311203]: *info* Task 457 is revealed
+[2026-12-01 12:23:16.311205]: *info* Task 458 is revealed
+[2026-12-01 12:23:16.311208]: *info* Task 459 is revealed
+[2026-12-01 12:23:16.311210]: *info* Task 460 is revealed
+[2026-12-01 12:23:16.311212]: *info* Task 461 is revealed
+[2026-12-01 12:23:17.230139]: *info* [timestep=53] planner returns
+[2026-12-01 12:23:17.230263]: *info* [timestep=54] Agent 24 finishes task 236
+[2026-12-01 12:23:17.230282]: *info* [timestep=54] Agent 45 opens task 446
+[2026-12-01 12:23:17.230285]: *info* [timestep=54] Agent 49 finishes task 256
+[2026-12-01 12:23:17.230291]: *info* [timestep=54] Agent 101 opens task 418
+[2026-12-01 12:23:17.230294]: *info* [timestep=54] Agent 126 finishes task 209
+[2026-12-01 12:23:17.230298]: *info* [timestep=54] Agent 143 finishes task 300
+[2026-12-01 12:23:17.230305]: *info* Task 462 is revealed
+[2026-12-01 12:23:17.230308]: *info* Task 463 is revealed
+[2026-12-01 12:23:17.230310]: *info* Task 464 is revealed
+[2026-12-01 12:23:17.230313]: *info* Task 465 is revealed
+[2026-12-01 12:23:18.149163]: *info* [timestep=54] planner returns
+[2026-12-01 12:23:18.149289]: *info* [timestep=55] Agent 51 opens task 50
+[2026-12-01 12:23:18.149294]: *info* [timestep=55] Agent 63 opens task 295
+[2026-12-01 12:23:18.149297]: *info* [timestep=55] Agent 91 finishes task 156
+[2026-12-01 12:23:18.149317]: *info* [timestep=55] Agent 100 finishes task 231
+[2026-12-01 12:23:18.149322]: *info* [timestep=55] Agent 109 finishes task 10
+[2026-12-01 12:23:18.149325]: *info* [timestep=55] Agent 113 finishes task 90
+[2026-12-01 12:23:18.149332]: *info* Task 466 is revealed
+[2026-12-01 12:23:18.149336]: *info* Task 467 is revealed
+[2026-12-01 12:23:18.149338]: *info* Task 468 is revealed
+[2026-12-01 12:23:18.149341]: *info* Task 469 is revealed
+[2026-12-01 12:23:19.068070]: *info* [timestep=55] planner returns
+[2026-12-01 12:23:19.068156]: *info* [timestep=56] Agent 108 finishes task 33
+[2026-12-01 12:23:19.068179]: *info* [timestep=56] Agent 116 finishes task 374
+[2026-12-01 12:23:19.068181]: *info* [timestep=56] Agent 129 opens task 296
+[2026-12-01 12:23:19.068183]: *info* [timestep=56] Agent 156 opens task 107
+[2026-12-01 12:23:19.068184]: *info* [timestep=56] Agent 167 finishes task 233
+[2026-12-01 12:23:19.068186]: *info* Task 470 is revealed
+[2026-12-01 12:23:19.068187]: *info* Task 471 is revealed
+[2026-12-01 12:23:19.068188]: *info* Task 472 is revealed
+[2026-12-01 12:23:19.987001]: *info* [timestep=56] planner returns
+[2026-12-01 12:23:19.987091]: *info* [timestep=57] Agent 53 opens task 334
+[2026-12-01 12:23:19.987092]: *info* [timestep=57] Agent 62 opens task 416
+[2026-12-01 12:23:19.987094]: *info* [timestep=57] Agent 107 finishes task 71
+[2026-12-01 12:23:19.987114]: *info* [timestep=57] Agent 144 opens task 170
+[2026-12-01 12:23:19.987115]: *info* [timestep=57] Agent 153 finishes task 179
+[2026-12-01 12:23:19.987117]: *info* [timestep=57] Agent 194 finishes task 280
+[2026-12-01 12:23:19.987120]: *info* Task 473 is revealed
+[2026-12-01 12:23:19.987121]: *info* Task 474 is revealed
+[2026-12-01 12:23:19.987122]: *info* Task 475 is revealed
+[2026-12-01 12:23:20.906063]: *info* [timestep=57] planner returns
+[2026-12-01 12:23:20.906214]: *info* [timestep=58] Agent 17 finishes task 164
+[2026-12-01 12:23:20.906248]: *info* [timestep=58] Agent 43 finishes task 240
+[2026-12-01 12:23:20.906256]: *info* [timestep=58] Agent 59 finishes task 23
+[2026-12-01 12:23:20.906263]: *info* [timestep=58] Agent 86 finishes task 125
+[2026-12-01 12:23:20.906269]: *info* [timestep=58] Agent 98 opens task 333
+[2026-12-01 12:23:20.906273]: *info* [timestep=58] Agent 110 opens task 116
+[2026-12-01 12:23:20.906276]: *info* [timestep=58] Agent 122 opens task 303
+[2026-12-01 12:23:20.906281]: *info* [timestep=58] Agent 176 opens task 398
+[2026-12-01 12:23:20.906286]: *info* Task 476 is revealed
+[2026-12-01 12:23:20.906289]: *info* Task 477 is revealed
+[2026-12-01 12:23:20.906292]: *info* Task 478 is revealed
+[2026-12-01 12:23:20.906294]: *info* Task 479 is revealed
+[2026-12-01 12:23:21.825333]: *info* [timestep=58] planner returns
+[2026-12-01 12:23:21.825451]: *info* [timestep=59] Agent 3 opens task 118
+[2026-12-01 12:23:21.825455]: *info* [timestep=59] Agent 19 opens task 298
+[2026-12-01 12:23:21.825459]: *info* [timestep=59] Agent 48 finishes task 278
+[2026-12-01 12:23:21.825479]: *info* [timestep=59] Agent 71 finishes task 232
+[2026-12-01 12:23:21.825485]: *info* [timestep=59] Agent 74 finishes task 158
+[2026-12-01 12:23:21.825489]: *info* [timestep=59] Agent 80 finishes task 26
+[2026-12-01 12:23:21.825494]: *info* [timestep=59] Agent 90 finishes task 37
+[2026-12-01 12:23:21.825500]: *info* [timestep=59] Agent 161 finishes task 165
+[2026-12-01 12:23:21.825505]: *info* [timestep=59] Agent 170 finishes task 101
+[2026-12-01 12:23:21.825509]: *info* [timestep=59] Agent 172 opens task 8
+[2026-12-01 12:23:21.825514]: *info* Task 480 is revealed
+[2026-12-01 12:23:21.825517]: *info* Task 481 is revealed
+[2026-12-01 12:23:21.825519]: *info* Task 482 is revealed
+[2026-12-01 12:23:21.825522]: *info* Task 483 is revealed
+[2026-12-01 12:23:21.825524]: *info* Task 484 is revealed
+[2026-12-01 12:23:21.825526]: *info* Task 485 is revealed
+[2026-12-01 12:23:21.825528]: *info* Task 486 is revealed
+[2026-12-01 12:23:22.744235]: *info* [timestep=59] planner returns
+[2026-12-01 12:23:22.744367]: *info* [timestep=60] Agent 15 opens task 482
+[2026-12-01 12:23:22.744374]: *info* [timestep=60] Agent 67 opens task 299
+[2026-12-01 12:23:22.744377]: *info* [timestep=60] Agent 69 finishes task 258
+[2026-12-01 12:23:22.744404]: *info* [timestep=60] Agent 92 finishes task 282
+[2026-12-01 12:23:22.744411]: *info* [timestep=60] Agent 143 opens task 88
+[2026-12-01 12:23:22.744414]: *info* [timestep=60] Agent 147 finishes task 253
+[2026-12-01 12:23:22.744419]: *info* [timestep=60] Agent 183 opens task 434
+[2026-12-01 12:23:22.744422]: *info* [timestep=60] Agent 188 opens task 145
+[2026-12-01 12:23:22.744425]: *info* Task 487 is revealed
+[2026-12-01 12:23:22.744428]: *info* Task 488 is revealed
+[2026-12-01 12:23:22.744431]: *info* Task 489 is revealed
+[2026-12-01 12:23:23.663328]: *info* [timestep=60] planner returns
+[2026-12-01 12:23:23.663456]: *info* [timestep=61] Agent 14 opens task 19
+[2026-12-01 12:23:23.663461]: *info* [timestep=61] Agent 18 finishes task 373
+[2026-12-01 12:23:23.663496]: *info* [timestep=61] Agent 49 opens task 393
+[2026-12-01 12:23:23.663501]: *info* [timestep=61] Agent 65 finishes task 160
+[2026-12-01 12:23:23.663506]: *info* [timestep=61] Agent 96 opens task 315
+[2026-12-01 12:23:23.663510]: *info* [timestep=61] Agent 134 opens task 451
+[2026-12-01 12:23:23.663514]: *info* [timestep=61] Agent 158 finishes task 79
+[2026-12-01 12:23:23.663518]: *info* [timestep=61] Agent 165 finishes task 275
+[2026-12-01 12:23:23.663524]: *info* Task 490 is revealed
+[2026-12-01 12:23:23.663527]: *info* Task 491 is revealed
+[2026-12-01 12:23:23.663529]: *info* Task 492 is revealed
+[2026-12-01 12:23:23.663532]: *info* Task 493 is revealed
+[2026-12-01 12:23:24.582555]: *info* [timestep=61] planner returns
+[2026-12-01 12:23:24.582687]: *info* [timestep=62] Agent 0 finishes task 80
+[2026-12-01 12:23:24.582711]: *info* [timestep=62] Agent 20 finishes task 157
+[2026-12-01 12:23:24.582717]: *info* [timestep=62] Agent 27 finishes task 154
+[2026-12-01 12:23:24.582722]: *info* [timestep=62] Agent 61 finishes task 137
+[2026-12-01 12:23:24.582727]: *info* [timestep=62] Agent 73 opens task 135
+[2026-12-01 12:23:24.582731]: *info* [timestep=62] Agent 91 opens task 35
+[2026-12-01 12:23:24.582734]: *info* [timestep=62] Agent 120 opens task 456
+[2026-12-01 12:23:24.582740]: *info* Task 494 is revealed
+[2026-12-01 12:23:24.582743]: *info* Task 495 is revealed
+[2026-12-01 12:23:24.582746]: *info* Task 496 is revealed
+[2026-12-01 12:23:24.582749]: *info* Task 497 is revealed
+[2026-12-01 12:23:25.501771]: *info* [timestep=62] planner returns
+[2026-12-01 12:23:25.501906]: *info* [timestep=63] Agent 55 opens task 413
+[2026-12-01 12:23:25.501912]: *info* [timestep=63] Agent 76 finishes task 86
+[2026-12-01 12:23:25.501948]: *info* [timestep=63] Agent 82 opens task 422
+[2026-12-01 12:23:25.501952]: *info* [timestep=63] Agent 83 finishes task 365
+[2026-12-01 12:23:25.501958]: *info* [timestep=63] Agent 99 opens task 460
+[2026-12-01 12:23:25.501962]: *info* [timestep=63] Agent 111 opens task 480
+[2026-12-01 12:23:25.501965]: *info* [timestep=63] Agent 126 opens task 121
+[2026-12-01 12:23:25.501967]: *info* [timestep=63] Agent 136 opens task 286
+[2026-12-01 12:23:25.501970]: *info* [timestep=63] Agent 150 opens task 452
+[2026-12-01 12:23:25.501974]: *info* [timestep=63] Agent 193 opens task 120
+[2026-12-01 12:23:25.501977]: *info* [timestep=63] Agent 195 finishes task 106
+[2026-12-01 12:23:25.501983]: *info* Task 498 is revealed
+[2026-12-01 12:23:25.501987]: *info* Task 499 is revealed
+[2026-12-01 12:23:25.501990]: *info* Task 500 is revealed
+[2026-12-01 12:23:26.420979]: *info* [timestep=63] planner returns
+[2026-12-01 12:23:26.421122]: *info* [timestep=64] Agent 28 finishes task 111
+[2026-12-01 12:23:26.421147]: *info* [timestep=64] Agent 42 finishes task 250
+[2026-12-01 12:23:26.421155]: *info* [timestep=64] Agent 64 opens task 484
+[2026-12-01 12:23:26.421158]: *info* [timestep=64] Agent 68 finishes task 191
+[2026-12-01 12:23:26.421163]: *info* [timestep=64] Agent 72 opens task 297
+[2026-12-01 12:23:26.421167]: *info* [timestep=64] Agent 103 opens task 367
+[2026-12-01 12:23:26.421170]: *info* [timestep=64] Agent 123 opens task 268
+[2026-12-01 12:23:26.421173]: *info* [timestep=64] Agent 131 opens task 352
+[2026-12-01 12:23:26.421176]: *info* [timestep=64] Agent 140 finishes task 356
+[2026-12-01 12:23:26.421182]: *info* [timestep=64] Agent 166 opens task 437
+[2026-12-01 12:23:26.421185]: *info* [timestep=64] Agent 168 opens task 449
+[2026-12-01 12:23:26.421188]: *info* [timestep=64] Agent 186 finishes task 127
+[2026-12-01 12:23:26.421194]: *info* Task 501 is revealed
+[2026-12-01 12:23:26.421198]: *info* Task 502 is revealed
+[2026-12-01 12:23:26.421201]: *info* Task 503 is revealed
+[2026-12-01 12:23:26.421203]: *info* Task 504 is revealed
+[2026-12-01 12:23:26.421206]: *info* Task 505 is revealed
+[2026-12-01 12:23:27.340014]: *info* [timestep=64] planner returns
+[2026-12-01 12:23:27.340162]: *info* [timestep=65] Agent 44 finishes task 348
+[2026-12-01 12:23:27.340202]: *info* [timestep=65] Agent 75 finishes task 324
+[2026-12-01 12:23:27.340209]: *info* [timestep=65] Agent 104 finishes task 336
+[2026-12-01 12:23:27.340213]: *info* [timestep=65] Agent 107 opens task 392
+[2026-12-01 12:23:27.340217]: *info* [timestep=65] Agent 125 finishes task 131
+[2026-12-01 12:23:27.340222]: *info* [timestep=65] Agent 138 opens task 442
+[2026-12-01 12:23:27.340225]: *info* [timestep=65] Agent 146 opens task 355
+[2026-12-01 12:23:27.340228]: *info* [timestep=65] Agent 155 finishes task 325
+[2026-12-01 12:23:27.340232]: *info* [timestep=65] Agent 157 opens task 82
+[2026-12-01 12:23:27.340235]: *info* [timestep=65] Agent 163 finishes task 4
+[2026-12-01 12:23:27.340239]: *info* [timestep=65] Agent 197 opens task 466
+[2026-12-01 12:23:27.340243]: *info* Task 506 is revealed
+[2026-12-01 12:23:27.340246]: *info* Task 507 is revealed
+[2026-12-01 12:23:27.340249]: *info* Task 508 is revealed
+[2026-12-01 12:23:27.340252]: *info* Task 509 is revealed
+[2026-12-01 12:23:27.340254]: *info* Task 510 is revealed
+[2026-12-01 12:23:27.340257]: *info* Task 511 is revealed
+[2026-12-01 12:23:28.259295]: *info* [timestep=65] planner returns
+[2026-12-01 12:23:28.259438]: *info* [timestep=66] Agent 8 opens task 410
+[2026-12-01 12:23:28.259445]: *info* [timestep=66] Agent 59 opens task 318
+[2026-12-01 12:23:28.259448]: *info* [timestep=66] Agent 86 opens task 100
+[2026-12-01 12:23:28.259453]: *info* [timestep=66] Agent 133 opens task 508
+[2026-12-01 12:23:28.259457]: *info* [timestep=66] Agent 151 finishes task 262
+[2026-12-01 12:23:28.259483]: *info* [timestep=66] Agent 171 opens task 487
+[2026-12-01 12:23:28.259488]: *info* Task 512 is revealed
+[2026-12-01 12:23:29.178845]: *info* [timestep=66] planner returns
+[2026-12-01 12:23:29.178983]: *info* [timestep=67] Agent 7 opens task 366
+[2026-12-01 12:23:29.178988]: *info* [timestep=67] Agent 10 opens task 496
+[2026-12-01 12:23:29.178995]: *info* [timestep=67] Agent 105 finishes task 391
+[2026-12-01 12:23:29.179020]: *info* [timestep=67] Agent 118 finishes task 218
+[2026-12-01 12:23:29.179028]: *info* Task 513 is revealed
+[2026-12-01 12:23:29.179032]: *info* Task 514 is revealed
+[2026-12-01 12:23:30.098110]: *info* [timestep=67] planner returns
+[2026-12-01 12:23:30.098287]: *info* [timestep=68] Agent 9 finishes task 105
+[2026-12-01 12:23:30.098334]: *info* [timestep=68] Agent 11 opens task 354
+[2026-12-01 12:23:30.098339]: *info* [timestep=68] Agent 20 opens task 331
+[2026-12-01 12:23:30.098343]: *info* [timestep=68] Agent 43 opens task 438
+[2026-12-01 12:23:30.098348]: *info* [timestep=68] Agent 100 opens task 361
+[2026-12-01 12:23:30.098352]: *info* [timestep=68] Agent 128 opens task 305
+[2026-12-01 12:23:30.098355]: *info* [timestep=68] Agent 152 opens task 503
+[2026-12-01 12:23:30.098358]: *info* [timestep=68] Agent 160 opens task 462
+[2026-12-01 12:23:30.098380]: *info* [timestep=68] Agent 179 finishes task 81
+[2026-12-01 12:23:30.098386]: *info* [timestep=68] Agent 189 finishes task 112
+[2026-12-01 12:23:30.098392]: *info* Task 515 is revealed
+[2026-12-01 12:23:30.098396]: *info* Task 516 is revealed
+[2026-12-01 12:23:30.098399]: *info* Task 517 is revealed
+[2026-12-01 12:23:31.017558]: *info* [timestep=68] planner returns
+[2026-12-01 12:23:31.017693]: *info* [timestep=69] Agent 45 finishes task 446
+[2026-12-01 12:23:31.017718]: *info* [timestep=69] Agent 46 finishes task 130
+[2026-12-01 12:23:31.017725]: *info* [timestep=69] Agent 87 opens task 486
+[2026-12-01 12:23:31.017729]: *info* [timestep=69] Agent 94 finishes task 132
+[2026-12-01 12:23:31.017734]: *info* [timestep=69] Agent 95 finishes task 68
+[2026-12-01 12:23:31.017740]: *info* [timestep=69] Agent 112 opens task 459
+[2026-12-01 12:23:31.017746]: *info* [timestep=69] Agent 196 finishes task 266
+[2026-12-01 12:23:31.017752]: *info* Task 518 is revealed
+[2026-12-01 12:23:31.017755]: *info* Task 519 is revealed
+[2026-12-01 12:23:31.017758]: *info* Task 520 is revealed
+[2026-12-01 12:23:31.017761]: *info* Task 521 is revealed
+[2026-12-01 12:23:31.017764]: *info* Task 522 is revealed
+[2026-12-01 12:23:31.937041]: *info* [timestep=69] planner returns
+[2026-12-01 12:23:31.937151]: *info* [timestep=70] Agent 1 finishes task 66
+[2026-12-01 12:23:31.937180]: *info* [timestep=70] Agent 52 finishes task 245
+[2026-12-01 12:23:31.937183]: *info* [timestep=70] Agent 66 finishes task 58
+[2026-12-01 12:23:31.937186]: *info* [timestep=70] Agent 70 opens task 192
+[2026-12-01 12:23:31.937187]: *info* [timestep=70] Agent 84 finishes task 85
+[2026-12-01 12:23:31.937190]: *info* [timestep=70] Agent 92 opens task 512
+[2026-12-01 12:23:31.937192]: *info* [timestep=70] Agent 113 opens task 63
+[2026-12-01 12:23:31.937194]: *info* [timestep=70] Agent 127 opens task 519
+[2026-12-01 12:23:31.937195]: *info* [timestep=70] Agent 149 opens task 5
+[2026-12-01 12:23:31.937197]: *info* [timestep=70] Agent 162 opens task 306
+[2026-12-01 12:23:31.937199]: *info* [timestep=70] Agent 165 opens task 444
+[2026-12-01 12:23:31.937201]: *info* [timestep=70] Agent 194 opens task 511
+[2026-12-01 12:23:31.937204]: *info* Task 523 is revealed
+[2026-12-01 12:23:31.937206]: *info* Task 524 is revealed
+[2026-12-01 12:23:31.937207]: *info* Task 525 is revealed
+[2026-12-01 12:23:31.937209]: *info* Task 526 is revealed
+[2026-12-01 12:23:32.856023]: *info* [timestep=70] planner returns
+[2026-12-01 12:23:32.856114]: *info* [timestep=71] Agent 5 opens task 472
+[2026-12-01 12:23:32.856115]: *info* [timestep=71] Agent 6 opens task 500
+[2026-12-01 12:23:32.856117]: *info* [timestep=71] Agent 47 finishes task 308
+[2026-12-01 12:23:32.856135]: *info* [timestep=71] Agent 79 finishes task 439
+[2026-12-01 12:23:32.856137]: *info* [timestep=71] Agent 109 opens task 490
+[2026-12-01 12:23:32.856138]: *info* [timestep=71] Agent 139 finishes task 395
+[2026-12-01 12:23:32.856139]: *info* [timestep=71] Agent 154 opens task 464
+[2026-12-01 12:23:32.856140]: *info* [timestep=71] Agent 158 opens task 495
+[2026-12-01 12:23:32.856141]: *info* [timestep=71] Agent 164 opens task 521
+[2026-12-01 12:23:32.856142]: *info* [timestep=71] Agent 174 opens task 378
+[2026-12-01 12:23:32.856144]: *info* Task 527 is revealed
+[2026-12-01 12:23:32.856145]: *info* Task 528 is revealed
+[2026-12-01 12:23:32.856146]: *info* Task 529 is revealed
+[2026-12-01 12:23:33.775053]: *info* [timestep=71] planner returns
+[2026-12-01 12:23:33.775154]: *info* [timestep=72] Agent 12 finishes task 69
+[2026-12-01 12:23:33.775166]: *info* [timestep=72] Agent 35 opens task 24
+[2026-12-01 12:23:33.775169]: *info* [timestep=72] Agent 89 finishes task 98
+[2026-12-01 12:23:33.775172]: *info* [timestep=72] Agent 132 finishes task 302
+[2026-12-01 12:23:33.775175]: *info* [timestep=72] Agent 135 finishes task 115
+[2026-12-01 12:23:33.775177]: *info* [timestep=72] Agent 137 opens task 501
+[2026-12-01 12:23:33.775179]: *info* [timestep=72] Agent 161 opens task 122
+[2026-12-01 12:23:33.775180]: *info* [timestep=72] Agent 163 opens task 420
+[2026-12-01 12:23:33.775182]: *info* Task 530 is revealed
+[2026-12-01 12:23:33.775184]: *info* Task 531 is revealed
+[2026-12-01 12:23:33.775186]: *info* Task 532 is revealed
+[2026-12-01 12:23:33.775188]: *info* Task 533 is revealed
+[2026-12-01 12:23:34.694048]: *info* [timestep=72] planner returns
+[2026-12-01 12:23:34.694143]: *info* [timestep=73] Agent 13 opens task 20
+[2026-12-01 12:23:34.694146]: *info* [timestep=73] Agent 16 finishes task 171
+[2026-12-01 12:23:34.694157]: *info* [timestep=73] Agent 41 finishes task 89
+[2026-12-01 12:23:34.694159]: *info* [timestep=73] Agent 58 finishes task 166
+[2026-12-01 12:23:34.694160]: *info* [timestep=73] Agent 71 opens task 504
+[2026-12-01 12:23:34.694161]: *info* [timestep=73] Agent 90 opens task 347
+[2026-12-01 12:23:34.694162]: *info* [timestep=73] Agent 108 opens task 477
+[2026-12-01 12:23:34.694163]: *info* [timestep=73] Agent 140 opens task 126
+[2026-12-01 12:23:34.694164]: *info* [timestep=73] Agent 151 opens task 457
+[2026-12-01 12:23:34.694166]: *info* [timestep=73] Agent 180 finishes task 36
+[2026-12-01 12:23:34.694171]: *info* [timestep=73] Agent 186 opens task 368
+[2026-12-01 12:23:34.694172]: *info* [timestep=73] Agent 191 opens task 476
+[2026-12-01 12:23:34.694173]: *info* [timestep=73] Agent 199 finishes task 176
+[2026-12-01 12:23:34.694175]: *info* Task 534 is revealed
+[2026-12-01 12:23:34.694177]: *info* Task 535 is revealed
+[2026-12-01 12:23:34.694177]: *info* Task 536 is revealed
+[2026-12-01 12:23:34.694178]: *info* Task 537 is revealed
+[2026-12-01 12:23:34.694179]: *info* Task 538 is revealed
+[2026-12-01 12:23:35.613476]: *info* [timestep=73] planner returns
+[2026-12-01 12:23:35.613622]: *info* [timestep=74] Agent 30 opens task 362
+[2026-12-01 12:23:35.613629]: *info* [timestep=74] Agent 60 finishes task 219
+[2026-12-01 12:23:35.613654]: *info* [timestep=74] Agent 148 opens task 493
+[2026-12-01 12:23:35.613661]: *info* Task 539 is revealed
+[2026-12-01 12:23:36.532999]: *info* [timestep=74] planner returns
+[2026-12-01 12:23:36.533147]: *info* [timestep=75] Agent 42 opens task 399
+[2026-12-01 12:23:36.533156]: *info* [timestep=75] Agent 106 finishes task 251
+[2026-12-01 12:23:36.655933]: *info* [timestep=75] Agent 114 opens task 396
+[2026-12-01 12:23:36.655963]: *info* [timestep=75] Agent 155 opens task 34
+[2026-12-01 12:23:36.655967]: *info* [timestep=75] Agent 181 opens task 470
+[2026-12-01 12:23:36.655971]: *info* Task 540 is revealed
+[2026-12-01 12:23:37.574970]: *info* [timestep=75] planner returns
+[2026-12-01 12:23:37.575068]: *info* [timestep=76] Agent 0 opens task 375
+[2026-12-01 12:23:37.575070]: *info* [timestep=76] Agent 18 opens task 312
+[2026-12-01 12:23:37.575072]: *info* [timestep=76] Agent 25 opens task 525
+[2026-12-01 12:23:37.575073]: *info* [timestep=76] Agent 27 opens task 498
+[2026-12-01 12:23:37.575074]: *info* [timestep=76] Agent 46 opens task 1
+[2026-12-01 12:23:37.575075]: *info* [timestep=76] Agent 65 opens task 346
+[2026-12-01 12:23:37.575077]: *info* [timestep=76] Agent 144 finishes task 170
+[2026-12-01 12:23:37.575092]: *info* [timestep=76] Agent 159 finishes task 56
+[2026-12-01 12:23:37.575094]: *info* [timestep=76] Agent 185 finishes task 204
+[2026-12-01 12:23:37.575097]: *info* Task 541 is revealed
+[2026-12-01 12:23:37.575098]: *info* Task 542 is revealed
+[2026-12-01 12:23:37.575100]: *info* Task 543 is revealed
+[2026-12-01 12:23:38.494033]: *info* [timestep=76] planner returns
+[2026-12-01 12:23:38.494148]: *info* [timestep=77] Agent 54 opens task 468
+[2026-12-01 12:23:38.494151]: *info* [timestep=77] Agent 56 finishes task 321
+[2026-12-01 12:23:38.494164]: *info* [timestep=77] Agent 85 opens task 350
+[2026-12-01 12:23:38.494165]: *info* [timestep=77] Agent 93 finishes task 304
+[2026-12-01 12:23:38.494167]: *info* [timestep=77] Agent 116 opens task 359
+[2026-12-01 12:23:38.494169]: *info* [timestep=77] Agent 187 finishes task 92
+[2026-12-01 12:23:38.494172]: *info* Task 544 is revealed
+[2026-12-01 12:23:38.494173]: *info* Task 545 is revealed
+[2026-12-01 12:23:38.494174]: *info* Task 546 is revealed
+[2026-12-01 12:23:39.413003]: *info* [timestep=77] planner returns
+[2026-12-01 12:23:39.413090]: *info* [timestep=78] Agent 2 finishes task 358
+[2026-12-01 12:23:39.413104]: *info* [timestep=78] Agent 32 opens task 475
+[2026-12-01 12:23:39.413105]: *info* [timestep=78] Agent 80 opens task 313
+[2026-12-01 12:23:39.413107]: *info* [timestep=78] Agent 147 opens task 288
+[2026-12-01 12:23:39.413108]: *info* [timestep=78] Agent 167 opens task 537
+[2026-12-01 12:23:39.413109]: *info* [timestep=78] Agent 178 finishes task 309
+[2026-12-01 12:23:39.413111]: *info* [timestep=78] Agent 190 finishes task 291
+[2026-12-01 12:23:39.413113]: *info* Task 547 is revealed
+[2026-12-01 12:23:39.413114]: *info* Task 548 is revealed
+[2026-12-01 12:23:39.413115]: *info* Task 549 is revealed
+[2026-12-01 12:23:40.332268]: *info* [timestep=78] planner returns
+[2026-12-01 12:23:40.332412]: *info* [timestep=79] Agent 39 finishes task 349
+[2026-12-01 12:23:40.332436]: *info* [timestep=79] Agent 61 opens task 489
+[2026-12-01 12:23:40.332441]: *info* [timestep=79] Agent 62 finishes task 416
+[2026-12-01 12:23:40.332453]: *info* [timestep=79] Agent 69 opens task 414
+[2026-12-01 12:23:40.332458]: *info* [timestep=79] Agent 94 opens task 542
+[2026-12-01 12:23:40.332463]: *info* [timestep=79] Agent 141 finishes task 188
+[2026-12-01 12:23:40.332468]: *info* [timestep=79] Agent 142 finishes task 9
+[2026-12-01 12:23:40.332474]: *info* [timestep=79] Agent 183 finishes task 434
+[2026-12-01 12:23:40.332479]: *info* [timestep=79] Agent 192 finishes task 419
+[2026-12-01 12:23:40.332483]: *info* [timestep=79] Agent 195 opens task 260
+[2026-12-01 12:23:40.332486]: *info* [timestep=79] Agent 198 finishes task 387
+[2026-12-01 12:23:40.332491]: *info* Task 550 is revealed
+[2026-12-01 12:23:40.332494]: *info* Task 551 is revealed
+[2026-12-01 12:23:40.332497]: *info* Task 552 is revealed
+[2026-12-01 12:23:40.332500]: *info* Task 553 is revealed
+[2026-12-01 12:23:40.332503]: *info* Task 554 is revealed
+[2026-12-01 12:23:40.332506]: *info* Task 555 is revealed
+[2026-12-01 12:23:40.332509]: *info* Task 556 is revealed
+[2026-12-01 12:23:41.251260]: *info* [timestep=79] planner returns
+[2026-12-01 12:23:41.251401]: *info* [timestep=80] Agent 17 opens task 540
+[2026-12-01 12:23:41.251407]: *info* [timestep=80] Agent 28 opens task 429
+[2026-12-01 12:23:41.251410]: *info* [timestep=80] Agent 33 opens task 520
+[2026-12-01 12:23:41.251414]: *info* [timestep=80] Agent 52 opens task 289
+[2026-12-01 12:23:41.251417]: *info* [timestep=80] Agent 76 opens task 340
+[2026-12-01 12:23:41.251421]: *info* [timestep=80] Agent 102 finishes task 357
+[2026-12-01 12:23:41.251445]: *info* [timestep=80] Agent 124 finishes task 428
+[2026-12-01 12:23:41.251452]: *info* [timestep=80] Agent 173 opens task 421
+[2026-12-01 12:23:41.251455]: *info* [timestep=80] Agent 176 finishes task 398
+[2026-12-01 12:23:41.251459]: *info* [timestep=80] Agent 182 finishes task 341
+[2026-12-01 12:23:41.251466]: *info* Task 557 is revealed
+[2026-12-01 12:23:41.251469]: *info* Task 558 is revealed
+[2026-12-01 12:23:41.251472]: *info* Task 559 is revealed
+[2026-12-01 12:23:41.251475]: *info* Task 560 is revealed
+[2026-12-01 12:23:42.170866]: *info* [timestep=80] planner returns
+[2026-12-01 12:23:42.171007]: *info* [timestep=81] Agent 8 finishes task 410
+[2026-12-01 12:23:42.171042]: *info* [timestep=81] Agent 44 opens task 372
+[2026-12-01 12:23:42.171049]: *info* [timestep=81] Agent 83 opens task 364
+[2026-12-01 12:23:42.171053]: *info* [timestep=81] Agent 117 opens task 555
+[2026-12-01 12:23:42.171057]: *info* [timestep=81] Agent 153 opens task 497
+[2026-12-01 12:23:42.171060]: *info* [timestep=81] Agent 175 finishes task 284
+[2026-12-01 12:23:42.171069]: *info* Task 561 is revealed
+[2026-12-01 12:23:42.171073]: *info* Task 562 is revealed
+[2026-12-01 12:23:43.090499]: *info* [timestep=81] planner returns
+[2026-12-01 12:23:43.090644]: *info* [timestep=82] Agent 24 opens task 109
+[2026-12-01 12:23:43.090651]: *info* [timestep=82] Agent 70 finishes task 192
+[2026-12-01 12:23:43.090676]: *info* [timestep=82] Agent 74 opens task 380
+[2026-12-01 12:23:43.090683]: *info* [timestep=82] Agent 151 finishes task 457
+[2026-12-01 12:23:43.090689]: *info* [timestep=82] Agent 166 finishes task 437
+[2026-12-01 12:23:43.090696]: *info* Task 563 is revealed
+[2026-12-01 12:23:43.090700]: *info* Task 564 is revealed
+[2026-12-01 12:23:43.090703]: *info* Task 565 is revealed
+[2026-12-01 12:23:44.009200]: *info* [timestep=82] planner returns
+[2026-12-01 12:23:44.009328]: *info* [timestep=83] Agent 6 finishes task 500
+[2026-12-01 12:23:44.009352]: *info* [timestep=83] Agent 51 finishes task 50
+[2026-12-01 12:23:44.009358]: *info* [timestep=83] Agent 68 opens task 541
+[2026-12-01 12:23:44.009364]: *info* [timestep=83] Agent 130 finishes task 144
+[2026-12-01 12:23:44.009369]: *info* [timestep=83] Agent 143 finishes task 88
+[2026-12-01 12:23:44.009374]: *info* [timestep=83] Agent 145 finishes task 139
+[2026-12-01 12:23:44.009380]: *info* [timestep=83] Agent 177 finishes task 273
+[2026-12-01 12:23:44.009397]: *info* Task 566 is revealed
+[2026-12-01 12:23:44.009401]: *info* Task 567 is revealed
+[2026-12-01 12:23:44.009404]: *info* Task 568 is revealed
+[2026-12-01 12:23:44.009406]: *info* Task 569 is revealed
+[2026-12-01 12:23:44.009409]: *info* Task 570 is revealed
+[2026-12-01 12:23:44.009412]: *info* Task 571 is revealed
+[2026-12-01 12:23:44.928325]: *info* [timestep=83] planner returns
+[2026-12-01 12:23:44.928464]: *info* [timestep=84] Agent 49 finishes task 393
+[2026-12-01 12:23:44.928489]: *info* [timestep=84] Agent 50 finishes task 322
+[2026-12-01 12:23:44.928495]: *info* [timestep=84] Agent 66 opens task 538
+[2026-12-01 12:23:44.928498]: *info* [timestep=84] Agent 84 opens task 544
+[2026-12-01 12:23:44.928501]: *info* [timestep=84] Agent 93 opens task 342
+[2026-12-01 12:23:44.928504]: *info* [timestep=84] Agent 110 finishes task 116
+[2026-12-01 12:23:44.928508]: *info* [timestep=84] Agent 122 finishes task 303
+[2026-12-01 12:23:44.928512]: *info* [timestep=84] Agent 126 finishes task 121
+[2026-12-01 12:23:44.928516]: *info* [timestep=84] Agent 139 opens task 548
+[2026-12-01 12:23:44.928520]: *info* [timestep=84] Agent 168 finishes task 449
+[2026-12-01 12:23:44.928524]: *info* [timestep=84] Agent 178 opens task 332
+[2026-12-01 12:23:44.928526]: *info* [timestep=84] Agent 189 opens task 562
+[2026-12-01 12:23:44.928530]: *info* Task 572 is revealed
+[2026-12-01 12:23:44.928533]: *info* Task 573 is revealed
+[2026-12-01 12:23:44.928536]: *info* Task 574 is revealed
+[2026-12-01 12:23:44.928538]: *info* Task 575 is revealed
+[2026-12-01 12:23:44.928541]: *info* Task 576 is revealed
+[2026-12-01 12:23:44.928543]: *info* Task 577 is revealed
+[2026-12-01 12:23:45.847091]: *info* [timestep=84] planner returns
+[2026-12-01 12:23:45.847217]: *info* [timestep=85] Agent 4 opens task 405
+[2026-12-01 12:23:45.847222]: *info* [timestep=85] Agent 12 opens task 379
+[2026-12-01 12:23:45.847226]: *info* [timestep=85] Agent 26 finishes task 424
+[2026-12-01 12:23:45.847247]: *info* [timestep=85] Agent 34 finishes task 44
+[2026-12-01 12:23:45.847252]: *info* [timestep=85] Agent 41 opens task 389
+[2026-12-01 12:23:45.847255]: *info* [timestep=85] Agent 63 finishes task 295
+[2026-12-01 12:23:45.847260]: *info* [timestep=85] Agent 75 opens task 554
+[2026-12-01 12:23:45.847264]: *info* [timestep=85] Agent 119 finishes task 408
+[2026-12-01 12:23:45.847268]: *info* [timestep=85] Agent 132 opens task 558
+[2026-12-01 12:23:45.847272]: *info* [timestep=85] Agent 160 finishes task 462
+[2026-12-01 12:23:45.847278]: *info* Task 578 is revealed
+[2026-12-01 12:23:45.847281]: *info* Task 579 is revealed
+[2026-12-01 12:23:45.847284]: *info* Task 580 is revealed
+[2026-12-01 12:23:45.847286]: *info* Task 581 is revealed
+[2026-12-01 12:23:45.847289]: *info* Task 582 is revealed
+[2026-12-01 12:23:46.766019]: *info* [timestep=85] planner returns
+[2026-12-01 12:23:46.766161]: *info* [timestep=86] Agent 58 opens task 515
+[2026-12-01 12:23:46.766169]: *info* [timestep=86] Agent 138 finishes task 442
+[2026-12-01 12:23:46.766192]: *info* [timestep=86] Agent 150 finishes task 452
+[2026-12-01 12:23:46.766197]: *info* [timestep=86] Agent 156 finishes task 107
+[2026-12-01 12:23:46.766203]: *info* [timestep=86] Agent 187 opens task 417
+[2026-12-01 12:23:46.766207]: *info* Task 583 is revealed
+[2026-12-01 12:23:46.766210]: *info* Task 584 is revealed
+[2026-12-01 12:23:46.766213]: *info* Task 585 is revealed
+[2026-12-01 12:23:47.685237]: *info* [timestep=86] planner returns
+[2026-12-01 12:23:47.685384]: *info* [timestep=87] Agent 14 finishes task 19
+[2026-12-01 12:23:47.685406]: *info* [timestep=87] Agent 21 finishes task 301
+[2026-12-01 12:23:47.685414]: *info* [timestep=87] Agent 67 finishes task 299
+[2026-12-01 12:23:47.685420]: *info* [timestep=87] Agent 78 finishes task 283
+[2026-12-01 12:23:47.685426]: *info* [timestep=87] Agent 89 opens task 287
+[2026-12-01 12:23:47.685430]: *info* [timestep=87] Agent 115 finishes task 104
+[2026-12-01 12:23:47.685438]: *info* Task 586 is revealed
+[2026-12-01 12:23:47.685442]: *info* Task 587 is revealed
+[2026-12-01 12:23:47.685445]: *info* Task 588 is revealed
+[2026-12-01 12:23:47.685448]: *info* Task 589 is revealed
+[2026-12-01 12:23:47.685451]: *info* Task 590 is revealed
+[2026-12-01 12:23:48.604555]: *info* [timestep=87] planner returns
+[2026-12-01 12:23:48.604706]: *info* [timestep=88] Agent 2 opens task 403
+[2026-12-01 12:23:48.604713]: *info* [timestep=88] Agent 31 finishes task 401
+[2026-12-01 12:23:48.604754]: *info* [timestep=88] Agent 38 opens task 569
+[2026-12-01 12:23:48.604761]: *info* [timestep=88] Agent 105 opens task 571
+[2026-12-01 12:23:48.604765]: *info* [timestep=88] Agent 120 finishes task 456
+[2026-12-01 12:23:48.604770]: *info* [timestep=88] Agent 134 finishes task 451
+[2026-12-01 12:23:48.604777]: *info* [timestep=88] Agent 183 opens task 274
+[2026-12-01 12:23:48.604781]: *info* [timestep=88] Agent 199 opens task 535
+[2026-12-01 12:23:48.604785]: *info* Task 591 is revealed
+[2026-12-01 12:23:48.604788]: *info* Task 592 is revealed
+[2026-12-01 12:23:48.604791]: *info* Task 593 is revealed
+[2026-12-01 12:23:49.523785]: *info* [timestep=88] planner returns
+[2026-12-01 12:23:49.523923]: *info* [timestep=89] Agent 19 finishes task 298
+[2026-12-01 12:23:49.523950]: *info* [timestep=89] Agent 23 finishes task 411
+[2026-12-01 12:23:49.523956]: *info* [timestep=89] Agent 55 finishes task 413
+[2026-12-01 12:23:49.523960]: *info* [timestep=89] Agent 56 opens task 441
+[2026-12-01 12:23:49.523963]: *info* [timestep=89] Agent 60 opens task 509
+[2026-12-01 12:23:49.523967]: *info* [timestep=89] Agent 101 finishes task 418
+[2026-12-01 12:23:49.523971]: *info* [timestep=89] Agent 104 opens task 351
+[2026-12-01 12:23:49.523975]: *info* [timestep=89] Agent 124 opens task 279
+[2026-12-01 12:23:49.523978]: *info* [timestep=89] Agent 131 finishes task 352
+[2026-12-01 12:23:49.523982]: *info* [timestep=89] Agent 149 finishes task 5
+[2026-12-01 12:23:49.523986]: *info* [timestep=89] Agent 157 finishes task 82
+[2026-12-01 12:23:49.523992]: *info* Task 594 is revealed
+[2026-12-01 12:23:49.523995]: *info* Task 595 is revealed
+[2026-12-01 12:23:49.523998]: *info* Task 596 is revealed
+[2026-12-01 12:23:49.524001]: *info* Task 597 is revealed
+[2026-12-01 12:23:49.524003]: *info* Task 598 is revealed
+[2026-12-01 12:23:49.524005]: *info* Task 599 is revealed
+[2026-12-01 12:23:49.524008]: *info* Task 600 is revealed
+[2026-12-01 12:23:50.443297]: *info* [timestep=89] planner returns
+[2026-12-01 12:23:50.443436]: *info* [timestep=90] Agent 1 opens task 564
+[2026-12-01 12:23:50.443444]: *info* [timestep=90] Agent 95 opens task 481
+[2026-12-01 12:23:50.443447]: *info* [timestep=90] Agent 97 finishes task 427
+[2026-12-01 12:23:50.443473]: *info* [timestep=90] Agent 155 finishes task 34
+[2026-12-01 12:23:50.443478]: *info* [timestep=90] Agent 159 opens task 588
+[2026-12-01 12:23:50.443481]: *info* [timestep=90] Agent 175 opens task 549
+[2026-12-01 12:23:50.443486]: *info* Task 601 is revealed
+[2026-12-01 12:23:50.443489]: *info* Task 602 is revealed
+[2026-12-01 12:23:51.362598]: *info* [timestep=90] planner returns
+[2026-12-01 12:23:51.362731]: *info* [timestep=91] Agent 5 finishes task 472
+[2026-12-01 12:23:51.362756]: *info* [timestep=91] Agent 85 finishes task 350
+[2026-12-01 12:23:51.362762]: *info* [timestep=91] Agent 88 finishes task 330
+[2026-12-01 12:23:51.362769]: *info* [timestep=91] Agent 184 opens task 568
+[2026-12-01 12:23:51.362774]: *info* Task 603 is revealed
+[2026-12-01 12:23:51.362777]: *info* Task 604 is revealed
+[2026-12-01 12:23:51.362779]: *info* Task 605 is revealed
+[2026-12-01 12:23:52.281678]: *info* [timestep=91] planner returns
+[2026-12-01 12:23:52.281801]: *info* [timestep=92] Agent 9 opens task 2
+[2026-12-01 12:23:52.281805]: *info* [timestep=92] Agent 15 finishes task 482
+[2026-12-01 12:23:52.281827]: *info* [timestep=92] Agent 70 opens task 543
+[2026-12-01 12:23:52.281830]: *info* [timestep=92] Agent 72 finishes task 297
+[2026-12-01 12:23:52.281834]: *info* [timestep=92] Agent 81 finishes task 317
+[2026-12-01 12:23:52.281838]: *info* [timestep=92] Agent 98 finishes task 333
+[2026-12-01 12:23:52.281842]: *info* [timestep=92] Agent 106 opens task 465
+[2026-12-01 12:23:52.281847]: *info* [timestep=92] Agent 161 finishes task 122
+[2026-12-01 12:23:52.281862]: *info* [timestep=92] Agent 193 finishes task 120
+[2026-12-01 12:23:52.281868]: *info* Task 606 is revealed
+[2026-12-01 12:23:52.281870]: *info* Task 607 is revealed
+[2026-12-01 12:23:52.281873]: *info* Task 608 is revealed
+[2026-12-01 12:23:52.281875]: *info* Task 609 is revealed
+[2026-12-01 12:23:52.281878]: *info* Task 610 is revealed
+[2026-12-01 12:23:52.281880]: *info* Task 611 is revealed
+[2026-12-01 12:23:53.200486]: *info* [timestep=92] planner returns
+[2026-12-01 12:23:53.200623]: *info* [timestep=93] Agent 43 finishes task 438
+[2026-12-01 12:23:53.200650]: *info* [timestep=93] Agent 51 opens task 546
+[2026-12-01 12:23:53.200656]: *info* [timestep=93] Agent 110 opens task 471
+[2026-12-01 12:23:53.200659]: *info* [timestep=93] Agent 112 finishes task 459
+[2026-12-01 12:23:53.200666]: *info* [timestep=93] Agent 170 opens task 606
+[2026-12-01 12:23:53.200669]: *info* [timestep=93] Agent 177 opens task 611
+[2026-12-01 12:23:53.200672]: *info* [timestep=93] Agent 191 finishes task 476
+[2026-12-01 12:23:53.200678]: *info* Task 612 is revealed
+[2026-12-01 12:23:53.200682]: *info* Task 613 is revealed
+[2026-12-01 12:23:53.200685]: *info* Task 614 is revealed
+[2026-12-01 12:23:54.120168]: *info* [timestep=93] planner returns
+[2026-12-01 12:23:54.120335]: *info* [timestep=94] Agent 45 opens task 74
+[2026-12-01 12:23:54.120346]: *info* [timestep=94] Agent 148 finishes task 493
+[2026-12-01 12:23:54.120374]: *info* [timestep=94] Agent 188 finishes task 145
+[2026-12-01 12:23:54.120383]: *info* Task 615 is revealed
+[2026-12-01 12:23:54.120387]: *info* Task 616 is revealed
+[2026-12-01 12:23:55.039788]: *info* [timestep=94] planner returns
+[2026-12-01 12:23:55.039929]: *info* [timestep=95] Agent 21 opens task 335
+[2026-12-01 12:23:55.039935]: *info* [timestep=95] Agent 37 finishes task 307
+[2026-12-01 12:23:55.039964]: *info* [timestep=95] Agent 64 finishes task 484
+[2026-12-01 12:23:55.039971]: *info* [timestep=95] Agent 73 finishes task 135
+[2026-12-01 12:23:55.039977]: *info* [timestep=95] Agent 79 opens task 567
+[2026-12-01 12:23:55.039982]: *info* [timestep=95] Agent 128 finishes task 305
+[2026-12-01 12:23:55.039988]: *info* [timestep=95] Agent 130 opens task 566
+[2026-12-01 12:23:55.039992]: *info* [timestep=95] Agent 151 opens task 72
+[2026-12-01 12:23:55.039995]: *info* [timestep=95] Agent 169 finishes task 370
+[2026-12-01 12:23:55.040001]: *info* [timestep=95] Agent 185 opens task 502
+[2026-12-01 12:23:55.040006]: *info* Task 617 is revealed
+[2026-12-01 12:23:55.040010]: *info* Task 618 is revealed
+[2026-12-01 12:23:55.040013]: *info* Task 619 is revealed
+[2026-12-01 12:23:55.040015]: *info* Task 620 is revealed
+[2026-12-01 12:23:55.040018]: *info* Task 621 is revealed
+[2026-12-01 12:23:55.959264]: *info* [timestep=95] planner returns
+[2026-12-01 12:23:55.959405]: *info* [timestep=96] Agent 6 opens task 587
+[2026-12-01 12:23:55.959410]: *info* [timestep=96] Agent 8 opens task 563
+[2026-12-01 12:23:55.959414]: *info* [timestep=96] Agent 16 opens task 394
+[2026-12-01 12:23:55.959419]: *info* [timestep=96] Agent 83 finishes task 364
+[2026-12-01 12:23:55.959442]: *info* [timestep=96] Agent 91 finishes task 35
+[2026-12-01 12:23:55.959448]: *info* [timestep=96] Agent 102 opens task 602
+[2026-12-01 12:23:55.959451]: *info* [timestep=96] Agent 116 finishes task 359
+[2026-12-01 12:23:55.959456]: *info* [timestep=96] Agent 121 finishes task 430
+[2026-12-01 12:23:55.959461]: *info* [timestep=96] Agent 125 opens task 545
+[2026-12-01 12:23:55.959465]: *info* [timestep=96] Agent 179 opens task 607
+[2026-12-01 12:23:55.959467]: *info* [timestep=96] Agent 182 opens task 620
+[2026-12-01 12:23:55.959471]: *info* Task 622 is revealed
+[2026-12-01 12:23:55.959474]: *info* Task 623 is revealed
+[2026-12-01 12:23:55.959477]: *info* Task 624 is revealed
+[2026-12-01 12:23:55.959480]: *info* Task 625 is revealed
+[2026-12-01 12:23:56.878402]: *info* [timestep=96] planner returns
+[2026-12-01 12:23:56.878537]: *info* [timestep=97] Agent 4 finishes task 405
+[2026-12-01 12:23:56.878575]: *info* [timestep=97] Agent 20 finishes task 331
+[2026-12-01 12:23:56.878584]: *info* [timestep=97] Agent 42 finishes task 399
+[2026-12-01 12:23:56.878589]: *info* [timestep=97] Agent 61 finishes task 489
+[2026-12-01 12:23:56.878594]: *info* [timestep=97] Agent 77 finishes task 47
+[2026-12-01 12:23:56.878601]: *info* [timestep=97] Agent 160 opens task 582
+[2026-12-01 12:23:56.878607]: *info* Task 626 is revealed
+[2026-12-01 12:23:56.878610]: *info* Task 627 is revealed
+[2026-12-01 12:23:56.878612]: *info* Task 628 is revealed
+[2026-12-01 12:23:56.878615]: *info* Task 629 is revealed
+[2026-12-01 12:23:56.878618]: *info* Task 630 is revealed
+[2026-12-01 12:23:57.797233]: *info* [timestep=97] planner returns
+[2026-12-01 12:23:57.797400]: *info* [timestep=98] Agent 23 opens task 443
+[2026-12-01 12:23:57.797406]: *info* [timestep=98] Agent 40 finishes task 320
+[2026-12-01 12:23:57.797431]: *info* [timestep=98] Agent 59 finishes task 318
+[2026-12-01 12:23:57.797438]: *info* [timestep=98] Agent 107 finishes task 392
+[2026-12-01 12:23:57.797443]: *info* [timestep=98] Agent 122 opens task 584
+[2026-12-01 12:23:57.797447]: *info* [timestep=98] Agent 135 opens task 528
+[2026-12-01 12:23:57.797450]: *info* [timestep=98] Agent 149 opens task 371
+[2026-12-01 12:23:57.797452]: *info* [timestep=98] Agent 155 opens task 385
+[2026-12-01 12:23:57.797458]: *info* Task 631 is revealed
+[2026-12-01 12:23:57.797461]: *info* Task 632 is revealed
+[2026-12-01 12:23:57.797464]: *info* Task 633 is revealed
+[2026-12-01 12:23:58.716599]: *info* [timestep=98] planner returns
+[2026-12-01 12:23:58.716731]: *info* [timestep=99] Agent 1 finishes task 564
+[2026-12-01 12:23:58.716755]: *info* [timestep=99] Agent 78 opens task 583
+[2026-12-01 12:23:58.716759]: *info* [timestep=99] Agent 82 finishes task 422
+[2026-12-01 12:23:58.716765]: *info* [timestep=99] Agent 85 opens task 616
+[2026-12-01 12:23:58.716769]: *info* [timestep=99] Agent 118 opens task 592
+[2026-12-01 12:23:58.716772]: *info* [timestep=99] Agent 131 opens task 311
+[2026-12-01 12:23:58.716774]: *info* [timestep=99] Agent 134 opens task 623
+[2026-12-01 12:23:58.716778]: *info* [timestep=99] Agent 171 finishes task 487
+[2026-12-01 12:23:58.716782]: *info* [timestep=99] Agent 173 finishes task 421
+[2026-12-01 12:23:58.716787]: *info* [timestep=99] Agent 192 opens task 412
+[2026-12-01 12:23:58.716791]: *info* Task 634 is revealed
+[2026-12-01 12:23:58.716794]: *info* Task 635 is revealed
+[2026-12-01 12:23:58.716796]: *info* Task 636 is revealed
+[2026-12-01 12:23:58.716799]: *info* Task 637 is revealed
+[2026-12-01 12:23:59.635838]: *info* [timestep=99] planner returns
+[2026-12-01 12:23:59.635985]: *info* [timestep=100] Agent 5 opens task 388
+[2026-12-01 12:23:59.635991]: *info* [timestep=100] Agent 10 finishes task 496
+[2026-12-01 12:23:59.636020]: *info* [timestep=100] Agent 43 opens task 624
+[2026-12-01 12:23:59.636025]: *info* [timestep=100] Agent 56 finishes task 441
+[2026-12-01 12:23:59.636033]: *info* [timestep=100] Agent 136 finishes task 286
+[2026-12-01 12:23:59.636045]: *info* [timestep=100] Agent 150 opens task 271
+[2026-12-01 12:23:59.636049]: *info* [timestep=100] Agent 153 finishes task 497

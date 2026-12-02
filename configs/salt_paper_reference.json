@@ -1,0 +1,227 @@
+{
+ "source": "arXiv:2611.09644 Fig.2 (avg travel time) and Fig.6 (reach rate %), pooled 5x50 rollouts; parsed from PDF text",
+ "travel_time": {
+  "SALT-Q": {
+   "individual|0": 26.3,
+   "individual|0.1": 31.7,
+   "individual|0.25": 42.7,
+   "local|0": 26.3,
+   "local|0.1": 31.6,
+   "local|0.25": 43.1,
+   "global|0": 26.3,
+   "global|0.1": 31.8,
+   "global|0.25": 42.2
+  },
+  "SALT-DDQN": {
+   "individual|0": 26.4,
+   "individual|0.1": 31.0,
+   "individual|0.25": 41.4,
+   "local|0": 26.4,
+   "local|0.1": 30.9,
+   "local|0.25": 41.6,
+   "global|0": 26.4,
+   "global|0.1": 31.2,
+   "global|0.25": 41.1
+  },
+  "SALT-PPO": {
+   "individual|0": 26.3,
+   "individual|0.1": 30.2,
+   "individual|0.25": 38.3,
+   "local|0": 26.3,
+   "local|0.1": 30.3,
+   "local|0.25": 39.1,
+   "global|0": 26.3,
+   "global|0.1": 30.5,
+   "global|0.25": 38.2
+  },
+  "SALT-A2C": {
+   "individual|0": 26.3,
+   "individual|0.1": 30.4,
+   "individual|0.25": 38.9,
+   "local|0": 26.3,
+   "local|0.1": 30.4,
+   "local|0.25": 39.2,
+   "global|0": 26.3,
+   "global|0.1": 30.6,
+   "global|0.25": 38.7
+  },
+  "MAPPO": {
+   "individual|0": 45.2,
+   "individual|0.1": 48.9,
+   "individual|0.25": 56.2,
+   "local|0": 45.2,
+   "local|0.1": 48.7,
+   "local|0.25": 56.8,
+   "global|0": 45.2,
+   "global|0.1": 50.1,
+   "global|0.25": 56.7
+  },
+  "IPPO": {
+   "individual|0": 44.8,
+   "individual|0.1": 47.8,
+   "individual|0.25": 55.8,
+   "local|0": 44.8,
+   "local|0.1": 48.8,
+   "local|0.25": 57.1,
+   "global|0": 44.8,
+   "global|0.1": 48.5,
+   "global|0.25": 56.7
+  },
+  "HAPPO": {
+   "individual|0": 48.1,
+   "individual|0.1": 50.2,
+   "individual|0.25": 57.3,
+   "local|0": 48.1,
+   "local|0.1": 51.0,
+   "local|0.25": 58.6,
+   "global|0": 48.1,
+   "global|0.1": 51.2,
+   "global|0.25": 57.8
+  },
+  "QMIX": {
+   "individual|0": 57.3,
+   "individual|0.1": 60.6,
+   "individual|0.25": 63.8,
+   "local|0": 57.3,
+   "local|0.1": 62.7,
+   "local|0.25": 66.9,
+   "global|0": 57.3,
+   "global|0.1": 62.6,
+   "global|0.25": 67.2
+  },
+  "VDN": {
+   "individual|0": 67.7,
+   "individual|0.1": 69.0,
+   "individual|0.25": 70.4,
+   "local|0": 67.7,
+   "local|0.1": 70.6,
+   "local|0.25": 74.1,
+   "global|0": 67.7,
+   "global|0.1": 71.9,
+   "global|0.25": 71.6
+  },
+  "MFQ": {
+   "individual|0": 60.5,
+   "individual|0.1": 64.2,
+   "individual|0.25": 66.1,
+   "local|0": 60.5,
+   "local|0.1": 66.1,
+   "local|0.25": 67.7,
+   "global|0": 60.5,
+   "global|0.1": 61.7,
+   "global|0.25": 66.8
+  }
+ },
+ "reach_pct": {
+  "SALT-Q": {
+   "individual|0": 100.0,
+   "individual|0.1": 99.9,
+   "individual|0.25": 99.9,
+   "local|0": 100.0,
+   "local|0.1": 99.9,
+   "local|0.25": 99.9,
+   "global|0": 100.0,
+   "global|0.1": 99.9,
+   "global|0.25": 99.9
+  },
+  "SALT-DDQN": {
+   "individual|0": 99.8,
+   "individual|0.1": 100.0,
+   "individual|0.25": 100.0,
+   "local|0": 99.8,
+   "local|0.1": 100.0,
+   "local|0.25": 100.0,
+   "global|0": 99.8,
+   "global|0.1": 100.0,
+   "global|0.25": 100.0
+  },
+  "SALT-PPO": {
+   "individual|0": 100.0,
+   "individual|0.1": 100.0,
+   "individual|0.25": 100.0,
+   "local|0": 100.0,
+   "local|0.1": 100.0,
+   "local|0.25": 100.0,
+   "global|0": 100.0,
+   "global|0.1": 100.0,
+   "global|0.25": 100.0
+  },
+  "SALT-A2C": {
+   "individual|0": 100.0,
+   "individual|0.1": 100.0,
+   "individual|0.25": 99.8,
+   "local|0": 100.0,
+   "local|0.1": 100.0,
+   "local|0.25": 100.0,
+   "global|0": 100.0,
+   "global|0.1": 100.0,
+   "global|0.25": 100.0
+  },
+  "MAPPO": {
+   "individual|0": 84.9,
+   "individual|0.1": 83.9,
+   "individual|0.25": 81.1,
+   "local|0": 84.9,
+   "local|0.1": 84.4,
+   "local|0.25": 80.2,
+   "global|0": 84.9,
+   "global|0.1": 82.2,
+   "global|0.25": 81.4
+  },
+  "IPPO": {
+   "individual|0": 87.7,
+   "individual|0.1": 85.9,
+   "individual|0.25": 80.7,
+   "local|0": 87.7,
+   "local|0.1": 85.0,
+   "local|0.25": 81.4,
+   "global|0": 87.7,
+   "global|0.1": 85.5,
+   "global|0.25": 80.2
+  },
+  "HAPPO": {
+   "individual|0": 79.0,
+   "individual|0.1": 79.4,
+   "individual|0.25": 77.7,
+   "local|0": 79.0,
+   "local|0.1": 78.9,
+   "local|0.25": 76.6,
+   "global|0": 79.0,
+   "global|0.1": 79.4,
+   "global|0.25": 77.9
+  },
+  "QMIX": {
+   "individual|0": 61.9,
+   "individual|0.1": 61.3,
+   "individual|0.25": 63.7,
+   "local|0": 61.9,
+   "local|0.1": 58.7,
+   "local|0.25": 59.1,
+   "global|0": 61.9,
+   "global|0.1": 57.0,
+   "global|0.25": 58.3
+  },
+  "VDN": {
+   "individual|0": 46.2,
+   "individual|0.1": 49.9,
+   "individual|0.25": 52.7,
+   "local|0": 46.2,
+   "local|0.1": 46.5,
+   "local|0.25": 46.7,
+   "global|0": 46.2,
+   "global|0.1": 44.0,
+   "global|0.25": 50.6
+  },
+  "MFQ": {
+   "individual|0": 59.3,
+   "individual|0.1": 56.5,
+   "individual|0.25": 58.4,
+   "local|0": 59.3,
+   "local|0.1": 54.9,
+   "local|0.25": 59.3,
+   "global|0": 59.3,
+   "global|0.1": 60.1,
+   "global|0.25": 57.7
+  }
+ }
+}

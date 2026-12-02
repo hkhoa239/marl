@@ -1,0 +1,26 @@
+\begin{tabular}{@{}l c ccc cc c@{}}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{Gap to best, $J_{\mathrm{cpl}}$ (\%)} $\downarrow$} & \multicolumn{2}{c}{\textbf{$n{=}16$, smaller budgets}} & \textbf{Wall (s)} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+\textbf{Method} & \textbf{Evals} & $n{=}4$ & $n{=}8$ & $n{=}16$ & $2{,}048$ & $16{,}384$ & $n{=}16$ \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Classical, congestion-aware, domain-specific search, exact (CPU)}} \\
+Random & 1 & 95.1$_{\pm68.9}$ & 188.9$_{\pm85.4}$ & 258.8$_{\pm102.5}$ & -- & -- & 0.000 \\
+Greedy & 1 & 16.2$_{\pm24.8}$ & 49.0$_{\pm39.4}$ & 71.8$_{\pm40.8}$ & -- & -- & 0.000 \\
+Sinkhorn OT & 1 & 12.8$_{\pm19.5}$ & 47.1$_{\pm53.1}$ & 68.6$_{\pm37.6}$ & -- & -- & 0.008 \\
+Hungarian (exact for $J_{\mathrm{add}}$) & 1 & 19.6$_{\pm29.5}$ & 40.6$_{\pm54.2}$ & 71.4$_{\pm43.1}$ & -- & -- & 0.000 \\
+Congestion-aware Hungarian & 6 & 6.1$_{\pm14.6}$ & 22.7$_{\pm47.7}$ & 52.1$_{\pm46.4}$ & -- & -- & 0.001 \\
+Local swap (from Hungarian) & 787 & 0.6$_{\pm1.7}$ & 5.8$_{\pm9.6}$ & 9.8$_{\pm6.9}$ & (same) & (same) & 0.020 \\
+SA, domain-specific (from Hungarian) & 102k & 0.0$_{\pm0.0}$ & 0.3$_{\pm1.2}$ & 0.9$_{\pm1.6}$ & 4.8$_{\pm5.1}$ & 3.6$_{\pm4.1}$ & 7.530 \\
+CP-SAT, 120\,s limit & -- & 0.0$_{\pm0.0}$ & 0.0$_{\pm0.0}$ & 12.3$_{\pm13.4}$ & -- & -- & 120.471 \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Official discrete-mbd sampling-based optimisers (GPU), uniform prior, matched budget}} \\
+\rowcolor{oursrow}MBD, direct & 102k & 0.0$_{\pm0.0}$ & 3.6$_{\pm4.6}$ & 19.1$_{\pm14.3}$ & 107.7$_{\pm46.8}$ & 35.8$_{\pm20.0}$ & 0.012 \\
+\rowcolor{oursrow}MBD, priority & 102k & 0.0$_{\pm0.0}$ & 1.6$_{\pm3.4}$ & 15.0$_{\pm9.5}$ & 57.8$_{\pm28.3}$ & 29.0$_{\pm14.7}$ & 0.364 \\
+CEM, direct & 102k & 0.0$_{\pm0.0}$ & 12.5$_{\pm10.5}$ & 84.3$_{\pm34.6}$ & 6125.3$_{\pm5430.9}$ & 150.1$_{\pm74.2}$ & 0.010 \\
+CEM, priority & 102k & 0.0$_{\pm0.0}$ & 1.4$_{\pm2.6}$ & 10.0$_{\pm6.9}$ & 154.5$_{\pm66.5}$ & 43.4$_{\pm23.1}$ & 0.298 \\
+SMC, direct & 102k & 0.0$_{\pm0.0}$ & 5.8$_{\pm6.5}$ & 16.2$_{\pm9.5}$ & 83.7$_{\pm42.2}$ & 32.3$_{\pm18.5}$ & 0.025 \\
+SA, direct (generic) & 102k & 0.0$_{\pm0.0}$ & 6.3$_{\pm5.6}$ & 83.0$_{\pm37.3}$ & 183.6$_{\pm83.2}$ & 115.7$_{\pm53.2}$ & 0.010 \\
+LNS, direct & 102k & 15.2$_{\pm20.4}$ & 17.5$_{\pm15.0}$ & 22.0$_{\pm13.2}$ & 58.4$_{\pm33.4}$ & 21.2$_{\pm12.0}$ & 0.012 \\
+\bottomrule
+\end{tabular}

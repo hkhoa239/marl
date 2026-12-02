@@ -1,0 +1,22 @@
+[fpo] batch 1/1000 inter 4.48e+04 reach 0.002 ret -850.2 clip 0.000 vloss 242.34 |a| 0.82 1s
+[fpo] batch 50/1000 inter 2.24e+06 reach 0.138 ret -730.5 clip 0.000 vloss 66.36 |a| 0.88 37s
+[fpo] batch 100/1000 inter 4.48e+06 reach 0.179 ret -696.7 clip 0.000 vloss 38.45 |a| 1.02 76s
+[fpo] batch 150/1000 inter 6.72e+06 reach 0.123 ret -722.1 clip 0.113 vloss 44.30 |a| 1.27 115s
+[fpo] batch 200/1000 inter 8.96e+06 reach 0.116 ret -725.0 clip 0.211 vloss 44.16 |a| 1.50 154s
+[fpo] batch 250/1000 inter 1.12e+07 reach 0.107 ret -733.7 clip 0.286 vloss 46.06 |a| 1.61 192s
+[fpo] batch 300/1000 inter 1.34e+07 reach 0.123 ret -742.3 clip 0.333 vloss 43.57 |a| 1.63 230s
+[fpo] batch 350/1000 inter 1.57e+07 reach 0.060 ret -789.9 clip 0.342 vloss 39.13 |a| 1.60 268s
+[fpo] batch 400/1000 inter 1.79e+07 reach 0.020 ret -835.5 clip 0.277 vloss 31.08 |a| 1.62 306s
+[fpo] batch 450/1000 inter 2.02e+07 reach 0.025 ret -845.6 clip 0.389 vloss 28.57 |a| 1.81 343s
+[fpo] batch 500/1000 inter 2.24e+07 reach 0.011 ret -862.7 clip 0.412 vloss 23.90 |a| 1.99 382s
+[fpo] batch 550/1000 inter 2.46e+07 reach 0.020 ret -857.3 clip 0.356 vloss 25.83 |a| 2.27 418s
+[fpo] batch 600/1000 inter 2.69e+07 reach 0.025 ret -851.7 clip 0.391 vloss 27.61 |a| 2.51 455s
+[fpo] batch 650/1000 inter 2.91e+07 reach 0.016 ret -849.7 clip 0.404 vloss 28.45 |a| 2.78 493s
+[fpo] batch 700/1000 inter 3.14e+07 reach 0.022 ret -843.0 clip 0.443 vloss 30.02 |a| 2.95 531s
+[fpo] batch 750/1000 inter 3.36e+07 reach 0.022 ret -845.4 clip 0.485 vloss 29.47 |a| 3.07 579s
+[fpo] batch 800/1000 inter 3.58e+07 reach 0.018 ret -851.8 clip 0.483 vloss 28.03 |a| 3.16 616s
+[fpo] batch 850/1000 inter 3.81e+07 reach 0.011 ret -854.2 clip 0.489 vloss 27.28 |a| 3.28 652s
+[fpo] batch 900/1000 inter 4.03e+07 reach 0.013 ret -853.0 clip 0.547 vloss 28.16 |a| 3.46 690s
+[fpo] batch 950/1000 inter 4.26e+07 reach 0.022 ret -840.1 clip 0.473 vloss 31.31 |a| 3.70 728s
+[fpo] batch 1000/1000 inter 4.48e+07 reach 0.009 ret -840.8 clip 0.504 vloss 31.54 |a| 3.93 762s
+TRAIN_DONE 763s

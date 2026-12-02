@@ -1,0 +1,55 @@
+[salt_jobs] stage=pilot_salt jobs=54 workers=6
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.1__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.25__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.1__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.25__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.1__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.25__s0
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0__s0
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0.1__s0
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0.25__s0
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0__s0
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0.1__s0
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0.25__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.1__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.25__s0
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.1__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.25__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.1__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.25__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.1__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.25__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0.1__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0.25__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0.1__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0.25__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.1__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.25__s1
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.1__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.25__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.1__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.25__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.1__s2
+skip /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.25__s2
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0__s2
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0.1__s2
+skip-started /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__individual__p0.25__s2
+rc=0 55.4min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0__s2
+rc=0 55.1min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0.1__s2
+rc=0 57.9min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__local__p0.25__s2
+rc=0 55.7min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0__s2
+rc=0 54.9min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.1__s2
+rc=0 55.8min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltppo__global__p0.25__s2

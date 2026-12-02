@@ -1,0 +1,92 @@
+{
+ "rule": "highest mean decoupled validation reach (seeds 1000-1019, all p and N), 1000-batch screening, seed 0, pooled noise",
+ "selected": "screenC_fpopp_mb",
+ "note": "screenC was stopped by an external SIGTERM at batch 900; its batch-900 checkpoint was validated",
+ "vanilla_fpo_full_runs": "fpo_pooled_s0-2 (official gridworld settings) collapsed by batch ~300 and were stopped",
+ "screening": {
+  "screenA_fpo_c05": {
+   "cfg": {
+    "fpo_ratio": "mean",
+    "neg_adv": "ppo",
+    "cfm_clamp": 0.0,
+    "optimizer": "adam",
+    "weight_decay": 0.0,
+    "betas": [
+     0.9,
+     0.999
+    ],
+    "clip_eps": 0.05,
+    "n_mc": 16,
+    "lr_actor": 0.0001,
+    "ppo_epochs": 4,
+    "minibatches": 1
+   },
+   "val_reach_decoupled": 0.0,
+   "val_reach_coupled": 0.0013227513227513227,
+   "val_travel_decoupled": 100.0
+  },
+  "screenB_fpopp_salt": {
+   "cfg": {
+    "fpo_ratio": "per_sample",
+    "neg_adv": "spo",
+    "cfm_clamp": 10,
+    "optimizer": "adamw",
+    "weight_decay": 0.0001,
+    "betas": [
+     0.9,
+     0.95
+    ],
+    "clip_eps": 0.05,
+    "n_mc": 16,
+    "lr_actor": 0.0001,
+    "ppo_epochs": 4,
+    "minibatches": 1
+   },
+   "val_reach_decoupled": 0.1804232804232804,
+   "val_reach_coupled": 0.18068783068783065,
+   "val_travel_decoupled": 96.65304232804232
+  },
+  "screenC_fpopp_mb": {
+   "cfg": {
+    "fpo_ratio": "per_sample",
+    "neg_adv": "spo",
+    "cfm_clamp": 10,
+    "optimizer": "adamw",
+    "weight_decay": 0.0001,
+    "betas": [
+     0.9,
+     0.95
+    ],
+    "clip_eps": 0.05,
+    "n_mc": 16,
+    "lr_actor": 0.0001,
+    "ppo_epochs": 16,
+    "minibatches": 4
+   },
+   "val_reach_decoupled": 0.999074074074074,
+   "val_reach_coupled": 0.873015873015873,
+   "val_travel_decoupled": 31.14338624338625
+  },
+  "screenD_fpopp_lr3e4": {
+   "cfg": {
+    "fpo_ratio": "per_sample",
+    "neg_adv": "spo",
+    "cfm_clamp": 10,
+    "optimizer": "adamw",
+    "weight_decay": 0.0001,
+    "betas": [
+     0.9,
+     0.95
+    ],
+    "clip_eps": 0.05,
+    "n_mc": 16,
+    "lr_actor": 0.0003,
+    "ppo_epochs": 4,
+    "minibatches": 1
+   },
+   "val_reach_decoupled": 0.0,
+   "val_reach_coupled": 0.0,
+   "val_travel_decoupled": 100.0
+  }
+ }
+}

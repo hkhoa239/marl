@@ -1,0 +1,53 @@
+features p_hat 0.0
+features p_hat 0.05
+features p_hat 0.1
+features p_hat 0.15
+features p_hat 0.2
+features p_hat 0.25
+p_hat 0.00  rmse 71.818  coef [0.622 9.877]
+p_hat 0.05  rmse 66.599  coef [0.76  8.181]
+p_hat 0.10  rmse 65.115  coef [0.195 8.814]
+p_hat 0.15  rmse 66.292  coef [0.    7.786]
+p_hat 0.20  rmse 71.115  coef [0.    5.732]
+p_hat 0.25  rmse 80.218  coef [0.    3.465]
+selected p_hat 0.1 beta [0.19549983775639762, 8.814032607406237]
+static assign val 90 3.6s
+static assign test 90 2.2s
+episode val_dyn SPF_l0.0 66 / 132 44s solve/dec 0.006s
+episode val_dyn SPF_l0.0 132 / 132 121s solve/dec 0.013s
+episode val_dyn SPF_l0.25 66 / 132 50s solve/dec 0.007s
+episode val_dyn SPF_l0.25 132 / 132 129s solve/dec 0.014s
+episode val_dyn SPF_l0.5 66 / 132 40s solve/dec 0.006s
+episode val_dyn SPF_l0.5 132 / 132 101s solve/dec 0.011s
+episode val_dyn SPF_l1.0 66 / 132 28s solve/dec 0.004s
+episode val_dyn SPF_l1.0 132 / 132 89s solve/dec 0.010s
+w_late 0.0: throughput +1.99 +- 0.93 % vs Hungarian (val_dyn, n=132)
+w_late 0.25: throughput +1.40 +- 0.89 % vs Hungarian (val_dyn, n=132)
+w_late 0.5: throughput +0.96 +- 1.01 % vs Hungarian (val_dyn, n=132)
+w_late 1.0: throughput +0.87 +- 1.05 % vs Hungarian (val_dyn, n=132)
+selected w_late 0.0 -> config frozen 2026-12-02 16:16:11
+episode ood_demand SPF 50 / 100 37s solve/dec 0.006s
+episode ood_demand SPF 100 / 100 24s solve/dec 0.004s
+episode ood_demand SPF0 50 / 100 25s solve/dec 0.004s
+episode ood_demand SPF0 100 / 100 17s solve/dec 0.003s
+episode sweep SPF 50 / 288 99s solve/dec 0.013s
+episode sweep SPF 100 / 288 131s solve/dec 0.019s
+episode sweep SPF 150 / 288 71s solve/dec 0.012s
+episode sweep SPF 200 / 288 40s solve/dec 0.008s
+episode sweep SPF 250 / 288 23s solve/dec 0.006s
+episode sweep SPF 288 / 288 17s solve/dec 0.007s
+episode sweep SPF0 50 / 288 76s solve/dec 0.010s
+episode sweep SPF0 100 / 288 109s solve/dec 0.016s
+episode sweep SPF0 150 / 288 59s solve/dec 0.010s
+episode sweep SPF0 200 / 288 37s solve/dec 0.008s
+episode sweep SPF0 250 / 288 21s solve/dec 0.006s
+episode sweep SPF0 288 / 288 15s solve/dec 0.006s
+episode id_test SPF 50 / 200 18s solve/dec 0.004s
+episode id_test SPF 100 / 200 16s solve/dec 0.003s
+episode id_test SPF 150 / 200 13s solve/dec 0.003s
+episode id_test SPF 200 / 200 11s solve/dec 0.003s
+episode id_test SPF0 50 / 200 9s solve/dec 0.002s
+episode id_test SPF0 100 / 200 9s solve/dec 0.002s
+episode id_test SPF0 150 / 200 8s solve/dec 0.002s
+episode id_test SPF0 200 / 200 7s solve/dec 0.002s
+CHAIN_A_DONE

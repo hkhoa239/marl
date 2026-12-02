@@ -1,0 +1,77 @@
+{
+  "algorithm": "MAPPO",
+  "episodes": 40,
+  "n_agents": 7,
+  "n_targets": 7,
+  "noise_kind": "individual",
+  "p": 0.1,
+  "mappo_config": {
+    "gamma": 0.98,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "ppo_epochs": 4,
+    "entropy_coef": 0.01,
+    "entropy_coef_end": 0.001,
+    "max_grad_norm": 0.5,
+    "hidden_size": 64,
+    "lr_actor": 0.0003,
+    "lr_critic": 0.001,
+    "batch_episodes": 8,
+    "n_batches": 5,
+    "obs_mode": "relative_targets",
+    "minibatch_size_actor": 4096,
+    "minibatch_size_critic": 1024,
+    "early_stop_patience_batches": 0,
+    "early_stop_min_rel_policy_update": 0.0,
+    "early_stop_plateau_window_batches": 0,
+    "early_stop_max_delta_reach_rate": 0.0,
+    "early_stop_max_delta_mean_reward": 0.0,
+    "early_stop_reach_target": 0.0
+  },
+  "obs_mode": "relative_targets",
+  "env_interactions": 28000,
+  "mean_reward_last10": -863.625,
+  "entropy_coef_start": 0.01,
+  "entropy_coef_end": 0.001,
+  "planned_batches": 5,
+  "executed_batches": 5,
+  "early_stopped": false,
+  "early_stop_reason": "",
+  "train_curve": [
+    {
+      "batch": 1.0,
+      "episodes": 8.0,
+      "env_interactions": 5600.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.020359569082781234
+    },
+    {
+      "batch": 2.0,
+      "episodes": 16.0,
+      "env_interactions": 11200.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.013931123379454628
+    },
+    {
+      "batch": 3.0,
+      "episodes": 24.0,
+      "env_interactions": 16800.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.008367728563690545
+    },
+    {
+      "batch": 4.0,
+      "episodes": 32.0,
+      "env_interactions": 22400.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.010659635909932347
+    },
+    {
+      "batch": 5.0,
+      "episodes": 40.0,
+      "env_interactions": 28000.0,
+      "reach_rate": 0.0,
+      "rel_policy_update": 0.009268321965321432
+    }
+  ]
+}

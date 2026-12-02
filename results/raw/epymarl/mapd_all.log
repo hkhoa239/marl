@@ -1,0 +1,12 @@
+rc=0 69.6min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__mappo__s0.log
+rc=0 59.9min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__ippo__s0.log
+rc=0 31.5min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__qmix__s0.log
+rc=0 30.1min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__vdn__s0.log
+rc=0 60.5min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__mappo__s1.log
+rc=0 49.7min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__ippo__s1.log
+rc=0 19.9min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__qmix__s1.log
+rc=0 17.2min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__vdn__s1.log
+rc=0 46.9min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__mappo__s2.log
+rc=0 37.3min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__ippo__s2.log
+rc=0 19.3min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__qmix__s2.log
+rc=0 17.8min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/mapd_all/mapd__vdn__s2.log

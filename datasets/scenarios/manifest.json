@@ -1,0 +1,164 @@
+{
+ "splits": {
+  "train": {
+   "n": 5000,
+   "seed_range": [
+    1000000,
+    1004999
+   ],
+   "sha256": "41ec03e91ad3fa09047b366864365777f7495a3cf0308fff32644ddb4f001097",
+   "stats": {
+    "tasks": 219860,
+    "agents_6": 1715,
+    "family_warehouse": 1287,
+    "noise_correlated": 1495,
+    "family_bottleneck": 1145,
+    "noise_independent": 2555,
+    "family_open": 1201,
+    "agents_4": 1629,
+    "agents_8": 1656,
+    "noise_global": 950,
+    "family_dynamic": 1257,
+    "family_movingai": 110
+   }
+  },
+  "val": {
+   "n": 500,
+   "seed_range": [
+    2000000,
+    2000499
+   ],
+   "sha256": "a510074fba9fff987e2c07ab923a2f8c752e6a3411cd9970d0b77419e230dc02",
+   "stats": {
+    "tasks": 21837,
+    "agents_4": 165,
+    "family_open": 130,
+    "noise_independent": 250,
+    "agents_8": 165,
+    "family_bottleneck": 109,
+    "noise_correlated": 138,
+    "agents_6": 170,
+    "noise_global": 112,
+    "family_dynamic": 126,
+    "family_warehouse": 125,
+    "family_movingai": 10
+   }
+  },
+  "id_test": {
+   "n": 500,
+   "seed_range": [
+    3000000,
+    3000499
+   ],
+   "sha256": "779c98722f2de900eb4e658c9edfaf2ff399d861c9c78277a4397b17712d9504",
+   "stats": {
+    "tasks": 21964,
+    "agents_6": 172,
+    "family_movingai": 9,
+    "noise_independent": 257,
+    "agents_8": 156,
+    "family_warehouse": 116,
+    "agents_4": 172,
+    "family_dynamic": 138,
+    "noise_correlated": 136,
+    "family_open": 116,
+    "family_bottleneck": 121,
+    "noise_global": 107
+   }
+  },
+  "ood_noise": {
+   "n": 200,
+   "seed_range": [
+    4000000,
+    4000199
+   ],
+   "sha256": "42a60570931825808226924d2b9ae29b41b4537747e08292d8eeabb08c0575c9",
+   "stats": {
+    "tasks": 8577,
+    "agents_6": 68,
+    "family_dynamic": 45,
+    "noise_correlated": 59,
+    "agents_4": 66,
+    "family_warehouse": 53,
+    "noise_independent": 102,
+    "agents_8": 66,
+    "family_bottleneck": 48,
+    "noise_global": 39,
+    "family_open": 50,
+    "family_movingai": 4
+   }
+  },
+  "ood_map": {
+   "n": 200,
+   "seed_range": [
+    5000000,
+    5000199
+   ],
+   "sha256": "c18ebe11e40bbd57ce7d357b712705c51c8f28299ed451e9b2a4ca2258317fa5",
+   "stats": {
+    "tasks": 7835,
+    "agents_8": 68,
+    "family_warehouse": 35,
+    "noise_correlated": 68,
+    "family_bottleneck": 37,
+    "noise_independent": 90,
+    "agents_4": 59,
+    "family_open": 50,
+    "agents_6": 73,
+    "family_dynamic": 31,
+    "family_movingai": 47,
+    "noise_global": 42
+   }
+  },
+  "ood_agents": {
+   "n": 200,
+   "seed_range": [
+    6000000,
+    6000199
+   ],
+   "sha256": "64feef332ace95ab9ac628c6db63c4fc928ba0faf2b5678d0584fefc7beef8c3",
+   "stats": {
+    "tasks": 25514,
+    "agents_16": 63,
+    "family_movingai": 10,
+    "noise_correlated": 58,
+    "family_warehouse": 44,
+    "noise_independent": 106,
+    "family_dynamic": 49,
+    "agents_12": 58,
+    "family_open": 50,
+    "agents_32": 79,
+    "family_bottleneck": 47,
+    "noise_global": 36
+   }
+  },
+  "ood_demand": {
+   "n": 200,
+   "seed_range": [
+    7000000,
+    7000199
+   ],
+   "sha256": "bf6a9dec0bb783350bf05cbdcb6c1191c66be9c1b2f5676f13a3abb285a2a781",
+   "stats": {
+    "tasks": 20928,
+    "agents_8": 66,
+    "family_dynamic": 54,
+    "noise_independent": 96,
+    "agents_6": 67,
+    "family_open": 38,
+    "agents_4": 67,
+    "noise_correlated": 70,
+    "family_movingai": 3,
+    "family_warehouse": 51,
+    "noise_global": 34,
+    "family_bottleneck": 54
+   }
+  }
+ },
+ "leakage": {
+  "unique_fingerprints": 6800,
+  "total_scenarios": 6800,
+  "ood_map_names_disjoint_from_train": true,
+  "seed_ranges_disjoint": true
+ }
+}

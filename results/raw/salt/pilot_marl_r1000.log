@@ -1,0 +1,10 @@
+[salt_jobs] stage=pilot_marl_r1000 jobs=9 workers=3
+rc=0 52.6min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__individual__p0__s0
+rc=0 54.0min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__individual__p0.1__s0
+rc=0 55.3min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__individual__p0.25__s0
+rc=0 55.7min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__local__p0__s0
+rc=0 60.4min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__local__p0.1__s0
+rc=0 62.1min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__local__p0.25__s0
+rc=0 44.9min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__global__p0__s0
+rc=0 44.1min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__global__p0.1__s0
+rc=0 44.3min /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__global__p0.25__s0

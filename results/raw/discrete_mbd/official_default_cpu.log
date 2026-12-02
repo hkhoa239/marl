@@ -1,0 +1,8 @@
+UIQP with N = 10, K = 10, averaged over 5 trials
+  MBD          cost  -9.9777e+02   runtime    0.176 s
+  Rounded-MBD  cost  -9.9098e+02   runtime    0.304 s
+  CEM          cost  -9.9018e+02   runtime    0.205 s
+  SA           cost  -9.9777e+02   runtime    0.041 s
+  SMC          cost  -9.9777e+02   runtime    0.178 s
+  LNS          cost  -9.9777e+02   runtime    0.202 s
+wall=41.04 s

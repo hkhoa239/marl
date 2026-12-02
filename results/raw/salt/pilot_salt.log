@@ -1,0 +1,10 @@
+[salt_jobs] stage=pilot_salt jobs=54 workers=6
+rc=0 20.9min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0__s0
+rc=0 27.0min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.1__s0
+rc=0 37.5min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__individual__p0.25__s0
+rc=0 19.7min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0__s0
+rc=0 26.9min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.1__s0
+rc=0 39.7min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__local__p0.25__s0
+rc=0 20.9min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0__s0
+rc=0 25.4min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.1__s0
+rc=0 35.0min /mnt/data1/diffusion/rl/results/raw/salt/pilot_salt/saltq__global__p0.25__s0

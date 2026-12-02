@@ -1,0 +1,277 @@
+{
+  "advantage_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607901"
+    ],
+    "values": [
+      0.0264683251953125
+    ]
+  },
+  "agent_grad_norm": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607912"
+    ],
+    "values": [
+      0.14481613039970398
+    ]
+  },
+  "clashes_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561876"
+    ],
+    "values": [
+      67.4
+    ]
+  },
+  "critic_grad_norm": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607780"
+    ],
+    "values": [
+      2.1186373233795166
+    ]
+  },
+  "critic_loss": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607752"
+    ],
+    "values": [
+      4.327183246612549
+    ]
+  },
+  "deliveries_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561895"
+    ],
+    "values": [
+      14.8
+    ]
+  },
+  "ep_length_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561906"
+    ],
+    "values": [
+      500.0
+    ]
+  },
+  "episode_limit_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561883"
+    ],
+    "values": [
+      1.0
+    ]
+  },
+  "pg_loss": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607907"
+    ],
+    "values": [
+      -0.03680557757616043
+    ]
+  },
+  "pi_max": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.609851"
+    ],
+    "values": [
+      0.4443095703125
+    ]
+  },
+  "pick_rate_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561901"
+    ],
+    "values": [
+      21.311999999999998
+    ]
+  },
+  "q_taken_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607814"
+    ],
+    "values": [
+      -0.22452953125
+    ]
+  },
+  "return_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561649"
+    ],
+    "values": [
+      15.489999999999858
+    ]
+  },
+  "return_std": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561857"
+    ],
+    "values": [
+      1.8146349495146572
+    ]
+  },
+  "stucks_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:49:58.561889"
+    ],
+    "values": [
+      7.3
+    ]
+  },
+  "target_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607819"
+    ],
+    "values": [
+      -0.1980612109375
+    ]
+  },
+  "td_error_abs": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:06.607811"
+    ],
+    "values": [
+      1.3959875
+    ]
+  },
+  "test_clashes_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334907"
+    ],
+    "values": [
+      73.25
+    ]
+  },
+  "test_deliveries_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334939"
+    ],
+    "values": [
+      14.35
+    ]
+  },
+  "test_ep_length_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334948"
+    ],
+    "values": [
+      500.0
+    ]
+  },
+  "test_episode_limit_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334912"
+    ],
+    "values": [
+      1.0
+    ]
+  },
+  "test_pick_rate_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334943"
+    ],
+    "values": [
+      20.66400000000001
+    ]
+  },
+  "test_return_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334803"
+    ],
+    "values": [
+      14.924999999999864
+    ]
+  },
+  "test_return_std": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334895"
+    ],
+    "values": [
+      1.4838716251751798
+    ]
+  },
+  "test_stucks_mean": {
+    "steps": [
+      5000
+    ],
+    "timestamps": [
+      "2026-12-01T05:50:22.334935"
+    ],
+    "values": [
+      7.9
+    ]
+  }
+}

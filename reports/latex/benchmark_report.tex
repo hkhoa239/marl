@@ -1,0 +1,741 @@
+\PassOptionsToPackage{table}{xcolor}   % the class loads xcolor itself; [table] for \rowcolor
+\documentclass[]{style}
+
+% === Graphics & Figures ===
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage{caption}
+\usepackage{adjustbox}
+\graphicspath{{figure_bench/}{figure/}}
+
+% === Tables ===
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{colortbl}
+
+% === Colors ===
+\usepackage{xcolor}
+\definecolor{headergray}{gray}{0.90}
+\definecolor{rowgray}{gray}{0.93}
+\definecolor{oursrow}{HTML}{E8F1FC}
+\definecolor{codebg}{RGB}{245,246,247}
+\definecolor{codeframe}{RGB}{200,200,200}
+\definecolor{findbg}{HTML}{F3F7FC}
+
+% === Math ===
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+
+% === Fonts & Typography ===
+\usepackage{fontawesome5}
+\usepackage{inconsolata}
+\usepackage{microtype}
+
+% === Text & Layout ===
+\usepackage{enumitem}
+\usepackage{ragged2e}
+
+% === Boxes ===
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\newtcolorbox{finding}[1]{breakable,enhanced,colback=findbg,colframe=spatheme,boxrule=0.5pt,arc=1pt,
+  left=4pt,right=4pt,top=3pt,bottom=3pt,fonttitle=\sffamily\bfseries\small,title=#1}
+
+% === Plots & diagrams ===
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,backgrounds,arrows.meta,calc}
+
+% === Appendix ===
+\usepackage[toc,page,header]{appendix}
+
+% === Hyperlinks & References (keep near end) ===
+\usepackage{hyperref}
+
+% === Algorithms (after hyperref) ===
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\algrenewcommand\algorithmicrequire{\textbf{Input:}}
+\algrenewcommand\algorithmicensure{\textbf{Output:}}
+
+% === Theorems ===
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\crefname{assumption}{Assumption}{Assumptions}
+\crefname{definition}{Definition}{Definitions}
+
+% === Notation ===
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Pp}{\mathcal{P}}
+\newcommand{\Sset}{\mathcal{S}}
+\newcommand{\Aset}{\mathcal{A}}
+\newcommand{\Wset}{\mathcal{W}}
+\newcommand{\Zset}{\mathcal{Z}}
+\newcommand{\Tset}{\mathcal{T}}
+\newcommand{\Yset}{\mathcal{Y}}
+\newcommand{\Jadd}{J_{\mathrm{add}}}
+\newcommand{\Jcpl}{J_{\mathrm{cpl}}}
+\newcommand{\OT}{\mathrm{K}}
+\newcommand{\idle}{\varnothing}
+\newcommand{\pend}{\textcolor{red}{\scriptsize pending}}    % numbers not yet available (written by the table script)
+\newcommand{\TODO}{\textcolor{red}{[TODO]}}
+\newcommand{\fittable}[1]{\begin{adjustbox}{max width=\linewidth}\input{generated_bench/#1.tex}\end{adjustbox}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+
+\input{generated_bench/numbers.tex}
+% defaults for numbers that the table script writes only once their runs exist
+\providecommand{\saltSeedsQ}{\pend}\providecommand{\saltSeedsPPO}{\pend}\providecommand{\saltQmaxAbsDev}{\pend}
+\providecommand{\saltPPOmaxAbsDev}{\pend}\providecommand{\saltPPOcells}{\pend}\providecommand{\saltQcells}{\pend}
+\providecommand{\scCplSeven}{\pend}\providecommand{\scCplFourteen}{\pend}\providecommand{\scCplTwentyOne}{\pend}
+\providecommand{\scPibtTwentyOne}{\pend}\providecommand{\scRetrainTwentyOne}{\pend}\providecommand{\scZeroNoiseFourteen}{\pend}
+\providecommand{\delaySixteenZero}{\pend}\providecommand{\delaySixteenHigh}{\pend}\providecommand{\delayFourZero}{\pend}\providecommand{\delayFourHigh}{\pend}
+\providecommand{\sweepScenarios}{\pend}\providecommand{\scPPOSeven}{\pend}\providecommand{\scPPOFourteen}{\pend}\providecommand{\scPPOTwentyOne}{\pend}
+\providecommand{\sweepTests}{\pend}\providecommand{\sweepSigBetter}{\pend}\providecommand{\sweepSigBetterMax}{\pend}\providecommand{\sweepWorseCong}{\pend}\providecommand{\sweepWorseLS}{\pend}\providecommand{\sweepWorseGreedy}{\pend}\providecommand{\sweepWorseTP}{\pend}
+
+\title{Where Separation Breaks: An Experimental Foundation for Stochastic Optimal Transport in Multi-Agent Task Allocation}
+
+\renewcommand{\authorlist}{%
+  \authorfont\sffamily\bfseries
+  Research engineering report%
+}
+
+\affiliation[]{Benchmark, reproduction and gap analysis; no new method is proposed}
+
+\abstract{
+We build and run the experimental foundation needed before designing a new method for dynamic multi-agent task allocation under stochastic execution, congestion, task arrivals, deadlines and disruptions. Optimal transport (OT) enters through SALT's separation principle \citep{pezzetti2026salt}, which bounds the population cost-to-go of agents with \emph{decoupled} noisy dynamics by an OT problem with a learned single-agent cost-to-go. We (i)~reproduce the official SALT grid world and three further official code bases (LifelongTA, Discrete Model-Based Diffusion, TA-RWARE), (ii)~release a stochastic dynamic multi-agent pickup-and-delivery (MAPD) simulator with a shared PIBT controller, common-random-number disturbance streams, 6{,}800 leakage-checked scenarios and 1.1M offline transitions, and (iii)~compare classical OT, congestion-aware optimisation, local search, Discrete MBD, exact solvers, SALT-style learned costs and EPyMARL baselines under matched budgets. The official SALT grid world reproduces (travel time within \saltQmaxAbsDev{} steps of the paper for SALT-Q), as does LifelongTA (all 12 throughputs within \ltaMaxDev\%). Three findings define the gap. First, a deterministic space--time congestion surrogate is \emph{miscalibrated}: its exact optimum is up to 3.7\% \emph{worse} than the plain Hungarian assignment in realised completion time, and its rank correlation with realised cost is near zero, whereas realised delay is dominated by execution noise and its interaction with congestion (\delayFourHigh--\delaySixteenHigh\% excess at slip probability 0.25 vs.\ \delayFourZero--\delaySixteenZero\% from interaction alone). Second, under physical coupling SALT degrades with fleet size (reach \scCplSeven/\scCplFourteen/\scCplTwentyOne\% at $N=7/14/21$ vs.\ 100\% decoupled); retraining its cost-to-go on coupled experience does not help (\scRetrainTwentyOne\%), and neither does an explicitly coupled controller with OT (\scPibtTwentyOne\%), because arrival order --- which OT ignores --- becomes decisive. Third, at matched evaluation budgets Discrete MBD is the best of the generic samplers on unconstrained problems but not on assignment: on the coupled objective with 16 agents it stays \gapMBDpSixteen\% from the best solution, versus \gapSASixteen\% for annealing warm-started from Hungarian.
+}
+\checkdata[\faCode~Code]{\texttt{src/\{environments,planning,baselines,data\}}, \texttt{scripts/build\_latex\_report.py}}
+\checkdata[\faCalendar~Date]{December 2026}
+
+\begin{document}
+\normalem   % the class loads ulem, which would underline every \emph
+
+\maketitle
+
+% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Fleets of autonomous agents --- warehouse robots, delivery vehicles, aircraft tugs --- must repeatedly decide \emph{who serves which task} while moving through a shared space where execution is stochastic. Two families of methods treat the decision very differently. Assignment-based methods solve, at every decision epoch, a transport or matching problem between agents and tasks: the Hungarian method \citep{kuhn1955hungarian}, entropic OT \citep{cuturi2013sinkhorn}, or a map-embedded minimum-cost flow \citep{zhang2025flow}. Learning-based methods train a joint policy with multi-agent reinforcement learning (MARL) \citep{papoudakis2021benchmarking,yu2022mappo,rashid2018qmix}. SALT \citep{pezzetti2026salt} bridges the two. When agents evolve under decoupled noisy dynamics and the team objective is a terminal OT cost, the population cost-to-go is upper-bounded by an OT problem whose transport cost is a \emph{learned} single-agent cost-to-go. Learning then happens per agent and coordination happens in the transport layer, and SALT reports large gains over MARL in stochastic grid worlds. Diffusion-style samplers such as Discrete Model-Based Diffusion (MBD, \citealp{lee2026discrete}) propose yet another route: training-free sampling over discrete assignments for objectives that are not linear.
+
+The open question is what happens when SALT's assumptions fail in the way real fleets fail them. Agents block each other, tasks arrive over time, have deadlines and require a pickup before a delivery, robots break down, and the cost of an assignment depends on the other assignments through congestion. This report establishes the evidence base needed before designing a new method. \textbf{We do not propose one.} Our contributions are:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Reproductions} of the official SALT grid world (SALT-Q, SALT-PPO and its MARL baselines), LifelongTA, Discrete MBD and TA-RWARE, with every deviation from the published code documented (\cref{sec:repro}). The public SALT snapshot does not run as released; we restore it through a minimal shim without touching its dynamics, rewards or evaluation.
+  \item \textbf{A stochastic dynamic MAPD benchmark} (\cref{sec:bench}): maps in four families plus MovingAI maps, three noise correlation structures, breakdowns, dynamic obstacles and deadlines, a shared PIBT controller, common random numbers across methods, leakage-checked in- and out-of-distribution splits, and semi-MDP offline datasets.
+  \item \textbf{Controlled experiments} that separate additive from coupled costs, measure the realised (not surrogate) value of congestion-aware optimisation, test SALT under physical coupling, evaluate learned costs-to-go and MARL, and compare diffusion against classical search at matched evaluation budgets (\cref{sec:results}). \Cref{sec:gap} answers six research-gap questions.
+\end{itemize}
+
+% =====================================================================
+\section{Background}
+\label{sec:related}
+
+\paragraph{Separation and optimal transport.} For empirical measures $\mu=\tfrac1N\sum_i\delta_{s^i}$ and $\nu=\tfrac1N\sum_j\delta_{z^j}$, the OT cost $\OT[c](\mu,\nu)=\min_{\gamma\in\Gamma(\mu,\nu)}\int c\,\mathrm d\gamma$ reduces to a linear assignment problem by the Birkhoff--von Neumann theorem \citep{villani2009optimal,peyre2019computational}. SALT \citep{pezzetti2026salt} uses $c=\hat\jmath_t$, a target-conditioned cost-to-go learned with tabular Q-learning, DDQN, PPO or A2C, and re-solves the assignment at every step. Its theory requires decoupled dynamics; App.~E of that paper bounds the loss under \emph{weak} interactions.
+
+\paragraph{MAPD.} Online multi-agent pickup and delivery couples task assignment with lifelong multi-agent path finding \citep{stern2019mapf}. Token Passing (TP) and TP with Task Swaps (TPTS) \citep{ma2017lifelong} assign greedily by distance to pickup, the latter allowing an agent to steal a not-yet-started task it can reach earlier. LifelongTA \citep{zhang2025flow} solves the assignment as a minimum-cost flow on the map with traffic-aware edge costs, on top of Guided-PIBT \citep{chen2024traffic,okumura2022pibt}.
+
+\paragraph{MARL.} EPyMARL \citep{papoudakis2021benchmarking} implements independent learners (IPPO, \citealp{dewitt2020ippo}), centralised-critic policy gradient (MAPPO, \citealp{yu2022mappo}) and value decomposition (VDN, \citealp{sunehag2018vdn}; QMIX, \citealp{rashid2018qmix}) under one interface. TA-RWARE \citep{krnjaic2023scalable} is a warehouse with heterogeneous AGVs and pickers acting through macro actions.
+
+\paragraph{Diffusion over discrete decisions.} Model-based diffusion \citep{pan2024mbd} runs a diffusion reverse process whose score is estimated from objective samples instead of a network. Discrete MBD \citep{lee2026discrete} applies it with a uniform categorical forward process \citep{austin2021d3pm}. OptiFlow \citep{shon2026optiflow}, QDFM \citep{khan2026qdfm} and Discrete Flow Matching \citep{gat2024discrete} are learned generative counterparts, which we use only as mathematical references.
+
+% =====================================================================
+\section{Problem setting}
+\label{sec:setting}
+
+\subsection{Cooperative population control with decoupled dynamics}
+\label{sec:salt-setting}
+
+We follow \citet{pezzetti2026salt}. Let $\Sset$, $\Aset$, $\Wset$ and $\Zset$ be the state, action, noise and target spaces. $N$ homogeneous agents evolve as
+\begin{equation}
+  s^i_{t+1}=f_t(s^i_t,a^i_t,w^i_t),\qquad w^i_t\sim\xi_t(\cdot\mid s^i_t,a^i_t),\qquad t=0,\dots,T-1,
+  \label{eq:dyn}
+\end{equation}
+with empirical population measure $\mu_t=\tfrac1N\sum_{i=1}^N\delta_{s^i_t}$ and target measure $\nu=\tfrac1N\sum_{j=1}^N\delta_{z^j}$. The fleet minimises agent-level stage costs and a population-level terminal transport cost,
+\begin{equation}
+  J^N(\bar s_0,\nu)=\min_{\pi}\ \E\Big[\sum_{t=0}^{T-1}\frac1N\sum_{i=1}^N c_t(s^i_t,a^i_t)+\OT[g](\mu_T,\nu)\Big],\qquad
+  \OT[g](\mu,\nu)=\min_{\gamma\in\Gamma(\mu,\nu)}\int g(s,z)\,\mathrm d\gamma(s,z).
+  \label{eq:popobj}
+\end{equation}
+Three noise models differ in how $\{w^i_t\}_i$ are correlated: \emph{individual} (independent across agents), \emph{local} (agents sharing a state--action pair $(s,a)$ share one draw) and \emph{global} (one draw $w_t$ for all agents). In the grid world, $\Sset$ is the set of cells of an $11\times30$ grid, $\Aset=\{\uparrow,\downarrow,\leftarrow,\rightarrow,\text{stay}\}$, and the executed action is
+\begin{equation}
+  a^{\mathrm{exec}}=\begin{cases}a & \text{w.p. }1-p,\\ \mathrm{Unif}(\Aset\setminus\{a\}) & \text{w.p. }p,\end{cases}
+  \qquad c_t\equiv\mathbf{1}[\text{agent active}],\qquad g(s,z)=\lVert s-z\rVert_1 .
+  \label{eq:slip}
+\end{equation}
+
+\paragraph{Separation principle.} Let $j_t(s,z)$ be the optimal cost-to-go of a single agent at $s$ that must reach $z$ under the same dynamics, with terminal cost $g(\cdot,z)$. Theorem~3.1 of \citet{pezzetti2026salt} gives
+\begin{equation}
+  J^N_t(\bar s_t,\nu)\ \le\ \OT[j_t](\mu_t,\nu)\ =\ \min_{\sigma\in S_N}\ \frac1N\sum_{i=1}^N j_t\big(s^i_t,z^{\sigma(i)}\big),
+  \label{eq:separation}
+\end{equation}
+with equality for deterministic dynamics. The right-hand side is solved exactly with the Hungarian method. SALT learns $\hat\jmath_t$ and $\pi(\cdot\mid s,z)$ from pooled single-agent trajectories, with targets assigned during training by OT on $\hat\jmath_0$ (probability $1-\alpha_k$) or at random. At deployment it re-solves \eqref{eq:separation} with $\hat\jmath_t$ at every step. For tabular SALT-Q, $\hat\jmath(s,z)=\min_a Q(s,z,a)$ with the TD update
+\begin{equation}
+  Q(s,z,a)\leftarrow(1-\alpha)Q(s,z,a)+\alpha\big[c+\gamma\,\mathbf{1}[\neg\text{done}]\min_{a'}Q(s',z,a')\big].
+  \label{eq:saltq}
+\end{equation}
+
+\begin{assumption}[What the bound needs]
+\label{ass:salt}
+(A1) \emph{Decoupled dynamics}: $f_t$ and $c_t$ in \eqref{eq:dyn}--\eqref{eq:popobj} depend on agent $i$ only through $(s^i_t,a^i_t,w^i_t)$. (A2) a \emph{transport-type} objective with a fixed target set. (A3) one target per agent, homogeneous agents.
+\end{assumption}
+
+Real task allocation violates all three. The rest of this section formalises a setting in which each assumption can be relaxed in a controlled way.
+
+\subsection{Stochastic dynamic task allocation with coupled agents}
+\label{sec:mapd-setting}
+
+\paragraph{World.} The workspace is a 4-connected grid graph $G=(V,E)$ with static obstacles removed and all-pairs shortest-path distances $d:V\times V\to\mathbb N$. Agent $i\in[N]$ has position $x^i_t\in V$, a carried task $\kappa^i_t\in\{\idle\}\cup[m]$, an assigned (not yet loaded) task $y^i_t\in\{\idle\}\cup[m]$, and a disabled-until time $b^i_t$. Task $j$ is a tuple $\tau_j=(p_j,q_j,r_j,\ell_j)$ with pickup $p_j\in V$, delivery $q_j\in V\setminus\{p_j\}$, release time $r_j$ and deadline $\ell_j$. Its status evolves monotonically,
+\begin{equation}
+  \textsc{unreleased}\xrightarrow{t\ge r_j}\textsc{open}\xrightarrow{x^i=p_j,\ y^i=j}\textsc{picked}\xrightarrow{x^i=q_j,\ \kappa^i=j}\textsc{done},
+  \label{eq:task-fsm}
+\end{equation}
+which encodes pickup-before-delivery. Dynamic obstacles $o^k_t\in V$ perform random walks and never enter occupied cells.
+
+\paragraph{Decisions.} At decision epochs $t_k$ (a task is released, an agent is freed or recovers, or every 10 steps) an assignment policy chooses $y_{t_k}\in\Yset_{t_k}$, the feasible set
+\begin{equation}
+  \Yset_t=\Big\{y\in(\{\idle\}\cup[m])^N:\ y^i\neq\idle\Rightarrow\big(\mathrm{status}_t(y^i)=\textsc{open}\ \wedge\ \kappa^i_t=\idle\ \wedge\ b^i_t\le t\big),\ \ y^i=y^{i'}\neq\idle\Rightarrow i=i'\Big\}.
+  \label{eq:feasible}
+\end{equation}
+Proposals outside $\Yset_t$ are repaired (duplicates go to the closest agent) and counted as infeasible decisions.
+
+\paragraph{Coupled stochastic transition.} Given goals $g^i_t=q_{\kappa^i_t}$ if carrying, $p_{y^i_t}$ if assigned and $x^i_t$ otherwise, a shared controller returns a joint move $\hat x_{t+1}=\textsc{PIBT}(x_t,g_t,\text{prio}_t)$ that is free of vertex and swap conflicts \citep{okumura2022pibt}. Execution noise then perturbs the planned moves of agents $\mathcal M_t=\{i:\hat x^i_{t+1}\neq x^i_t\}$:
+\begin{equation}
+  \tilde x^i_{t+1}=\begin{cases}
+    \hat x^i_{t+1} & \text{if }\phi^i_t=0,\\
+    x^i_t & \text{if }\phi^i_t=1,\ \beta^i_t=0\quad(\text{stall}),\\
+    \mathcal N(x^i_t,\eta^i_t) & \text{if }\phi^i_t=1,\ \beta^i_t=1\quad(\text{slip}),
+  \end{cases}
+  \qquad
+  \phi^i_t=\begin{cases}\mathbf{1}[u^i_t<p] & \text{independent},\\ \mathbf{1}[u^{\zeta(x^i_t)}_t<p] & \text{zone-correlated},\\ \mathbf{1}[u_t<p] & \text{global},\end{cases}
+  \label{eq:noise}
+\end{equation}
+where $\beta^i_t\sim\mathrm{Bern}(1/2)$, $\eta^i_t$ is a uniformly random direction, $\zeta(x)$ is the $4\times4$ zone containing $x$, and all uniforms are pre-drawn from the scenario seed. Finally, a resolution operator $\mathcal R$ cancels, until a fixpoint, every move into a cell that is targeted by a higher-priority mover, occupied by a staying agent or a dynamic obstacle, or that would swap two agents:
+\begin{equation}
+  x_{t+1}=\mathcal R\big(x_t,\tilde x_{t+1}\big),\qquad
+  \text{conflicts}_t=\big|\{i\in\mathcal M_t:\ x^i_{t+1}=x^i_t\ \text{because of another agent}\}\big|.
+  \label{eq:resolve}
+\end{equation}
+Unlike \eqref{eq:dyn}, the transition $x_t\mapsto x_{t+1}$ is \emph{not} separable across agents: \cref{ass:salt} (A1) fails whenever $\mathcal R$ or PIBT's priority inheritance is active. Breakdowns set $b^i_t=t+D$ with probability $\rho$ per agent-step, and an agent broken before pickup releases its task.
+
+\paragraph{Reward and objective.} The per-step reward has five logged components,
+\begin{multline}
+  r_t=\underbrace{w_{\mathrm{del}}\,|\mathcal D_t|}_{\text{deliveries}}
+  -\underbrace{w_{\mathrm{late}}\,|\{j:\ell_j=t,\ \mathrm{status}_{t+1}(j)\neq\textsc{done}\}|}_{\text{deadline misses}}
+  -\underbrace{w_{\mathrm{conf}}\,\text{conflicts}_t}_{\text{attempted conflicts}}\\
+  -\underbrace{w_{\mathrm{wait}}\,|\{j:\mathrm{status}_t(j)\in\{\textsc{open},\textsc{picked}\}\}|}_{\text{backlog}}
+  +w_{\mathrm{pick}}|\mathcal P_t|,
+  \label{eq:reward}
+\end{multline}
+with $(w_{\mathrm{del}},w_{\mathrm{late}},w_{\mathrm{conf}},w_{\mathrm{wait}},w_{\mathrm{pick}})=(1,0.5,0.01,0.01,0)$. The backlog term makes the return equal, up to constants, to minus the total flow time. The decision problem is a semi-MDP: between epochs $t_k$ and $t_{k+1}$ the interval reward is $R_k=\sum_{t=t_k}^{t_{k+1}-1}r_t$ and the duration is $\Delta_k=t_{k+1}-t_k$.
+
+\subsection{Additive and coupled assignment objectives}
+\label{sec:objectives}
+
+At an epoch, let $n$ agents be assignable and $m$ tasks open, and encode a decision as $y\in\{0,\dots,m\}^n$ ($m$ = idle) without repeated real tasks. The additive objective, which every OT-type method optimises, is
+\begin{equation}
+  \Jadd(y)=\sum_{i=1}^n C_{i,y_i},\qquad
+  C_{ij}=d(x^i,p_j)+w_{\ell}\max\big(0,\ t+d(x^i,p_j)+d(p_j,q_j)-\ell_j\big),\qquad C_{i,m}=c_{\idle},
+  \label{eq:jadd}
+\end{equation}
+where $c_{\idle}$ is a large constant so that every optimum assigns $\min(n,m)$ pairs. To expose interactions, let $\pi_{ij}=(\pi_{ij}(0),\dots,\pi_{ij}(W))$ be the deterministic shortest timed path $x^i\to p_j\to q_j$ (absent after arrival; idle agents stay put). For two timed paths define the near-conflict count with window $\tau$,
+\begin{equation}
+  \kappa_\tau(\pi,\pi')=\sum_{t=1}^{W}\Big(\mathbf{1}[\pi(t)=\pi'(t)]+\mathbf{1}[\pi(t)=\pi'(t{-}1)\wedge\pi(t{-}1)=\pi'(t)]+\sum_{\delta=1}^{\tau}\mathbf{1}[\pi(t)=\pi'(t{-}\delta)\neq\pi'(t)]\Big)+(\pi\leftrightarrow\pi'),
+  \label{eq:kappa}
+\end{equation}
+counting vertex coincidences, swaps and following within $\tau$ steps in corridors. The coupled objective adds pairwise interactions among the decision's agents and with the fixed paths $\bar\pi_k$ of carrying agents,
+\begin{equation}
+  \Jcpl(y)=\Jadd(y)+w_{\mathrm c}\Big(\sum_{i<k}P_{i y_i,\,k y_k}+\sum_i F_{i y_i}\Big),\qquad
+  P_{ij,kl}=\kappa_\tau(\pi_{ij},\pi_{kl}),\quad F_{ij}=\sum_{k}\kappa_\tau(\pi_{ij},\bar\pi_k).
+  \label{eq:jcpl}
+\end{equation}
+$\Jadd$ is a linear assignment problem (Hungarian, $O(\max(n,m)^3)$). $\Jcpl$ is a quadratic assignment-type problem and NP-hard in general. We solve it exactly with CP-SAT \citep{perron2024cpsat} on the linearisation
+\begin{equation}
+  \min\ \sum_{ij}(C_{ij}+w_{\mathrm c}F_{ij})X_{ij}+w_{\mathrm c}\!\!\sum_{i<k,\ j,l}\!\!P_{ij,kl}Z_{ijkl}
+  \ \ \text{s.t.}\ \ \sum_jX_{ij}=1,\ \ \sum_iX_{ij}\le1\ (j<m),\ \ Z_{ijkl}\Leftrightarrow X_{ij}\wedge X_{kl},
+  \label{eq:ilp}
+\end{equation}
+creating $Z$ only for non-zero $P$. In \cref{sec:exp2} we use $\tau=2$, $w_{\mathrm c}=2$, $w_\ell=0$ and $W=48$ (80 on $32\times32$ maps).
+
+\paragraph{Realised cost.} Neither objective is the quantity we care about. The \emph{realised cost} of a decision $y$ is the total completion time of its assigned tasks when $y$ is executed in the simulator of \cref{sec:mapd-setting} from the same state, averaged over noise realisations with common random numbers:
+\begin{equation}
+  \mathcal C(y)=\E_{w}\Big[\sum_{i:\,y_i\neq\idle}T^{\mathrm{done}}_{y_i}(y,w)\Big].
+  \label{eq:realised}
+\end{equation}
+
+\subsection{Learned cost-to-go (SALT adaptation)}
+\label{sec:learned-setting}
+
+With a fixed low-level controller, SALT's cost-to-go becomes a policy-evaluation target: the expected number of steps for an agent at $s$ to reach $z$ \emph{in traffic and under noise}. We learn one table per map by TD(0) on per-step transitions, initialised at the shortest-path distance so that only the excess delay is learned,
+\begin{equation}
+  \hat\jmath(s,z)\leftarrow\hat\jmath(s,z)+\alpha\big(1+\mathbf{1}[s'\neq z]\,\hat\jmath(s',z)-\hat\jmath(s,z)\big),\qquad \hat\jmath^{(0)}=d,
+  \label{eq:lc}
+\end{equation}
+with data collected on-policy by Hungarian on $\hat\jmath$ plus $\epsilon$-random assignments ($\alpha:0.25\to0.02$, $\epsilon:0.5\to0.05$), mirroring SALT's training scheme. The assignment then uses $C_{ij}=\hat\jmath(x^i,p_j)$.
+
+\subsection{Discrete MBD as an assignment optimiser}
+\label{sec:mbd-setting}
+
+Write a decision as a one-hot array $\mathbf x\in\{0,1\}^{N_v\times K}$. Discrete MBD \citep{lee2026discrete} uses the uniform forward process $q(\mathbf x^{(i)}\mid\mathbf x^{(0)})=\mathrm{Cat}(\mathbf x^{(0)}\bar Q_i)$ with $\bar Q_i=\bar\alpha_iI+(1-\bar\alpha_i)\tfrac1K\mathbf 1\mathbf 1^\top$ and a cosine schedule from $\bar\alpha_0=1$ to $\bar\alpha_M=10^{-3}$ \citep{nichol2021improved}. Each reverse step samples candidates $\mathbf x^{(0)}_s\sim\mathrm{Cat}(\mathbf x^{(i)}\bar Q_i^\top)$, forms the cost-weighted estimate
+\begin{equation}
+  \hat{\mathbf x}^{(0)}=\sum_s\frac{\exp(-J(\mathbf x^{(0)}_s)/\lambda)}{\sum_{s'}\exp(-J(\mathbf x^{(0)}_{s'})/\lambda)}\,\mathbf x^{(0)}_s,\qquad
+  p(\mathbf x^{(i-1)}\mid\mathbf x^{(i)})=\sum_{k}\hat{\mathbf x}^{(0)}_{\cdot k}\,q(\mathbf x^{(i-1)}\mid\mathbf x^{(i)},\mathbf x^{(0)}=e_k),
+  \label{eq:mbd}
+\end{equation}
+draws further samples from $p$, and keeps the best sample of the step ($\lambda=10^{-5}$; budget $=N_{\mathrm{sample}}\times N_{\mathrm{diffuse}}$ evaluations). We use two encodings. \emph{Direct}: $N_v=n$ variables with $K=m+1$ values, and duplicate real tasks penalised by $10^4$ each. \emph{Priority}, the paper's encoding adapted to single-task agents: $N_v=nm$ variables with $K=m$ levels, decoded by visiting pairs $(i,j)$ in increasing level (ties by index) and assigning a pair when both agent and task are free. Every priority sample is therefore feasible. The official solver functions run unmodified inside our \texttt{jax.jit}, with the problem data as traced arguments (\cref{app:env}).
+
+\subsection{MARL formulation}
+\label{sec:marl-setting}
+
+For EPyMARL, one MARL step is one decision epoch (semi-MDP). Agent $i$ observes its own state (position, flags, goal offset), the $K=8$ nearest open tasks (relative pickup and delivery, distances, slack to deadline, age, whether held by itself or another agent), and local density. Its action is $a^i\in\{0,\dots,K\}$, meaning keep the current task or take slot $k$, masked to $0$ for carrying, disabled and padded agents. The team reward is $R_k$. Teams are padded to $N=8$ agents, since EPyMARL needs a fixed team size.
+
+% =====================================================================
+\section{Benchmarks, data and metrics}
+\label{sec:bench}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{maps.png}
+  \caption{Benchmark-B maps (dark: obstacles; blue: pickup cells; orange: delivery stations). Training maps are procedural $12\times12$ and $16\times16$ open, bottleneck, warehouse and dynamic layouts plus MovingAI \texttt{empty-16-16}. The OOD-map pool contains unseen $24\times24$/$32\times32$ maps and MovingAI \texttt{room}, \texttt{maze}, \texttt{random} and a cropped \texttt{warehouse} map \citep{sturtevant2012benchmarks}.}
+  \label{fig:maps}
+\end{figure}
+
+\paragraph{Benchmark A (official SALT grid world).} $11\times30$ grid, $T=100$, $N=7$ agents and 7 targets sampled uniformly from columns 20--29, starts in column~0, $p\in\{0,0.1,0.25\}$, three noise models, goal bonus 0. SALT-Q is trained for 320k episodes ($2.24\times10^8$ interactions) and neural methods for $5{,}000\times64$ episodes. Evaluation uses 50 seeds per trained policy, where each seed fixes starts, targets and the noise stream, with online OT re-assignment every step. These settings were verified against App.~F.1 and Tables~2--4 of the paper and against the code defaults.
+
+\paragraph{Benchmark B (stochastic dynamic MAPD).} Defined in \cref{sec:mapd-setting}; maps in \cref{fig:maps}. Bottleneck maps have one or two single-cell doors with pickups and deliveries in opposite rooms (traffic in both directions). Warehouse maps have one-cell aisles between shelf blocks. Demand is set by a target utilisation $u$ through the Poisson rate $\lambda=uN/\E[\text{service}]$, and the deadline is $\ell_j=r_j+\lceil\sigma_j(d(p_j,q_j)+\bar d_{\mathrm{approach}})\rceil$ with slack $\sigma_j\sim U[1.5,3]$. Every assignment method shares the same PIBT controller, observations, reward and disturbance streams.
+
+\paragraph{Benchmark C (TA-RWARE).} \texttt{tarware-tiny-3agvs-2pickers-partialobs-v1}: 3 AGVs and 2 pickers, 55 masked macro actions, 500 steps. Pick rate $=3600\cdot\text{deliveries}/(5T)$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Benchmark-B scenario splits. Seed ranges are disjoint, all 6{,}800 scenario fingerprints are unique, and the OOD-map pool is disjoint from the training pool. Noise type is independent / zone-correlated / global with probability 0.5 / 0.3 / 0.2. Breakdown rate $\rho\in\{0,0.002,0.005\}$; 2--6 dynamic obstacles on \emph{dynamic} maps.}
+\label{tab:splits}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l r l l l l l l@{}}
+\toprule
+\textbf{Split} & \textbf{Episodes} & \textbf{Maps} & \textbf{Agents} & \textbf{Slip $p$} & \textbf{Init.\ tasks} & \textbf{Utilisation} & \textbf{Horizon} \\
+\midrule
+train / val / ID test & 5{,}000 / 500 / 500 & training pool (49) & 4, 6, 8 & $U[0,0.15]$ & 4--12 & 0.3--0.9 & 200 \\
+OOD noise & 200 & training pool & 4, 6, 8 & $U[0.2,0.3]$ & 4--12 & 0.3--0.9 & 200 \\
+OOD map & 200 & OOD pool (29) & 4, 6, 8 & $U[0,0.15]$ & 4--12 & 0.3--0.9 & 300/400 \\
+OOD agents & 200 & training pool, $16\times16$ & 12, 16, 32 & $U[0,0.15]$ & scaled & 0.3--0.9 & 200 \\
+OOD demand & 200 & training pool & 4, 6, 8 & $U[0,0.15]$ & 12--48 & 1.0--1.5 & 200 \\
+sweep (Exp.~3b) & 864 & 4 fixed maps & 4--24 & $\{0,0.1,0.2\}$ & $N$ & $\{0.5,1,1.5\}$ & 200 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Offline data.} For random, greedy and Hungarian (OT) policies on all train and validation scenarios (and trained MAPPO), we record one semi-MDP transition per decision epoch: agent and task states, previous and new assignment, the action mask $\mathbf{1}[\text{agent available}]\otimes\mathbf{1}[\text{task open}]$, $R_k$ and its five components, the next state, the termination flag, $\Delta_k$, and the scenario ID and seed. This gives about 75 transitions per episode and 1.1M training transitions. Consistency tests check that next state $=$ following state, that durations tile the horizon, and that $\sum_kR_k$ equals the episode return.
+
+\paragraph{Metrics.} With $\mathcal J_{\mathrm{rel}}$ the released tasks, $\mathcal J_{\mathrm{done}}$ the completed ones and $\mathcal J_{\mathrm{due}}=\{j\in\mathcal J_{\mathrm{rel}}:\ell_j<T\}$:
+\begin{align}
+  \text{completion}&=\frac{|\mathcal J_{\mathrm{done}}|}{|\mathcal J_{\mathrm{rel}}|},\qquad
+  \text{throughput}=\frac{|\mathcal J_{\mathrm{done}}|}{T},\qquad
+  \text{flow}=\frac{1}{|\mathcal J_{\mathrm{done}}|}\sum_{j\in\mathcal J_{\mathrm{done}}}\big(T^{\mathrm{done}}_j-r_j\big),\nonumber\\
+  \text{miss}&=\frac{|\{j\in\mathcal J_{\mathrm{due}}:T^{\mathrm{done}}_j>\ell_j\}|}{|\mathcal J_{\mathrm{due}}|},\qquad
+  \text{conflict}=\frac{\sum_t\text{conflicts}_t}{\sum_t|\mathcal M_t|},\qquad
+  \text{gap}=100\,\frac{J(y)-J^\star}{J^\star},\nonumber\\
+  \text{switch}&=\frac{\#\{\text{re-assignments of held tasks}\}}{\#\{\text{tasks ever assigned}\}},\qquad
+  \text{feasible}=1-\frac{\#\{\text{epochs with a repaired proposal}\}}{\#\{\text{epochs}\}}.
+  \label{eq:metrics}
+\end{align}
+An agent is \emph{stuck} if it has a goal and has not moved for 20 steps, and an episode has a \emph{deadlock} if any agent is ever stuck. We also report the censored flow time (unfinished tasks counted to the horizon), the return, and mean/P95 decision latency. For Benchmark A we use SALT's metrics: reach rate, average travel time (time to target, $T$ if unreached) and terminal OT cost $\OT[\lVert\cdot\rVert_1](\mu_T,\nu)$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Methods and provenance. \emph{Official}: upstream code run as released (SALT through a compatibility shim, \cref{app:env}). \emph{Adaptation}: official algorithm on a new problem through our interface. \emph{Independent}: our implementation.}
+\label{tab:methods}
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+\textbf{Category} & \textbf{Methods} & \textbf{Provenance} \\
+\midrule
+Classical & Random, Greedy, Hungarian (with / without reassignment), Sinkhorn OT \citep{cuturi2013sinkhorn} & independent \\
+Congestion-aware & Congestion-aware Hungarian (iterated linearisation of $\Jcpl$) & independent \\
+ & Min-cost flow, unit / traffic edge costs (LifelongTA-style, OR-Tools) & adaptation \citep{zhang2025flow} \\
+ & LifelongTA Greedy / Flow-Unit / Flow-Traffic / Flow-AvgWaiting (C++) & official \\
+OT + RL & SALT-Q, SALT-PPO (grid world); SALT-style learned cost (MAPD) & official / adaptation \\
+MARL & MAPPO, IPPO, QMIX, VDN: SALT-repo versions (A), EPyMARL (B, C) & official / adaptation \\
+Search & Local swap, simulated annealing \citep{kirkpatrick1983sa} warm-started from Hungarian & independent \\
+Sampling (SBO) & Discrete MBD, CEM \citep{rubinstein1999cem}, SA, SMC, LNS \citep{shaw1998lns} (discrete-mbd repo) & official solvers, adapted objective \\
+MAPD & Token Passing, TP with Task Swaps (assignment rules on the shared controller) & independent \citep{ma2017lifelong} \\
+Exact & CP-SAT on \eqref{eq:ilp}, enumeration (tests) & independent \\
+Controller & PIBT with exact BFS distances & independent \citep{okumura2022pibt} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+% =====================================================================
+\section{Reproduction of official baselines}
+\label{sec:repro}
+
+\paragraph{SALT grid world.} \Cref{tab:salt-travel} compares our runs of the official code with Fig.~2 of the paper. SALT methods use the full paper budget (SALT-Q: \saltSeedsQ{} training seed(s) completed so far; SALT-PPO: \saltSeedsPPO). The SALT-repo MARL baselines were run at 20\% of the budget on one seed. A validation run at individual noise, $p=0.1$, showed that this budget already matches the paper's full-budget MAPPO/IPPO/QMIX numbers within 2.8 reach points (MAPPO 82.6 vs.\ 83.9\%, travel 48.2 vs.\ 48.9), while VDN is under-trained (38.0 vs.\ 49.9\%). Across the \saltQcells{} completed SALT-Q cells, travel time is within \saltQmaxAbsDev{} steps of the paper, with 99.7--100\% reach. At $p=0.25$ our SALT-Q is 2.0--2.4 steps \emph{faster} than reported, and the reason is not identified. SALT-PPO (\saltPPOcells{} completed cell(s)) is within \saltPPOmaxAbsDev{} steps. The 1000-batch SALT-PPO validation run reached the 99\% reach milestone after $1.3\times10^7$ interactions and travel time 30.3 vs.\ 30.2. The released code needed a shim (\cref{app:env}): config dataclasses reject a \texttt{device} argument, and \texttt{GoalConditionedTabularQ.assign\_goals\_by\_q} is missing, which we reconstruct as Hungarian on $\min_aQ(s,z,a)$, the rule the official training loop uses.
+
+\begin{table}[!htbp]
+\centering
+\caption{SALT grid world, \textbf{average travel time} $\downarrow$ (ours, shaded; mean$_{\pm\text{std over training seeds}}$, each pooled over 50 evaluation rollouts) vs.\ the paper's Fig.~2 (5 seeds $\times$ 50 rollouts). MARL rows use 20\% of the paper budget.}
+\label{tab:salt-travel}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\fittable{tab_salt_travel}
+\end{table}
+
+\paragraph{LifelongTA.} With the official binary on Warehouse-Small (1000 steps, 1\,s per step, the paper's task and agent files), all twelve throughputs are within \ltaMaxDev\% of Table~1 of the paper (\cref{tab:lta}). The congestion-aware Flow-Traffic advantage over Greedy grows with team size, from +4.2\% at 200 agents to +9.5\% at 600 (paper: +2.4\% and +10.6\%). The planner fills the 1\,s budget with LNS refinement, so absolute throughput depends on the available CPU, and ours ran on a shared host.
+
+\begin{table}[!htbp]
+\centering
+\caption{LifelongTA reproduction (throughput = tasks finished in 1000 steps; Warehouse-Small; 1\,s per step).}
+\label{tab:lta}
+\small
+\fittable{tab_lifelongta}
+\end{table}
+
+\paragraph{Discrete MBD.} We reran Table~I of the paper (UIQP and UPO, $N,K\in\{10,50\}$, $M=100$, 2048 samples) with the official code on 10 instances and one solver seed (paper: 50 $\times$ 5), JAX on CPU and no Gurobi licence. MBD is best or tied-best among the sampling-based optimisers in 7 of 8 settings; SMC is 0.29\% better at UIQP $N=K=50$ (\cref{tab:mbd}). Two discrepancies: Rounded-MBD returns the degenerate all-zero solution (cost 0) in 5 of 8 settings, while the paper reports non-trivial values. And equal evaluation budgets do not mean equal compute: on CPU, UPO $N=K=50$ takes \mbdCpuMBD\,s per instance for MBD versus \mbdCpuSMC\,s for SMC.
+
+\begin{table}[!htbp]
+\centering
+\caption{Discrete MBD Table~I subset: mean cost (lower is better; scale factor per row), official code. $^\dagger$SA and LNS ship with the code but are not in the paper's table. Bold: best of our run.}
+\label{tab:mbd}
+\small
+\fittable{tab_mbd_table1}
+\end{table}
+
+\paragraph{TA-RWARE.} The official heuristic, run with the official episode function and pick-rate formula, is the reference for Benchmark C (\cref{tab:tarware}). The repository publishes no numbers for these configurations. After 2M environment steps (one seed, EPyMARL default hyperparameters, real action masks), all four MARL baselines stay well below the heuristic and even below uniformly random valid actions: pick rate 17.8 (VDN), 14.6 (QMIX), 11.5 (MAPPO) and 6.7 (IPPO), vs.\ 30.4 and 22.2. Their greedy test policies send agents to the same locations, causing 121--178 clashes per episode vs.\ 56 for random actions. TA-RWARE's synchronisation of AGVs and pickers through a 55-way macro-action space is far from solved at this budget.
+
+\begin{table}[!htbp]
+\centering
+\caption{TA-RWARE: official heuristic vs.\ random valid actions (50 episodes) and EPyMARL MARL baselines (final test evaluations).}
+\label{tab:tarware}
+\small
+\fittable{tab_tarware}
+\end{table}
+
+% =====================================================================
+\section{Benchmark results}
+\label{sec:results}
+
+\subsection{Experiment 2: additive versus coupled costs}
+\label{sec:exp2}
+
+\paragraph{Instances.} Five maps (\texttt{open-16}, \texttt{bottleneck-16}, \texttt{warehouse-16}, \texttt{warehouse-24}, MovingAI \texttt{room-32-32-4}), $n\in\{4,8,16\}$ agents at random free cells, $m=1.5n$ random tasks, and 6 instances per cell (30 per $n$). Sampling-based optimisers receive matched budgets of $2{,}048$, $16{,}384$ and $102{,}400$ objective evaluations. Gaps are relative to the best solution found by any method.
+
+\paragraph{Optimisation quality.} On $\Jadd$, Hungarian is exact (verified against enumeration and CP-SAT), Sinkhorn is within 0.2\% and greedy 2.6--4.8\% away (\cref{tab:exp2-add} in the appendix). On $\Jcpl$ (\cref{tab:exp2}, \cref{fig:exp2-budget}), the OT solution's gap grows with density, from 19.6\% at $n=4$ to \gapHungEight\% and \gapHungSixteen\% at $n=8$ and 16. Congestion-aware Hungarian closes only part of it (\gapCongHungSixteen\% at $n=16$). CP-SAT proves optimality for every instance up to $n=8$ (2.2\,s on average) but for only \cpsatProvenSixteen\% at $n=16$ within 120\,s, where it stays \gapCPSATSixteen\% away. Annealing warm-started from Hungarian reaches \gapSASixteen\%, and local swap \gapLSSixteen\% after fewer than 800 evaluations. The official generic samplers start from a uniform prior. Among them MBD with the priority encoding (\gapMBDpSixteen\%) beats direct MBD (\gapMBDdSixteen\%), SMC, generic SA and LNS, but CEM with the same priority encoding is better (\gapCEMpSixteen\%).
+
+\begin{table}[!htbp]
+\centering
+\caption{Experiment 2, coupled objective $\Jcpl$ ($w_{\mathrm c}=2$, $\tau=2$): gap to the best known solution (\%, mean$_{\pm\text{std}}$ over 30 instances per $n$) and median wall time at $n=16$. CPU methods ran single-threaded; SBO solvers on the GPU. Local swap stops at a local optimum (evaluations used are listed).}
+\label{tab:exp2}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\fittable{tab_exp2_gaps}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{exp2_gap_vs_budget.png}
+  \caption{Gap to the best known $\Jcpl$ solution vs.\ objective evaluations. Horizontal lines: Hungarian, congestion-aware Hungarian and CP-SAT (120\,s). Warm-started domain-specific SA (orange) dominates every generic sampler at every budget.}
+  \label{fig:exp2-budget}
+\end{figure}
+
+\paragraph{Realised cost.} We executed the solutions in the simulator from the same initial state, with 8 noise seeds and $p\in\{0,0.1,0.25\}$, using common random numbers. \Cref{tab:exp2-real} reports realised total completion time \eqref{eq:realised} relative to Hungarian. Optimising the coupled surrogate does \emph{not} translate into realised gains. The exact $\Jcpl$ optimum is 2.9--3.7\% \emph{worse} than Hungarian at $n=8$ and at most 1.2\% better at $n=16$. MBD's $\Jcpl$ solutions are 2.2--4.5\% worse at $n\in\{8,16\}$. \Cref{tab:exp2-corr} explains why. Across the candidate solutions of an instance, $\Jcpl$ has a rank correlation of about $-0.09$ to $0.36$ with realised cost, $\Jadd$ about 0.13--0.51, and the plain sum of full path lengths $\sum_i d(x^i,p_{y_i})+d(p_{y_i},q_{y_i})$ about 0.51--0.91. The term that classical OT omits and that matters most is the \emph{delivery leg}, not congestion. Interaction-only delay is small: realised completion exceeds the shortest-path ideal by \delayFourZero\% at $n=4$ and \delaySixteenZero\% at $n=16$ without noise (16\% on the bottleneck map). Noise dominates, and it is amplified by interaction (\cref{tab:exp2-delay}): at $p=0.25$ the excess grows from \delayFourHigh\% to \delaySixteenHigh\%, more than the sum of the two effects.
+
+\begin{table}[!htbp]
+\centering
+\caption{Realised total completion time relative to the Hungarian ($\Jadd$-optimal) assignment, in \% (negative = better; bold if $<-0.5$). Mean over 30 instances $\times$ 8 noise seeds per $n$.}
+\label{tab:exp2-real}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\fittable{tab_exp2_realized}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Spearman rank correlation between a surrogate and the realised cost, computed per instance across the six non-random candidate solutions and averaged over instances.}
+\label{tab:exp2-corr}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\fittable{tab_exp2_corr}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Realised total completion time of the Hungarian assignment in excess of the sum of its shortest-path lengths (\%): delay caused by interactions ($p=0$) and by noise $\times$ interactions ($p>0$).}
+\label{tab:exp2-delay}
+\small
+\fittable{tab_exp2_delay}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.92\linewidth]{fail_exp2_bottleneck.png}
+  \caption{Qualitative example (bottleneck map, $n=8$). Hungarian (left) routes many agents through the single bottom door at nearly the same time ($\Jcpl=201$). The CP-SAT optimum of $\Jcpl$ (right) staggers them at the price of longer travel ($\Jadd$ 21$\to$46). In the simulator, PIBT resolves most of the predicted conflicts by short waits, so the extra travel is not repaid.}
+  \label{fig:exp2-qual}
+\end{figure}
+
+\subsection{Experiment 3: dynamic task allocation}
+\label{sec:exp3}
+
+\Cref{tab:exp3} reports all policies on the 500 ID-test scenarios. $\Delta$ columns are paired differences against Hungarian on the same scenarios (95\% CI), which common random numbers make tight. The methods that re-solve a global matching (Hungarian, Sinkhorn, both flows, TPTS) are statistically tied in throughput: the system is demand-limited at training utilisations, and every reasonable policy completes about 90\% of released tasks. Reassignment matters: freezing assignments costs \idNoReassign{} steps of flow time, and TP, which neither reassigns nor matches globally, loses \idTp{}. The traffic-aware flow is the only policy that improves on Hungarian's flow time (\idFlowTraffic{}, CI touching zero), mostly on warehouse maps. The surrogate-driven methods (congestion-aware Hungarian, local swap on $\Jcpl$) reduce deadline misses through the lateness term but lengthen flow time. They are worse than Hungarian on bottleneck maps (+1.0 steps) and under correlated or global noise (+0.6), where the deterministic surrogate mis-predicts timing.
+
+\begin{table}[!htbp]
+\centering
+\caption{Experiment 3, ID test (500 scenarios; mean over scenarios). Thr.\ = throughput, Flow = average flow time of completed tasks, Miss = deadline miss rate, Confl.\ = attempted-conflict rate. $\Delta$Thr.\ ($\times10^{-3}$ task/step) and $\Delta$Flow (steps, censored) are paired differences vs.\ Hungarian with 95\% CI.}
+\label{tab:exp3}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\fittable{tab_exp3_id}
+\end{table}
+
+\paragraph{Optimisers in the loop.} \Cref{tab:exp3-search} runs the sampling-based and exact optimisers inside the dynamic loop on 200 ID scenarios, with 5{,}120 evaluations per decision for the samplers and 1\,s for CP-SAT.
+
+\begin{table}[!htbp]
+\centering
+\caption{Optimisers on $\Jcpl$ inside the dynamic loop (ID-test subset; paired vs.\ Hungarian on the same scenarios). Latency is per decision, including first-call JIT compilation in P95 for the GPU solvers.}
+\label{tab:exp3-search}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\fittable{tab_exp3_search}
+\end{table}
+
+\paragraph{Congestion and arrival-rate sweep.} \Cref{tab:sweep,fig:sweep} vary agent density (4--24 agents) and utilisation (0.5--1.5) on four fixed maps, with 6 repetitions at each of three noise levels (\sweepScenarios{} scenarios). Pooling the 18 scenarios of a cell and pairing each policy with Hungarian, only \sweepSigBetter{} of \sweepTests{} policy--cell comparisons are significantly better than Hungarian, all by at most \sweepSigBetterMax\%. That is fewer than the roughly 11 such outcomes expected by chance alone at a two-sided 5\% level. Two of them are traffic-aware flow on the 24-agent warehouse ($+2.1\%$ at utilisation 1.0 and 1.5), consistent with LifelongTA's finding that traffic-aware costs pay off under congestion. Single noise levels can show larger gains (up to $+7.8\%$ for congestion-aware Hungarian on the bottleneck map with 24 agents, $p=0.1$), but they vanish when pooled ($+2.4\%$, not significant). Significant \emph{losses} are common: congestion-aware Hungarian and local swap are worse than Hungarian in \sweepWorseCong{} and \sweepWorseLS{} cells, greedy in \sweepWorseGreedy{} and TP in \sweepWorseTP{}. Stuck agents and attempted conflicts grow with density, but they do not translate into assignment-dependent throughput differences in this regime.
+
+\begin{table}[!htbp]
+\centering
+\caption{Sweep at utilisation 1.5: Hungarian (mean over the 18 scenarios of the cell) vs.\ the best other policy, with paired relative throughput difference pooled over repetitions and noise levels (95\% CI; \checkmark{} = significant).}
+\label{tab:sweep}
+\scriptsize
+\fittable{tab_sweep}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{exp3b_sweep_relative_throughput.png}
+  \caption{Throughput relative to Hungarian (\%) vs.\ number of agents, per map and utilisation ($p=0.1$).}
+  \label{fig:sweep}
+\end{figure}
+
+\subsection{SALT under coupled dynamics}
+\label{sec:salt-coupled}
+
+We keep the official grid, noise model, targets, rollout functions and checkpoints, and replace only the grid class by one that enforces physical blocking: \eqref{eq:resolve} with frozen arrived agents as obstacles. Targets and starts are distinct cells. We compare: SALT-Q trained decoupled, with learned-cost or Manhattan OT; SALT-PPO trained decoupled; SALT-Q retrained on coupled experience (a copy of the official training loop with blocking inserted); and Manhattan OT with the PIBT controller as an explicitly coupled reference.
+
+\begin{table}[!htbp]
+\centering
+\caption{SALT under physical blocking (individual noise, $p=0.1$, 50 evaluation seeds per trained policy; mean$_{\pm\text{std over training seeds}}$ where several exist).}
+\label{tab:salt-coupled}
+\scriptsize
+\fittable{tab_salt_coupled}
+\end{table}
+
+\Cref{tab:salt-coupled} shows that SALT generalises across fleet sizes in the decoupled grid (100\% reach at $N=7$, 14 and 21, as the paper claims), but under blocking its reach falls to \scCplSeven, \scCplFourteen{} and \scCplTwentyOne\%. SALT-PPO, whose policy and critic are neural, degrades the same way (\scPPOSeven, \scPPOFourteen{} and \scPPOTwentyOne\%), so the failure is not specific to tabular learning. Learned-cost OT is only marginally better than Manhattan OT. Retraining $\hat\jmath$ on coupled experience does not recover performance (\scRetrainTwentyOne\% at $N=21$) and slightly hurts the decoupled case: a per-agent $\hat\jmath(s,z)$ cannot represent where the \emph{other} agents will be. The explicitly coupled controller helps only modestly (\scPibtTwentyOne\%). The failure is structural (\cref{fig:salt-fail}): agents that arrive first freeze on their targets and wall off the remaining ones, so the \emph{order} of arrivals becomes part of the decision, which a static OT assignment cannot express. Noise interacts non-monotonically with coupling (\cref{tab:salt-coupled-noise}): with no noise the deterministic greedy policies stay stuck behind frozen agents forever (reach \scZeroNoiseFourteen\% at $N=14$), while random slips sometimes free them.
+
+\begin{table}[!htbp]
+\centering
+\caption{Effect of the slip probability under coupling ($N=14$, seed-0 checkpoints).}
+\label{tab:salt-coupled-noise}
+\small
+\fittable{tab_salt_coupled_noise}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fail_salt_coupled.png}
+  \caption{Failure case: SALT-Q trained on decoupled dynamics, deployed with blocking ($N=14$). Agents that arrived first (green) freeze on their targets and block access to the remaining targets; red agents never arrive.}
+  \label{fig:salt-fail}
+\end{figure}
+
+\subsection{Learned cost-to-go and MARL}
+\label{sec:learned}
+
+\paragraph{SALT-style learned cost.} After 5{,}000 training episodes, the learned $\hat\jmath$ \eqref{eq:lc} exceeds the shortest-path distance by only 0.02--0.12 steps on visited pairs (largest on warehouse maps). This is far below the roughly 0.1 steps per step travelled that the noise alone adds, because each $(s,z)$ pair is visited only a few times per map: the sample complexity of tabular SALT-style learning. Its decisions therefore stay close to Hungarian's (\cref{tab:exp3}), and by construction it cannot transfer to unseen maps (it falls back to BFS distance on the OOD-map split).
+
+\paragraph{MARL on MAPD.} EPyMARL agents (115k parameters, RNN, 1M decision steps, 3 seeds) are evaluated in our harness on the ID test (\cref{tab:marl}). The policy-gradient methods learned no coordination. With greedy (test-mode) action selection, every MAPPO and IPPO seed chooses action~1, ``take the nearest open task'', for 100\% of available agents (checked on ID scenarios). Their six checkpoints therefore behave identically, which explains the zero spread in \cref{tab:marl}. The result is a myopic nearest-task rule: throughput 2\% below Hungarian, flow time 2.3 steps longer, and only 38\% of decisions feasible, because agents keep claiming the same task and the simulator's closest-wins repair has to arbitrate. QMIX spreads its choices (65\% nearest task) and is more often feasible (56\%) but no better. VDN is unstable across seeds (flow time $39.5\pm11.0$, switch rate $1.8\pm1.4$). MARL policies also cannot be applied to the 12--32-agent OOD split without retraining, since team size is fixed.
+
+\begin{table}[!htbp]
+\centering
+\caption{MARL baselines on Benchmark-B ID test (mean$_{\pm\text{std over training seeds}}$), with Hungarian and TPTS for reference.}
+\label{tab:marl}
+\small
+\fittable{tab_marl_mapd}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{marl_curves_mapd.png}
+  \caption{EPyMARL learning curves on Benchmark B (test evaluations on training-distribution scenarios during training): return, throughput and feasible-assignment rate vs.\ decision steps. The feasible-assignment rate stays near 0.3--0.6: decentralised agents keep claiming the same task.}
+  \label{fig:marl-curves}
+\end{figure}
+
+\subsection{Out-of-distribution generalisation}
+\label{sec:ood}
+
+\begin{table}[!htbp]
+\centering
+\caption{Out-of-distribution evaluation (200 scenarios per OOD split). MARL policies are trained for $\le8$ agents and are not applicable (n/a) to the OOD-agents split. n/r: not run; building $\Jcpl$ is $O((nm)^2)$ per decision, which is impractical for 12--32 agents (\cref{tab:scaling}).}
+\label{tab:ood}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\fittable{tab_ood}
+\end{table}
+
+\Cref{tab:ood} reports throughput and deadline misses on the four OOD splits, and \cref{tab:ood-paired} (appendix) the paired flow-time differences with respect to Hungarian. Methods without learned components do not ``generalise'' or fail to: their absolute numbers move with the harder conditions. But two OOD conditions change the \emph{ranking}. Under overload (OOD demand, utilisation 1.0--1.5), the two $\Jcpl$-driven methods lose about 6.5\% throughput relative to Hungarian (paired $\Delta$ of $-0.023$ and $-0.024$ task/step), because trading travel distance for predicted conflicts is most costly when every agent is busy. With denser fleets (OOD agents, 12--32 agents on $16\times16$ maps), the gap of non-global or non-reassigning rules widens (TP $-6.0\%$, greedy $-3.8\%$, Hungarian without reassignment $-1.7\%$), while traffic-aware flow gains $+0.7\%$. The tabular learned cost matches Hungarian on unseen maps, where it falls back to the BFS distance, and is slightly better under overload. MARL policies cannot be evaluated on the OOD-agents split, since they are trained for at most 8 agents.
+
+\subsection{Experiment 5: computational efficiency and scalability}
+\label{sec:exp5}
+
+\begin{table}[!htbp]
+\centering
+\caption{Scalability on 32$\times$32 maps (8 instances per $n$, single process, CPU). $^\ddagger$At $n=64$ only additive methods are run, since building $\Jcpl$ is $O((nm)^2)$; the last row gives its construction time. GPU timings of the SBO solvers are in \cref{tab:exp2,app:env}.}
+\label{tab:scaling}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\fittable{tab_scaling}
+\end{table}
+
+\Cref{tab:scaling,fig:scaling} show that the OT solvers are effectively free: Hungarian takes 0.3\,ms at $n=64$ and Sinkhorn 60\,ms. At a matched budget of 10k evaluations on $\Jcpl$ with $n=32$, local swap reaches a 1.2\% gap in 0.2\,s and domain-specific SA 1.8\% in 1.5\,s, while the generic samplers with the direct encoding collapse (MBD 188\%, CEM over 7{,}000\%, generic SA 334\%). CP-SAT already times out at $n=16$. Building the pairwise interaction matrix, not solving, dominates the cost of coupled objectives as $n$ grows.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.85\linewidth]{exp5_scaling.png}
+  \caption{Median decision latency (left) and gap on $\Jcpl$ (right) vs.\ number of agents.}
+  \label{fig:scaling}
+\end{figure}
+
+\subsection{Failure cases}
+\label{sec:failures}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.55\linewidth]{fail_mapd_deadlock.png}
+  \caption{Controller failure in Benchmark B. A broken-down agent (purple) blocks agent~4's only distance-reducing move. PIBT ranks moves by the static BFS distance, so stepping away never scores better than waiting, and agent~4 (red) stalls indefinitely; agent~5, whose goal is agent~4's cell, stalls behind it. No assignment method can fix this.}
+  \label{fig:deadlock}
+\end{figure}
+
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Static-heuristic deadlocks behind long-lived obstacles} (\cref{fig:deadlock}). 23--53\% of ID episodes contain an agent stuck for $\ge$20 steps, rising with fleet size (4$\to$8 agents) and highest on \emph{dynamic} maps (48\%) and with breakdowns (40\% vs.\ 28\%). The stuck fraction of agent-steps stays small (0.2--1.3\%).
+  \item \textbf{Arrival-order walls under coupling} (\cref{fig:salt-fail}). OT assigns \emph{who goes where}, not \emph{in which order}. Frozen agents make the remaining targets unreachable.
+  \item \textbf{Miscalibrated deterministic surrogates} (\cref{sec:exp2}). Optimising predicted conflicts trades real travel for conflicts the controller would have resolved cheaply.
+  \item \textbf{Uncoordinated decentralised assignments}. MAPPO and IPPO collapse to ``take the nearest task'', so 62\% of their decisions need repair. VDN is unstable, and on TA-RWARE all MARL baselines clash 2--3$\times$ more than random actions.
+  \item \textbf{Exact solvers stop scaling} at about 16 agents on $\Jcpl$, and generic samplers degrade with dimension at fixed budget.
+  \item \textbf{Learned costs do not transfer}. Tabular $\hat\jmath$ is map-specific, and MARL is tied to its team size.
+\end{enumerate}
+
+% =====================================================================
+\section{Research gap}
+\label{sec:gap}
+
+\begin{finding}{Q1. When does classical OT become insufficient?}
+Not where it is usually expected. In the dynamic benchmark at training utilisations, OT-type global matching with reassignment is statistically tied with every alternative we tested (\cref{tab:exp3}), and across the congestion sweep only \sweepSigBetter{} of \sweepTests{} paired comparisons beat Hungarian significantly, by at most \sweepSigBetterMax\% (\cref{tab:sweep}). OT becomes insufficient (i)~when the cost it uses omits the delivery leg, i.e.\ the completion-time structure of the task (\cref{tab:exp2-corr}); (ii)~when arrivals interact through \emph{ordering}, as in SALT under blocking (\cref{tab:salt-coupled}); and (iii)~when noise and congestion compound (\cref{tab:exp2-delay}: interaction-only delay of \delayFourZero--\delaySixteenZero\% grows to \delayFourHigh--\delaySixteenHigh\% at $p=0.25$). A deterministic, additive, order-free transport cost cannot express any of the three.
+\end{finding}
+
+\begin{finding}{Q2. Does congestion-aware optimisation solve the problem?}
+No. Optimising a deterministic space--time conflict surrogate to proven optimality makes realised completion time up to 3.7\% \emph{worse} (\cref{tab:exp2-real}). The surrogate's rank correlation with realised cost is near zero, In the dynamic loop, surrogate-driven methods lengthen flow time on bottleneck maps and under correlated noise, lose about 6.5\% throughput under overload (\cref{tab:ood}), and are significantly worse than Hungarian in \sweepWorseCong{} sweep cells. Separable traffic-aware edge costs (LifelongTA-style flow) are the only congestion-aware variant that never hurts, and they gain little at our scales. LifelongTA's own +9.5\% at 600 agents shows that their benefit appears only in very dense fleets. The missing ingredient is a \emph{calibrated, stochastic} model of interaction cost.
+\end{finding}
+
+\begin{finding}{Q3. Does learned cost-to-go improve long-term decisions?}
+Not in the forms tested. A SALT-style tabular $\hat\jmath$ learns only 0.02--0.12 steps of excess delay from 5{,}000 episodes, too sample-inefficient to change decisions, and it is map-specific. Retraining SALT's cost-to-go on coupled experience does not recover coupled performance. End-to-end MARL does not learn them either: MAPPO and IPPO collapse to a deterministic nearest-task rule (identical across all six checkpoints), with only 38\% of decisions feasible. QMIX and VDN are no better. On TA-RWARE all four MARL baselines stay below random valid actions after 2M steps. MARL is also tied to a fixed team size.
+\end{finding}
+
+\begin{finding}{Q4. How does SALT perform under coupled agent dynamics?}
+It degrades monotonically with fleet size (\scCplSeven/\scCplFourteen/\scCplTwentyOne\% reach at $N=7/14/21$ vs.\ 100\%), travel time rises by 7--19 steps, and the degradation is worst without noise (\scZeroNoiseFourteen\% at $N=14$, $p=0$). Neither retraining on coupled data nor an explicitly coupled controller with OT fixes it (\scRetrainTwentyOne\% and \scPibtTwentyOne\% at $N=21$). The separation bound \eqref{eq:separation} has no term for the population interactions that cause it.
+\end{finding}
+
+\begin{finding}{Q5. Does Discrete MBD outperform classical search under matched budgets?}
+On unconstrained integer programs, against other generic samplers: yes (best in 7/8 settings, \cref{tab:mbd}). On assignment objectives: no. At 102k evaluations on $\Jcpl$ with $n=16$, MBD is \gapMBDpSixteen\% (priority) and \gapMBDdSixteen\% (direct) from the best solution, CEM with the same priority encoding \gapCEMpSixteen\%, and annealing warm-started from Hungarian \gapSASixteen\%, with local swap at \gapLSSixteen\% after fewer than 800 evaluations. At $n=32$ with 10k evaluations, direct MBD is 188\% away. Wall-clock comparisons favour MBD only on a GPU (about 0.01--0.36\,s per solve). And because the surrogate itself is miscalibrated, a better $\Jcpl$ optimum does not yield a better realised outcome.
+\end{finding}
+
+\begin{finding}{Q6. Which failure cases remain unresolved?}
+(1)~Controller deadlocks behind broken-down agents and dynamic obstacles. (2)~Order-dependent target occupancy, which no static assignment captures. (3)~The noise--congestion interaction, which no deterministic surrogate captures and no decoupled cost-to-go represents. (4)~Feasibility of decentralised learned assignments. (5)~Scalability of exact coupled optimisation beyond about 16 agents. (6)~Transfer of learned costs across maps and team sizes. Together they point to the need for a \emph{stochastic, interaction-aware transport cost that is cheap to evaluate, respects feasibility by construction, and generalises across maps and fleet sizes}. This report does not propose such a method.
+\end{finding}
+
+% =====================================================================
+\section{Limitations}
+\label{sec:limits}
+
+The host was shared with other heavy jobs. Networks were trained on CPU, latencies carry contention noise, and the time-limited LifelongTA runs depend on available CPU. Several learned baselines use fewer seeds or less budget than their papers: the SALT-repo MARL baselines use 20\% of the budget on one seed, and EPyMARL uses 1M decision steps. The large-map LifelongTA experiments and the Discrete MBD heterogeneous-MRTA benchmark (not included in its repository) were not reproduced. TP and TPTS are reproduced as assignment rules on our controller, not with their original reservation-based planners. The coupled surrogate $\Jcpl$ is one reasonable choice among many; its miscalibration is an empirical finding about this surrogate, not a theorem about all congestion models. Cells shown in red (\pend) depend on runs still in progress and are filled in by re-running \texttt{scripts/build\_latex\_report.py}.
+
+\bibliography{bench}
+\bibliographystyle{plainnat}
+
+% =====================================================================
+\newpage
+\appendix
+
+\section{Environment, deviations and device placement}
+\label{app:env}
+
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item \textbf{Repositories} (unmodified under \texttt{external/}): SALT @09a4bd45, EPyMARL @cbc38c09, TA-RWARE @6109c33f, LifelongTA @5d6a5202, discrete-mbd @04898e78, OptiFlow @d54ad736, QDFM @35ebe68c.
+  \item \textbf{SALT shim.} The driver passes \texttt{device} (and \texttt{early\_stop\_reach\_window\_batches}) to config dataclasses that do not declare them, and calls a missing \texttt{assign\_goals\_by\_q}. Our shim makes the dataclasses tolerant and supplies the method as Hungarian on $\min_aQ$. Several scripts named in the README are absent from the snapshot.
+  \item \textbf{EPyMARL.} Custom \texttt{MultiAgentEnv} adapters expose real action masks (the stock \texttt{gymma} wrapper marks every action available) and gymnasium-style resets. Replay buffers are reduced to fit memory, and checkpoints are saved every 100k (MAPD) / 200k (TA-RWARE) steps so that the final model lies within one interval of $t_{\max}$.
+  \item \textbf{LifelongTA.} LEMON 1.3.1 built from source with CMake 3.27 (CMake 4 rejects its policies); out-of-source build.
+  \item \textbf{Discrete MBD.} Official \texttt{uv.lock} environment. For our objectives the unjitted official solver function runs inside our own \texttt{jax.jit}, with problem data as traced arguments, to avoid one compilation per instance.
+  \item \textbf{Device placement} (measured on the shared GPU): official MBD / MBD-priority / CEM / SMC on $\Jcpl$ with $n=16$ and 102k evaluations take 3.77 / 89.6 / 4.05 / 0.46\,s per solve on one CPU thread and 0.010 / 0.33 / 0.014 / 0.019\,s on the GPU. SALT-PPO and EPyMARL training are not faster on the GPU (22.5 vs.\ 22.3\,s; 131 vs.\ 71\,s), so all networks were trained on CPU.
+\end{itemize}
+
+\section{Verification}
+\label{app:verify}
+
+92 automated tests check: exact BFS distances; PIBT conflict-freedom on 200 random states; single-agent timing equal to the BFS distance; deadline and late-penalty accounting; full-stall noise blocking all motion; global noise identical across agents; a per-step invariant check over 9 policies $\times$ 3 scenarios with breakdowns (no collisions, no agent on a dynamic obstacle, the monotone task state machine \eqref{eq:task-fsm}, no delivery without pickup, no duplicate assignment, reward $=\sum$ components $=\sum$ step rewards); determinism and common random numbers; assignment-validation counters; Hungarian $=$ enumeration on $\Jadd$; CP-SAT $=$ enumeration on $\Jcpl$; JAX objective $=$ NumPy objective for both encodings; feasibility of the padded official solvers; cross-split leakage; and offline-dataset consistency.
+
+\section{Additional results}
+\label{app:more}
+
+\begin{table}[!htbp]
+\centering
+\caption{Experiment 2, additive objective $\Jadd$: gap to the optimum (\%).}
+\label{tab:exp2-add}
+\small
+\fittable{tab_exp2_additive}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{SALT grid world, \textbf{reach rate} (\%) $\uparrow$, ours (shaded) vs.\ paper Fig.~6.}
+\label{tab:salt-reach}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\fittable{tab_salt_reach}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Paired flow-time difference vs.\ Hungarian per OOD split (steps, censored; negative = better). n/a and n/r as in \cref{tab:ood}.}
+\label{tab:ood-paired}
+\scriptsize
+\fittable{tab_ood_paired}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{salt_heatmaps.png}
+  \caption{SALT grid world: average travel time, our reproduction (left) vs.\ the paper's Fig.~2 (right).}
+  \label{fig:salt-heat}
+\end{figure}
+
+\section{Reproducibility}
+\label{app:repro}
+
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item Installation: \texttt{bash scripts/install.sh} (repositories at fixed commits, three Python environments, LEMON and LifelongTA build, datasets, tests).
+  \item Every experiment command is listed in \texttt{configs/experiments.yaml}. Raw outputs are in \texttt{results/raw/}, tables in \texttt{results/tables/}.
+  \item This document: \texttt{python scripts/build\_latex\_report.py \&\& cd reports/latex \&\& latexmk -pdf benchmark\_report.tex}.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l ccccc ccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{\textbf{Throughput (task/step)} $\uparrow$} & \multicolumn{5}{c}{\textbf{Deadline miss rate} $\downarrow$} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+\textbf{Policy} & ID test & OOD noise & OOD map & OOD agents & OOD demand & ID test & OOD noise & OOD map & OOD agents & OOD demand \\
+\midrule
+Random & 0.181 & 0.155 & 0.090 & 0.468 & 0.224 & 0.279 & 0.487 & 0.227 & 0.306 & 0.814 \\
+Greedy & 0.194 & 0.177 & 0.096 & 0.525 & 0.348 & 0.120 & 0.279 & 0.094 & 0.138 & 0.597 \\
+Token Passing (TP) & 0.193 & 0.176 & 0.095 & 0.513 & 0.354 & 0.137 & 0.300 & 0.107 & 0.178 & 0.601 \\
+TP with Task Swaps (TPTS) & 0.197 & 0.181 & 0.097 & 0.543 & 0.352 & 0.106 & 0.235 & 0.091 & 0.107 & 0.593 \\
+Hungarian (OT, re-solve) & 0.197 & 0.181 & 0.097 & 0.545 & 0.352 & 0.104 & 0.224 & 0.083 & 0.104 & 0.591 \\
+Sinkhorn OT & 0.197 & 0.180 & 0.097 & 0.542 & 0.354 & 0.110 & 0.235 & 0.089 & 0.109 & 0.568 \\
+Min-cost flow, unit (LifelongTA-style) & 0.197 & 0.181 & 0.098 & 0.542 & 0.352 & 0.105 & 0.227 & 0.085 & 0.106 & 0.561 \\
+Min-cost flow, traffic (LifelongTA-style) & 0.198 & 0.181 & 0.097 & 0.549 & 0.351 & 0.102 & 0.227 & 0.086 & 0.099 & 0.559 \\
+Congestion-aware Hungarian & 0.196 & 0.179 & 0.097 & n/r & 0.329 & 0.093 & 0.198 & 0.074 & n/r & 0.413 \\
+Local swap on $J_{\mathrm{cpl}}$ (2k) & 0.197 & 0.179 & 0.097 & n/r & 0.328 & 0.092 & 0.200 & 0.074 & n/r & 0.419 \\
+SALT-style learned cost (s0) & 0.197 & 0.181 & 0.097 & 0.544 & 0.356 & 0.102 & 0.228 & 0.083 & 0.103 & 0.571 \\
+EPyMARL MAPPO (s0) & 0.193 & 0.176 & 0.096 & n/a & 0.345 & 0.153 & 0.289 & 0.125 & n/a & 0.604 \\
+EPyMARL IPPO (s0) & 0.193 & 0.176 & 0.096 & n/a & 0.345 & 0.153 & 0.289 & 0.125 & n/a & 0.604 \\
+\bottomrule
+\end{tabular}

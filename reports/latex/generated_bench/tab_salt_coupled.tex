@@ -1,0 +1,22 @@
+\begin{tabular}{@{}l c ccc ccc@{}}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{Reach rate (\%)} $\uparrow$} & \multicolumn{3}{c}{\textbf{Travel time} $\downarrow$} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+\textbf{Method} & \textbf{Dynamics} & $N{=}7$ & $14$ & $21$ & $N{=}7$ & $14$ & $21$ \\
+\midrule
+SALT-Q (trained decoupled, learned-cost OT) & decoupled & 100.0$_{\pm0.0}$ & 100.0$_{\pm0.0}$ & 100.0$_{\pm0.0}$ & 30.8$_{\pm0.1}$ & 30.2$_{\pm0.0}$ & 29.7$_{\pm0.0}$ \\
+ & coupled & 93.1$_{\pm0.5}$ & 86.0$_{\pm0.6}$ & 77.1$_{\pm1.9}$ & 37.2$_{\pm0.3}$ & 44.2$_{\pm0.3}$ & 50.5$_{\pm1.5}$ \\
+\addlinespace[2pt]
+SALT-Q policy + Manhattan OT & decoupled & 99.9$_{\pm0.2}$ & 100.0$_{\pm0.0}$ & 100.0$_{\pm0.0}$ & 31.1$_{\pm0.2}$ & 30.7$_{\pm0.2}$ & 30.4$_{\pm0.2}$ \\
+ & coupled & 92.5$_{\pm0.7}$ & 83.5$_{\pm1.1}$ & 75.3$_{\pm0.7}$ & 38.0$_{\pm0.5}$ & 45.9$_{\pm0.7}$ & 51.9$_{\pm0.4}$ \\
+\addlinespace[2pt]
+SALT-PPO (trained decoupled) & decoupled & 100.0$_{\pm0.0}$ & 100.0$_{\pm0.0}$ & 100.0$_{\pm0.0}$ & 30.0$_{\pm0.1}$ & 29.6$_{\pm0.0}$ & 29.3$_{\pm0.0}$ \\
+ & coupled & 95.1$_{\pm0.9}$ & 87.0$_{\pm1.2}$ & 76.4$_{\pm0.5}$ & 35.8$_{\pm0.4}$ & 43.4$_{\pm1.0}$ & 51.2$_{\pm0.5}$ \\
+\addlinespace[2pt]
+SALT-Q trained on coupled experience & decoupled & 98.7$_{\pm0.9}$ & 98.9$_{\pm0.7}$ & 99.0$_{\pm0.5}$ & 34.3$_{\pm0.3}$ & 33.0$_{\pm0.9}$ & 32.1$_{\pm0.4}$ \\
+ & coupled & 91.3$_{\pm1.4}$ & 84.1$_{\pm0.9}$ & 77.4$_{\pm0.7}$ & 40.9$_{\pm0.8}$ & 46.8$_{\pm0.5}$ & 51.2$_{\pm0.4}$ \\
+\addlinespace[2pt]
+Manhattan OT + PIBT (coupling-aware) & coupled & 95.4 & 88.4 & 83.4 & 35.6 & 41.1 & 45.8 \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}

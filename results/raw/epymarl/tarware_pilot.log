@@ -1,0 +1,4 @@
+rc=0 51.5min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/tarware_pilot/tarware__mappo__s0.log
+rc=0 46.0min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/tarware_pilot/tarware__ippo__s0.log
+rc=0 23.6min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/tarware_pilot/tarware__qmix__s0.log
+rc=0 21.2min /mnt/data1/diffusion/rl/results/raw/epymarl/logs/tarware_pilot/tarware__vdn__s0.log

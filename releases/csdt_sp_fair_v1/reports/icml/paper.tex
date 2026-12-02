@@ -1,0 +1,1250 @@
+%%%%%%%% ICML 2026 SUBMISSION %%%%%%%%%%%%%%%%%
+\documentclass{article}
+
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+
+% Initial blind version submitted for review:
+\usepackage{icml2026}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage[capitalize,noabbrev]{cleveref}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% THEOREMS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% NOTATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\nb}{\mathrm{nb}}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\Y}{\mathcal{Y}}
+\newcommand{\Poly}{\mathcal{P}}
+\newcommand{\parked}{\star}
+\newcommand{\Ev}{E^{\mathrm{v}}}
+\newcommand{\Ep}{E^{\mathrm{p}}}
+\newcommand{\Eh}{E^{\mathrm{h}}}
+\newcommand{\bv}{\beta_{\mathrm{v}}}
+\newcommand{\bp}{\beta_{\mathrm{p}}}
+\newcommand{\bh}{\beta_{\mathrm{h}}}
+\newcommand{\Jb}{J_{\beta}}
+\newcommand{\Jt}{\widetilde{J}}
+\newcommand{\method}{CSDT-SP}
+\newcommand{\pmsmall}[1]{{\scriptsize$\pm$#1}}
+% expandable input for table bodies (LaTeX's \input is not expandable inside tabular)
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother
+
+\icmltitlerunning{Controller-Consistent Stochastic Transport for Coupled Multi-Agent Assignment}
+
+\input{generated/numbers.tex}
+\begin{document}
+
+\twocolumn[
+  \icmltitle{Controller-Consistent Stochastic Transport \\
+    for Coupled Multi-Agent Task Assignment}
+
+  \icmlsetsymbol{equal}{*}
+
+  \begin{icmlauthorlist}
+    \icmlauthor{Anonymous Authors}{anon}
+  \end{icmlauthorlist}
+
+  \icmlaffiliation{anon}{Anonymous Institution}
+  \icmlcorrespondingauthor{Anonymous Authors}{anonymous@example.com}
+
+  \icmlkeywords{multi-agent systems, optimal transport, task assignment, Fokker--Planck, quadratic assignment, pickup and delivery}
+
+  \vskip 0.3in
+]
+
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+  Assigning tasks by optimal transport is optimal only when agents do not interact; with blocking,
+  congestion and execution noise, the cost of an assignment is no longer a sum of per-agent costs.
+  We propose controller-consistent stochastic transport (\method{}), which scores an assignment by
+  expected completion times plus calibrated expected counts of same-cell, head-on and parked-agent
+  encounters, all computed from graph Fokker--Planck chains that follow the low-level controller's
+  routing under a generic noise model. The planner is never told the noise level or the noise rule: one
+  noise parameter and three coefficients per benchmark are fitted on validation data pooled over all
+  noise conditions. The resulting quadratic assignment problem reduces exactly to the Hungarian method
+  when interactions vanish and is solved in milliseconds on one GPU by a Frank--Wolfe mean-field step
+  and exact-delta local search. On held-out stochastic pickup-and-delivery episodes it raises
+  throughput over Hungarian assignment by 5.2\% under overload, 3.8\% on warehouse and 6.6\% on
+  bottleneck maps, where no prior method gains more than 1.9\%, without harm at moderate density. On
+  the benchmark of the SALT separation principle it ties SALT-PPO when dynamics are decoupled and
+  reaches at least 99.9\% of targets in every coupled setting, where SALT reaches 47--99\%, after
+  $4.2\times10^4$ calibration interactions, 260--500$\times$ fewer than SALT-PPO needs to hold 99\%
+  reach even without coupling.
+\end{abstract}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction}
+\label{sec:intro}
+
+Many multi-robot systems split decision making into an \emph{assignment layer}, which decides which
+agent serves which task, and a \emph{motion layer}, which moves agents to their goals while avoiding
+collisions. Warehouse pickup and delivery \citep{ma2017lifelong,liu2019task,zhang2025flow} and goal
+reaching in cooperative multi-agent reinforcement learning (MARL) \citep{pezzetti2026salt} are typical
+examples. When agents do not interact, this split is provably optimal: the expected cost of an
+assignment is a sum of single-agent costs-to-go, so the best assignment solves an optimal transport (OT)
+problem between agents and tasks. This \emph{separation principle} \citep{pezzetti2026salt} underlies
+SALT, which learns the single-agent cost-to-go by RL and assigns with the Hungarian algorithm
+\citep{kuhn1955hungarian}.
+
+Real fleets interact. Agents block each other in corridors, wait for each other at doors, and agents
+that have finished a task occupy cells others need. Execution noise (slips and stalls) makes these
+interactions random. The cost of an assignment then has a non-separable interaction part, and OT
+assignment is no longer optimal. On SALT's own grid world with physical blocking, SALT reaches only
+47--99\% of targets (\cref{sec:salt}). Deterministic conflict surrogates do not fix this either: on
+our benchmark the exact optimum of a deterministic path-conflict objective realises up to 3.7\%
+\emph{more} completion time than plain Hungarian (\cref{sec:static}).
+
+We argue that the missing ingredient is a \emph{calibrated, controller-consistent} model of the
+expected interaction cost. Our contributions are:
+\begin{itemize}
+  \item \textbf{A stochastic transport cost for coupled assignment} (\cref{sec:method}). For every
+        agent--task pair we propagate a two-phase graph Fokker--Planck chain that follows the motion
+        layer's own routing under a generic noise model. From these chains we compute exact expected
+        completion times and expected same-cell, head-on and parked-agent encounter counts (under the
+        model) by batched GPU matrix products. An assignment is scored by completion time plus
+        calibrated encounter costs, a quadratic assignment problem (QAP). Its noise parameter and three
+        coefficients are fitted by non-negative least squares on validation episodes pooled over noise
+        conditions, so the planner never needs the noise level.
+  \item \textbf{Theory} (\cref{sec:theory}, proofs in \cref{app:proofs}). The chains are exact for
+        an isolated agent and have geometric tails, which bounds the error of finite-horizon times.
+        The cost reduces to the separation-principle OT problem when interactions vanish. The
+        encounter tensors are exact expectations under conditional independence. The mean-field step
+        is a Frank--Wolfe step on the QAP relaxation whose fixed points are first-order stationary,
+        and the local-search deltas are exact.
+  \item \textbf{Evidence} (\cref{sec:experiments}). \method{} receives no input that the baselines
+        lack, and all its choices were frozen on validation data. On held-out stochastic
+        pickup-and-delivery episodes it raises throughput by 5.2\% under overload and 2.6\% across a
+        congestion sweep, where no prior method gains more than 1.9\%, and it does no harm at moderate
+        density. On SALT's benchmark it reaches at least 99.9\% of targets in all nine coupled settings.
+        We also report a negative result: an idealised congested Schr\"odinger-bridge fluid that
+        re-routes agents around congestion does not beat the strong baseline, because the motion layer
+        never executes those detours.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Related Work}
+\label{sec:related}
+
+\textbf{Assignment and optimal transport.} Linear assignment is solved exactly by the Hungarian method
+\citep{kuhn1955hungarian}, and entropic OT by Sinkhorn iterations \citep{cuturi2013sinkhorn}; see
+\citet{villani2009optimal,peyre2019computational}. Pairwise interactions between assignments make the
+problem a QAP \citep{koopmans1957assignment,burkard2009assignment}, which we relax and solve with
+Frank--Wolfe steps \citep{frank1956algorithm,lacoste2016convergence}. SALT \citep{pezzetti2026salt}
+proves a separation principle for decoupled dynamics and learns the OT cost by RL; we keep its
+structure and add a model of the coupling.
+
+\textbf{Dynamic transport, Schr\"odinger bridges and mean fields.} Dynamic OT
+\citep{benamou2000computational}, OT on graphs \citep{maas2011gradient}, Schr\"odinger bridges
+\citep{leonard2014survey,debortoli2021diffusion,liu2022deep}, congested crowd motion
+\citep{maury2010macroscopic} and mean-field games and control
+\citep{lasry2007mean,carmona2018probabilistic,cardaliaguet2017learning,monderer1996potential} model
+populations as densities steered by a planner. Swarm density control uses Markov chains on graphs
+\citep{bandyopadhyay2017probabilistic,elamvazhuthi2020mean}. These models assume the density
+\emph{follows the plan}. Our negative result (\cref{app:fluid}) shows that this assumption fails
+when a fixed motion controller executes goals, and our chains instead follow the controller.
+
+\textbf{Multi-agent pickup and delivery (MAPD) and path finding.} Token passing and its variants
+\citep{ma2017lifelong,liu2019task}, flow-based task assignment \citep{zhang2025flow}, traffic-aware
+routing \citep{chen2024traffic}, conflict-based search \citep{sharon2015conflict} and PIBT
+\citep{okumura2022pibt} address assignment or motion; see \citet{stern2019mapf} for MAPF definitions.
+Combinatorial samplers such as discrete model-based diffusion \citep{lee2026discrete,pan2024mbd} search
+coupled assignment objectives, but optimise a deterministic surrogate. MARL methods
+\citep{yu2022mappo,rashid2018qmix,sunehag2018vdn,papoudakis2021benchmarking,krnjaic2023scalable} learn
+end-to-end policies but are sample-hungry; on our benchmark, MAPPO and IPPO collapsed to a nearest-task policy.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Problem Setting}
+\label{sec:problem}
+
+\textbf{Environment.} Let $G=(V,E)$ be a 4-connected grid graph with obstacles and shortest-path
+distance $d$. For $x\in V$ and a move $a\in\A=\{\uparrow,\downarrow,\leftarrow,\rightarrow\}$,
+$\nb(x,a)$ is the neighbour of $x$ in direction $a$, or $x$ itself if that cell is blocked or off the
+grid; $\bar a$ is the opposite move. There are $n$ agents at positions $a_1,\dots,a_n$ and $m$ tasks.
+Task $j$ has a pickup cell $p_j$ and a delivery cell $q_j$; a goal-reaching task (SALT) has
+$p_j=q_j=z_j$. An \emph{assignment} is a map $y:[n]\to[m]\cup\{\varnothing\}$ that is injective on
+tasks; $\Y_{n,m}$ denotes all assignments. Agent $i$ heads to $p_{y_i}$, then to $q_{y_i}$, and then
+parks at $q_{y_i}$ (in SALT's coupled variant it freezes there and becomes an obstacle).
+
+\textbf{Execution noise.} A motion controller turns goals into an intended move $u$ per agent. The
+executed move is drawn from a noise kernel $K_p(x'\mid x,u)$. The two kernels we use are
+\begin{align}
+  K^{\mathrm{M}}_p(x'|x,u) &= (1-p)\,\one[x'{=}\nb(x,u)] \notag\\
+  &\hspace{-1.2em}+ p\big(\tfrac12\one[x'{=}x]+\tfrac18{\textstyle\sum_{b\in\A}}\one[x'{=}\nb(x,b)]\big), \label{eq:kernel-mapd}\\
+  K^{\mathrm{S}}_p(x'|x,u) &= (1-p)\,\one[x'{=}\nb(x,u)] \notag\\
+  &\hspace{-1.2em}+ \tfrac p4\big(\one[x'{=}x]+{\textstyle\sum_{b\neq u}}\one[x'{=}\nb(x,b)]\big). \label{eq:kernel-salt}
+\end{align}
+$K^{\mathrm{M}}$ is our MAPD benchmark (a failed move stalls or slips); $K^{\mathrm{S}}$ is SALT's
+(the action is replaced by a uniformly random different action, staying included). Noise may be
+independent across agents, shared within $4{\times}4$ zones, or global. These kernels and $p$ describe the
+environment only: no assignment method, ours included, is told the kernel, the noise type or $p$.
+
+\textbf{Coupled dynamics.} Let $X_t=(X^1_t,\dots,X^n_t)$. The motion controller (PIBT,
+\citealp{okumura2022pibt}) maps $(X_t,\text{goals},\text{priorities})$ to intended moves $u_t$. Each
+agent draws a tentative position $\tilde X^i_{t+1}\sim K_p(\cdot\mid X^i_t,u^i_t)$, and a conflict
+resolution map $\Gamma$ cancels moves into occupied or contested cells and swaps:
+$X_{t+1}=\Gamma(X_t,\tilde X_{t+1})$. Dynamics are \emph{decoupled} when $\Gamma$ is the identity and
+the controller acts on each agent separately.
+
+\textbf{Objective.} For a fixed assignment, let $\tau_i(y)$ be the completion time of agent $i$'s
+task. In static instances we minimise the expected total completion time
+\begin{equation}
+  J^\star(y)=\E\Big[\textstyle\sum_{i:\,y_i\neq\varnothing}\tau_i(y)\Big]. \label{eq:objective}
+\end{equation}
+In lifelong episodes, tasks arrive over time and the assignment is recomputed at every decision epoch;
+we report throughput, flow time and deadline misses. On SALT's benchmark we report reach rate and
+travel time.
+
+\textbf{The separation principle and its failure.} Under decoupled dynamics, linearity of expectation
+gives $J^\star(y)=\sum_i c(a_i,y_i)$, where $c$ is the single-agent expected cost-to-go. Minimising
+$J^\star$ is then a linear assignment (discrete OT) problem, and SALT learns $c$ by Q-learning or PPO
+\citep{pezzetti2026salt}. Under coupling,
+\begin{equation}
+  J^\star(y)=\textstyle\sum_i c(a_i,y_i)+\Delta(y), \label{eq:decomp}
+\end{equation}
+where the interaction delay $\Delta$ depends jointly on all agents' assignments. Our method models
+$\Delta$.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Controller-Consistent Stochastic Transport}
+\label{sec:method}
+
+\subsection{Agent--task chains}
+\label{sec:chains}
+
+The motion controller moves an isolated agent along shortest paths, breaking ties at random. For a
+goal $g$ let $\A_g(x)=\{a\in\A: d(\nb(x,a),g)=d(x,g)-1\}$ and define the routing
+$\sigma_g(a\mid x)=\one[a\in\A_g(x)]/|\A_g(x)|$ for $x\neq g$.
+
+\textbf{Planner noise model.} The planner does not observe the noise level or the noise rule. It models a
+failed move generically: with probability $\hat p$ the intended move is replaced by a uniformly random
+action from $\A\cup\{\text{stay}\}$,
+\begin{align}
+  \hat K(x'|x,u) &= (1-\hat p)\,\one[x'{=}\nb(x,u)] \notag\\
+  &\hspace{-1.2em}+ \tfrac{\hat p}{5}\big(\one[x'{=}x]+{\textstyle\sum_{b\in\A}}\one[x'{=}\nb(x,b)]\big). \label{eq:kernel-model}
+\end{align}
+$\hat K$ matches neither benchmark's kernel. Its single parameter $\hat p$ is fitted once per benchmark
+on validation data pooled over all noise conditions (\cref{sec:calibration}), so the planner uses the same
+model in every episode.
+
+\begin{definition}[Agent--task chain]
+\label{def:chain}
+For agent $i$ and task $j$, let $g_0=p_j$, $g_1=q_j$. Let $\ell(x,0)=\ell(x,1)$ if $x=p_j$,
+$\ell(x,1)=\parked$ if $x=q_j$, and $\ell(x,\phi)=(x,\phi)$ otherwise (pickup and delivery on arrival).
+The chain $Z_s$ on $(V\times\{0,1\})\cup\{\parked\}$ starts at $Z_0=\ell(a_i,0)$. From $Z_s=(x,\phi)$
+it draws $X'\sim\sum_a\sigma_{g_\phi}(a|x)\hat K(\cdot|x,a)$ and sets $Z_{s+1}=\ell(X',\phi)$. The
+state $\parked$ (parked at $q_j$) is absorbing.
+\end{definition}
+
+The chain yields four quantities for each pair $(i,j)$. They are computed by the forward (Kolmogorov)
+recursion $\mu_{s+1}=\mu_sP_{ij}$ for the law $\mu_s$ of $Z_s$, in $O(H|V|)$ time over a horizon $H$:
+\begin{align}
+  \rho_{ij}(s,x)&=\Prob(Z_s=(x,\cdot)), \qquad \pi_{ij}(s)=\Prob(Z_s=\parked), \notag\\
+  F_{ij}(s,x,a)&=\Prob\big(Z_s=(x,\cdot),\;X'_{s+1}=\nb(x,a)\neq x\big), \label{eq:marginals}\\
+  T_{ij}&=\E[\tau_{ij}\wedge H]+\E\big[R(Z_H)\,\one[\tau_{ij}>H]\big]. \notag
+\end{align}
+Here $\rho$ is the occupancy while the agent is working, $\pi$ the probability of having parked,
+$F$ the directional flux, and $\tau_{ij}=\min\{s:Z_s=\parked\}$ the completion time. $T$ adds a
+terminal correction $R(x,\phi)=V_{g_\phi}(x)+\one[\phi{=}0]V_{q_j}(p_j)$, where $V_g$ is the optimal
+expected hitting time of $g$ under $\hat K$ (a stochastic shortest path value,
+\citealp{bertsekas1991analysis}).
+
+\subsection{Expected encounters and the cost model}
+\label{sec:cost}
+
+For two pairs $(i,j)$ and $(k,l)$ with $i\neq k$ we define three encounter tensors:
+\begin{align}
+  \Ev_{ij,kl}&=\textstyle\sum_{s=0}^{H}\sum_{x\in V}\rho_{ij}(s,x)\,\rho_{kl}(s,x), \label{eq:Ev}\\
+  \Ep_{ij,kl}&=\textstyle\sum_{s=0}^{H}\rho_{ij}(s,q_l)\,\pi_{kl}(s), \label{eq:Ep}\\
+  \Eh_{ij,kl}&=\textstyle\sum_{s=0}^{H-1}\sum_{x,a}F_{ij}(s,x,a)\,F_{kl}(s,\nb(x,a),\bar a). \label{eq:Eh}
+\end{align}
+They count same-cell co-occupancy, passing a cell where the other agent has parked, and head-on swaps
+(\cref{prop:encounters}). With $\beta=(\bv,\bp,\bh)\ge0$, the predicted cost of an assignment is
+\begin{equation}
+  \Jb(y)=\textstyle\sum_i T_{iy_i}+\sum_{i\neq k}D_{iy_i,ky_k}+\sum_iL_{iy_i}, \label{eq:J}
+\end{equation}
+where $D_{ij,kl}=\bv\Ev_{ij,kl}+\bp\Ep_{ij,kl}+\bh\Eh_{ij,kl}$ is the expected delay that $(k,l)$
+causes $(i,j)$. An idle agent ($y_i=\varnothing$) has a large constant cost $T_{i\varnothing}=c_\varnothing$
+and acts as a stationary obstacle. The linear term $L_{ij}$ prices encounters with agents outside the
+decision: agents already carrying a task are fixed chains $b$, and parked, disabled or frozen agents
+are cells $c$:
+\begin{equation}
+  L_{ij}=\textstyle\sum_b\big(D_{ij,b}+D_{b,ij}\big)+\bp\sum_c\sum_s\rho_{ij}(s,c). \label{eq:L}
+\end{equation}
+\Cref{fig:occupancy} shows the head-on term at work.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_occupancy.pdf}
+  \caption{Per-cell expected-encounter density ($\bv\rho\rho$ plus $\bh$ times head-on flux
+    products) for the two assignments of a 2-agent, 2-task instance on a bottleneck map, under the
+    planner's own model (circles: agents; squares: pickups; triangles: deliveries; numbers: serving agent).
+    Travel-time matching (SP0) prefers the left assignment, which is 2.4 steps shorter in expectation, but
+    its two agents cross the single doorway at about the same time (predicted delay 8.0 steps). \method{}
+    picks the right one (predicted delay 0.2). Realised total completion in the simulator (slip $p=0.1$, 64
+    noise seeds): 92.3 vs.\ 91.4 steps. Among the 8 largest-disagreement instances of a random search, the
+    instance shown is the one where travel time most strongly prefers the other assignment (a rule that
+    ignores outcomes); in all 8, \method{}'s choice realised faster (by 0.7--3.8 steps).}
+  \label{fig:occupancy}
+\end{figure}
+
+\subsection{Calibration}
+\label{sec:calibration}
+
+The coefficients $\beta$ convert expected encounters into expected delay, which depends on the
+controller, and $\hat p$ sets how far the chains spread. Both are fitted once per benchmark on
+\emph{validation} instances, which are disjoint from all test instances, with the validation noise
+conditions pooled: the planner never learns which condition an episode comes from. For each validation
+instance we take a few candidate assignments $y$ (Hungarian, whole-task Hungarian, heuristics and random
+swaps on MAPD; decisions of the noise-free model and random swaps on SALT's benchmark), simulate each under
+every validation noise level $p\in\{0,0.1,0.25\}$ with 8 noise seeds to get its mean realised cost
+$\hat R(y,p)$, and, for each $\hat p$ on the grid $\{0,0.05,\dots,0.25\}$, solve
+\begin{equation}
+  \hat\beta(\hat p)=\arg\min_{\beta\ge0}\textstyle\sum_{(\text{inst},y,p)}\big(\hat R(y,p)-T_{\hat p}(y)-\beta^\top\Psi_{\hat p}(y)\big)^2 \label{eq:nnls}
+\end{equation}
+by NNLS \citep{lawson1974solving}. Here $T_{\hat p}(y)=\sum_iT_{iy_i}$ and $\Psi_{\hat p}(y)$ holds the sums of
+the encounter tensors over $i\neq k$, all computed under $\hat K$. We keep the $\hat p$ with the smallest
+residual (\cref{tab:betas}). On the MAPD benchmark we use two coefficients ($\bp\equiv\bv$), since parked
+agents there are transient; on SALT's benchmark, where arrived agents freeze, all three are fitted.
+
+\subsection{Solving the quadratic assignment}
+\label{sec:solver}
+
+Let $\Poly=\{X\in\R_{\ge0}^{n\times(m+n)}:\sum_cX_{ic}=1\ \forall i,\ \sum_iX_{ic}\le1\ \forall c\}$,
+whose last $n$ columns are idle slots. With $\tilde T=T+L$, the QAP relaxation is
+\begin{equation}
+  \Jt(X)=\langle\tilde T,X\rangle+\textstyle\sum_{i\neq k}\sum_{j,l\le m}D_{ij,kl}X_{ij}X_{kl}, \label{eq:relax}
+\end{equation}
+with gradient
+$C(X)_{ij}=\tilde T_{ij}+\sum_{k\neq i}\sum_l(D_{ij,kl}+D_{kl,ij})X_{kl}$. The first sum in $C$ is the
+delay $i$ suffers and the second the delay $i$ causes: the social marginal cost. \Cref{alg:solver}
+alternates Frank--Wolfe steps, whose linear subproblem is solved exactly by the Hungarian algorithm,
+with best-improvement local search on the integral objective using exact incremental deltas
+(\cref{prop:deltas}). In lifelong episodes the decision is recomputed at every decision epoch.
+
+\begin{algorithm}[t]
+  \caption{\method{} decision}
+  \label{alg:solver}
+  \begin{algorithmic}
+    \STATE {\bfseries Input:} $\tilde T$, $D$ (from chains, \cref{eq:marginals,eq:Ev,eq:Ep,eq:Eh,eq:L}), iterations $K$
+    \STATE $y^{(0)}\leftarrow\textup{\textsc{Hungarian}}(\tilde T)$;\ $X\leftarrow X_{y^{(0)}}$;\ $y^\ast\leftarrow y^{(0)}$
+    \FOR{$k=0$ {\bfseries to} $K-1$}
+      \STATE $S\leftarrow\textup{\textsc{Hungarian}}(C(X))$ \hfill{\footnotesize(Frank--Wolfe LMO)}
+      \STATE {\bfseries if} $\Jb(S)<\Jb(y^\ast)$ {\bfseries then} $y^\ast\leftarrow S$
+      \STATE $X\leftarrow(1-\gamma_k)X+\gamma_kX_S$,\ \ $\gamma_k=2/(k+3)$
+    \ENDFOR
+    \REPEAT
+      \STATE compute all move and swap deltas of $y^\ast$ (\cref{prop:deltas})
+      \STATE apply the best improving one, verified on $\Jb$
+    \UNTIL{no improving move or swap}
+    \STATE {\bfseries return} $y^\ast$
+  \end{algorithmic}
+\end{algorithm}
+
+\textbf{Computation.} The chains of all agent--task pairs of all problems in a batch are propagated
+together by gather and scatter operations on the GPU. The tensors \cref{eq:Ev,eq:Ep,eq:Eh} are then
+dense matrix products of flattened occupancy and flux arrays, costing $O(H|V|(nm)^2)$ per problem.
+One Frank--Wolfe or local-search pass costs $O(n^2m)$. On one shared GPU this takes 0.025\,s per
+static test instance (batched) and 3--11\,ms per decision on average in lifelong episodes (split means), amortised over a lockstep
+batch of episodes.
+
+\begin{table}[t]
+  \caption{Static assignment (90 test instances, 7 noise settings, 8 seeds each): realised total completion
+    time relative to Hungarian (\%, lower is better), mean\pmsmall{95\% CI} over instances. Hungarian row:
+    absolute total completion time (steps).}
+  \label{tab:main-static}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \resizebox{\columnwidth}{!}{%
+  \begin{tabular}{lccc}
+    \toprule
+    method & $n=4$ & $n=8$ & $n=16$ \\
+    \midrule
+    \tabinput{generated/tab_main_static.tex}
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{table*}[t]
+  \caption{Lifelong pickup and delivery: 588 test episodes, every method run on the same scenarios and noise
+    streams. Hungarian row: absolute values (throughput in deliveries per step, flow time in steps, deadline-miss
+    rate in \%). Other rows: change relative to Hungarian (throughput in \%, flow time in steps, deadline misses
+    in percentage points). Bold: significantly better than Hungarian (95\% CI). --: not evaluated on that split.}
+  \label{tab:main-lifelong}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4.2pt}
+  \begin{tabular}{lccccccccc}
+    \toprule
+    & \multicolumn{3}{c}{throughput $\uparrow$} & \multicolumn{3}{c}{flow time $\downarrow$} & \multicolumn{3}{c}{deadline misses $\downarrow$} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+    method & ID & overload & sweep & ID & overload & sweep & ID & overload & sweep \\
+    \midrule
+    \tabinput{generated/tab_main_lifelong.tex}
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Theoretical Properties}
+\label{sec:theory}
+
+All proofs are in \cref{app:proofs}. Let $D_G$ be the diameter of $G$ and $\eta=(1-p)^{2D_G}$.
+
+\begin{proposition}[Exactness and tails]
+\label{prop:chain}
+Let $K$ be any of the kernels $K^{\mathrm M}_p$, $K^{\mathrm S}_p$ or $\hat K$ with $\hat p=p$, and let the chain
+of \cref{def:chain} use $K$. Consider a single agent that, in isolation, moves by $\sigma$ under $K$ (as PIBT
+does with uniform random tie-breaking). Then: (i) the law of its position-phase process equals the chain, and $\sum_x\rho_{ij}(s,x)+\pi_{ij}(s)=1$ for all $s$; (ii) at $p=0$,
+$\tau_{ij}=d(a_i,p_j)+d(p_j,q_j)$ almost surely; (iii) for $p<1$,
+$\Prob(\tau_{ij}>s)\le(1-\eta)^{\lfloor s/2D_G\rfloor}$, so $\E\tau_{ij}<\infty$ and
+\[
+  |T_{ij}-\E\tau_{ij}|\le(1-\eta)^{\lfloor H/2D_G\rfloor}\big(\bar R+2D_G/\eta\big),
+\]
+where $\bar R=\max R$.
+\end{proposition}
+
+The planner runs the chain under $\hat K$, so (i) describes an agent whose noise follows its model. When
+the environment's kernel differs, which is always the case here, the mismatch is part of what calibration
+absorbs; (ii) and (iii) hold for the planner's chain regardless.
+
+\begin{proposition}[Reduction to OT and to the separation principle]
+\label{prop:reduction}
+If $\beta=0$ and there are no outside agents, \cref{alg:solver} returns an exact minimiser of
+$\sum_iT_{iy_i}$ over $\Y_{n,m}$. At $p=0$ this is whole-task Hungarian assignment on
+$d(a_i,p_j)+d(p_j,q_j)$. Under decoupled dynamics, if the routing $\sigma$ is replaced by an optimal
+single-agent policy, $T_{ij}$ equals the cost-to-go $c(a_i,j)$ in \cref{eq:decomp} (as $H\to\infty$),
+so \cref{alg:solver} returns the separation-principle assignment with the exact cost-to-go.
+\end{proposition}
+
+\begin{proposition}[Encounter identity]
+\label{prop:encounters}
+Fix $y$ and suppose the agents' position-phase processes are mutually independent and agent $i$
+follows the chain of $(i,y_i)$ (decoupled dynamics). Let $N^{\mathrm v}_{ik}$ count steps at which
+$i$ and $k$ are both working on the same cell, $N^{\mathrm p}_{ik}$ steps at which working agent $i$
+is at the cell where $k$ has parked, and $N^{\mathrm h}_{ik}$ steps at which $i$ and $k$ swap cells.
+Then
+\[
+  \E N^{\mathrm v}_{ik}=\Ev_{iy_i,ky_k},\ \ \E N^{\mathrm p}_{ik}=\Ep_{iy_i,ky_k},\ \ \E N^{\mathrm h}_{ik}=\Eh_{iy_i,ky_k}.
+\]
+If, in addition, each encounter of type $c$ delays the suffering agent by $\beta_c$ in expectation, then
+$J^\star(y)=\Jb(y)$.
+\end{proposition}
+
+The first statement is exact; the second is a first-order model of the interaction delay $\Delta$ in
+\cref{eq:decomp}. Calibration (\cref{sec:calibration}) tests that model on validation data. Under
+zone or global noise, positions are correlated and \cref{prop:encounters} acquires covariance terms
+(\cref{rem:common}).
+
+\begin{proposition}[Mean field is Frank--Wolfe]
+\label{prop:fw}
+(i) The vertices of $\Poly$ are exactly the $0/1$ matrices $X_y$ of assignments $y\in\Y_{n,m}$, and
+$\Jt(X_y)=\Jb(y)$. (ii) $\nabla\Jt(X)=C(X)$, and $\min_{S\in\Poly}\langle C(X),S\rangle$ is attained at
+$X_{y'}$ with $y'=\textup{\textsc{Hungarian}}(C(X))$, so each loop iteration of \cref{alg:solver} is a
+Frank--Wolfe step on $\Jt$. (iii) If $y$ is a fixed point, i.e.\ $X_y$ is optimal for the linear
+problem at $C(X_y)$, then the Frank--Wolfe gap $\max_{S\in\Poly}\langle C(X_y),X_y-S\rangle$ is zero,
+i.e.\ $X_y$ is first-order stationary for $\Jt$ on $\Poly$.
+\end{proposition}
+
+\begin{proposition}[Exact local-search deltas]
+\label{prop:deltas}
+Let $D^{s}_{ij,kl}=D_{ij,kl}+D_{kl,ij}$, $S_{ij}=\sum_{k\neq i,\,y_k\neq\varnothing}D^{s}_{ij,ky_k}$ and
+$c_i=\tilde T_{iy_i}+S_{iy_i}$. With no idle agents in $y$, moving agent $i$ to an unused task $j'$
+changes $\Jb$ by $\tilde T_{ij'}+S_{ij'}-c_i$. Swapping the tasks of agents $i$ and $k$ changes it by
+\[
+  A_{ik}+A_{ki}-c_i-c_k+D^{s}_{iy_k,ky_i}+D^{s}_{iy_i,ky_k},
+\]
+where $A_{ik}=\tilde T_{iy_k}+S_{iy_k}-D^{s}_{iy_k,ky_k}$.
+\end{proposition}
+
+With idle agents, \cref{alg:solver} still uses these deltas to rank candidate moves, but it verifies
+each step on the exact objective.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_salt.pdf}
+  \caption{SALT's grid world with physical blocking (arrived agents freeze on their targets). Left
+    three panels: reach rate vs.\ number of agents (mean and 95\% CI over 50 seeds). \method{} and
+    OT\,+\,PIBT share the PIBT controller; SALT-PPO and SALT-Q use their own learned routing. Right:
+    \method{} reach vs.\ calibration interactions (mean over $N$; band: range over two subsamples;
+    leftmost point $=0$ interactions, i.e.\ $\beta=0$) and SALT-PPO's coupled reach after its full
+    training budget ($2.24\times10^8$ interactions).}
+  \label{fig:salt}
+\end{figure*}
+
+\begin{table*}[t]
+  \caption{Finite-horizon goal reaching on SALT's benchmark (mean over $N\in\{7,14,21\}$, 50 seeds). Travel:
+    mean time-to-reach with unreached robots counted at the horizon (100). Last two columns: environment
+    interactions (episodes $\times$ robots $\times$ horizon) needed to hold 99\% reach; for SALT-PPO these are
+    training interactions, for \method{} calibration interactions. In the decoupled environment all methods
+    reach 100\%.}
+  \label{tab:main-salt}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lcccccccccc}
+    \toprule
+    & \multicolumn{2}{c}{decoupled: travel $\downarrow$} & \multicolumn{3}{c}{coupled: reach (\%) $\uparrow$} & \multicolumn{3}{c}{coupled: travel $\downarrow$} & \multicolumn{2}{c}{interactions to 99\% reach} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
+    method & $p{=}0.1$ & $0.25$ & $p{=}0$ & $0.1$ & $0.25$ & $p{=}0$ & $0.1$ & $0.25$ & decoupled & coupled \\
+    \midrule
+    \tabinput{generated/tab_main_salt.tex}
+    \bottomrule
+  \end{tabular}}
+\end{table*}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Experiments}
+\label{sec:experiments}
+
+We evaluate three types of problems, each with its standard metrics, and compare with methods from prior
+work. Implementation and benchmark details are in \cref{app:implementation,app:benchmarks}.
+
+\textbf{Benchmarks and metrics.}
+\begin{itemize}
+  \item \emph{Static assignment.} One-shot assignment of $n\in\{4,8,16\}$ robots to $m=1.5n$
+        pickup-and-delivery tasks: 90 test instances on five maps (open, bottleneck, two warehouses and a
+        $32{\times}32$ MovingAI room, \citealp{sturtevant2012benchmarks}). Each assignment is executed by
+        PIBT under seven noise settings (none, or independent, zone or global slip with $p\in\{0.1,0.25\}$),
+        8 noise seeds each. Metric: realised total completion time $\sum_i\tau_i$.
+  \item \emph{Lifelong pickup and delivery.} Episodes of 200 steps with Poisson task arrivals and deadlines;
+        the assignment is recomputed at every decision epoch. Test splits: in-distribution (ID; 200 episodes,
+        4--8 robots), overload (100 episodes, load 1.0--1.5) and a congestion sweep (288 episodes: 4 maps
+        $\times$ $n\in\{4,8,16,24\}$ $\times$ load $\{0.5,1,1.5\}$ $\times$ $p\in\{0,0.1,0.2\}$). Metrics:
+        throughput (deliveries per step), flow time (release to delivery) and deadline-miss rate.
+  \item \emph{Finite-horizon goal reaching.} SALT's grid world ($11{\times}30$, horizon 100,
+        $N\in\{7,14,21\}$ robots, 50 seeds) in the official decoupled environment and with physical blocking,
+        where arrived robots freeze on their targets. Metrics: reach rate, travel time (time-to-reach,
+        unreached robots counted at the horizon) and the environment interactions needed to hold 99\% reach.
+\end{itemize}
+
+\textbf{Baselines from prior work.}
+\begin{itemize}
+  \item \emph{Transport-based:} Hungarian OT \citep{kuhn1955hungarian}, entropic OT
+        \citep{cuturi2013sinkhorn} and Hungarian on the whole-task cost $d(a,p)+d(p,q)$.
+  \item \emph{Pickup-and-delivery planners:} token passing and TPTS \citep{ma2017lifelong}, and flow-based
+        assignment with traffic costs \citep{zhang2025flow}.
+  \item \emph{Coupled objectives:} a deterministic path-conflict QAP, solved exactly by CP-SAT
+        \citep{perron2024cpsat} or by discrete model-based diffusion \citep{lee2026discrete}.
+  \item \emph{Learning-based:} SALT-Q, SALT-PPO and SALT's learned cost-to-go \citep{pezzetti2026salt};
+        MAPPO \citep{yu2022mappo} and QMIX \citep{rashid2018qmix}.
+\end{itemize}
+
+\textbf{Protocol.} No assignment method is given the noise level, the noise type or the simulator's noise
+rule, and none queries the simulator at decision time. \method{} uses the generic model
+\cref{eq:kernel-model} with one $\hat p$ and one set of coefficients per benchmark (\cref{tab:betas}). These,
+and the choice of the task cost (no lateness term, the best of four lateness weights on 132 validation
+episodes, \cref{tab:val-episodes}), were fixed on validation data and frozen before any test run. SALT's
+official checkpoints are trained separately for each noise level, following SALT's protocol, so they are
+adapted to the level they are evaluated on; \method{} uses one configuration for all levels. All methods
+run on the same instances and noise streams, so the comparisons are paired. We report means with 95\%
+confidence intervals.
+
+\subsection{Static assignment}
+\label{sec:static}
+
+\Cref{tab:main-static} shows that \method{} lowers realised total completion time by 7.0, 8.2 and 13.0\%
+relative to Hungarian at $n=4$, 8 and 16, with one configuration for all seven noise settings. Most of
+this comes from the whole-task cost (6.7--10.8\%). Pricing expected encounters adds 1.8--2.8\% at $n=16$
+in every noise setting, including zone and global noise never seen in calibration (\cref{tab:static}),
+and nothing measurable at $n=4$ (an example is shown in \cref{fig:moves-static}). Deterministic conflict objectives
+do not help: the exact optimum of the conflict QAP and discrete model-based diffusion on it realise $-$1.5 to
+$+$3.8\% relative to Hungarian. Conflicts between deterministic shortest paths predict little of the delay
+realised under PIBT and noise.
+
+\subsection{Lifelong pickup and delivery}
+\label{sec:dynamic}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_episodes.pdf}
+  \caption{Lifelong throughput of \method{} relative to Hungarian by regime and map family (95\% CI), on
+    the test episodes of \cref{tab:main-lifelong}.}
+  \label{fig:episodes}
+\end{figure}
+
+\Cref{tab:main-lifelong} compares all methods on the same 588 test episodes.
+\begin{itemize}
+  \item \emph{Overload.} \method{} raises throughput by 5.2\%, reduces flow time by 4.5 steps and reduces
+        deadline misses by 12.3 points; the best prior method gains 1.9\% (SALT's learned cost).
+  \item \emph{Congestion sweep.} \method{} is the only method with a significant throughput gain (2.6\%).
+        By map family (\cref{fig:episodes}), the gains come from bottleneck maps (6.6\%; 20.5\% at 24
+        robots) and warehouse maps (3.8\%; 7.4\% at 24 robots); on room and open maps it is within noise.
+  \item \emph{ID.} There is little headroom: no method gains more than 0.3\%, and \method{} is within noise
+        ($-$0.1\%) while cutting deadline misses by 1.6 points, so it does no harm at moderate density.
+  \item \emph{Prior methods.} They gain at most 1.9\% under overload and stay within $\pm$0.3\% elsewhere.
+        Token passing, discrete model-based diffusion and the MARL policies lose throughput.
+\end{itemize}
+On the overload validation scenarios, which are generated differently, \method{}'s gain was not
+significant ($+$0.1\,$\pm$\,0.7\%), while on the dense-warehouse validation scenarios it was $+$7.0\,$\pm$\,2.0\%
+(\cref{tab:val-episodes}), so we regard the size of the overload gain as scenario dependent. \Cref{fig:moves-lifelong}
+shows where the robots move and wait in a typical bottleneck episode.
+
+\subsection{Finite-horizon goal reaching}
+\label{sec:salt}
+
+We run \method{} on SALT's benchmark with SALT's targets, start rows, noise streams and metrics. The planner
+uses its generic model \cref{eq:kernel-model} with its own validation fit ($\hat p=\FitPhatSalt$), not SALT's
+kernel, and one configuration for all noise levels.
+\begin{itemize}
+  \item \emph{Decoupled environment.} There is nothing to price, so \method{} reduces to $\beta=0$
+        (\cref{prop:reduction}). With no training it ties SALT-PPO and is 0.6--1.7 steps faster than SALT-Q
+        under noise (\cref{tab:main-salt}). Without noise it is 0.6--1.3 steps slower than both
+        (\cref{tab:salt-dec}): its single noise model expects slips that do not occur, whereas SALT's
+        checkpoints are trained for each noise level.
+  \item \emph{Coupled environment.} Arrived robots freeze and block others. \method{} reaches 100\% of
+        targets in eight of the nine settings and 99.9\% in the ninth ($p=0.25$, $N=21$); the SALT variants
+        and OT\,+\,PIBT reach 62--93\% on average and as little as 47\% at $N=21$ (\cref{fig:salt}). Its
+        travel time is also the lowest (27.3--44.8 vs.\ 38.1--53.3).
+        \method{} and OT\,+\,PIBT share the PIBT controller, so that comparison isolates the assignment layer.
+        Without slips, every robot that OT\,+\,PIBT fails to deliver (46 over 10 seeds at $N=21$) ends with all
+        its shortest-path moves blocked, by a frozen robot or by another robot stuck behind one. The
+        parked-agent term $\Ep$ prices exactly this encounter (\cref{fig:moves-salt}).
+  \item \emph{Data.} \method{} holds 99\% reach at every noise level after $4.2\times10^4$ calibration
+        interactions, with one configuration for all levels. SALT-PPO needs $1.1$--$2.1\times10^7$ training
+        interactions per noise level even in the decoupled world, and no SALT variant holds 99\% in the
+        coupled world after $2.24\times10^8$.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Limitations and Conclusion}
+\label{sec:conclusion}
+
+\method{} assumes the grid map and the controller's routing rule are known, as every assignment method
+here does. It is not told the noise level, type or rule; data are used only to fit one noise parameter and
+three coefficients per benchmark. A single noise parameter cannot match every noise level: in the
+noise-free decoupled grid \method{} is 0.6--1.3 steps slower than SALT. The encounter model is first order: it treats agents as
+independent given the assignment and ignores how delays shift later occupancy. Experiments cover grid
+worlds with up to 24 agents, and the dense pair tensors grow as $(nm)^2$, so larger fleets will need
+sparsification, for example restricting each agent to its $k$ cheapest tasks. Against SALT, the
+coupled comparison mixes the assignment layer with different motion controllers; the OT\,+\,PIBT row
+isolates the assignment effect. The overload gain was not reproduced on our validation scenarios. Earlier
+versions of the method were evaluated on the same test sets during development; the reported version's
+parameters were all fixed on validation and frozen before its test run, but a fresh test set would give an
+untouched estimate. An idealised congested Schr\"odinger-bridge fluid that re-routes robots around congestion (\cref{app:fluid}) did not beat whole-task Hungarian: a cost model has to follow the controller that executes the plan.
+
+When agents interact, the separation principle's linear cost should be replaced by a quadratic one
+whose interaction terms are \emph{expected encounters under the controller that will execute the
+plan}. Computed from graph Fokker--Planck chains under a generic noise model and calibrated with a
+handful of parameters, this cost keeps OT as its interaction-free special case. Without being told how
+noisy the world is, it raises lifelong throughput where agents congest and closes the coupling gap of a
+learned separation-principle method with orders of magnitude less data.
+
+\section*{Impact Statement}
+
+This paper presents work whose goal is to advance the field of Machine Learning, specifically the
+coordination of multi-robot fleets. Better task assignment can make warehouse and logistics robots
+more efficient. We see no specific negative societal consequences beyond those generally associated
+with automation of logistics work.
+
+\bibliography{refs}
+\bibliographystyle{icml2026}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% APPENDIX
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\appendix
+\onecolumn
+\raggedbottom
+
+\section{Notation}
+\label{app:notation}
+
+\begin{center}
+\small
+\begin{tabular}{ll}
+  \toprule
+  Symbol & Meaning \\
+  \midrule
+  $G=(V,E)$, $d$, $D_G$ & grid graph, shortest-path distance, diameter \\
+  $\A$, $\nb(x,a)$, $\bar a$ & moves, neighbour in direction $a$ ($=x$ if blocked), opposite move \\
+  $a_i$; $p_j,q_j$ & agent start cells; pickup and delivery cells of task $j$ \\
+  $y\in\Y_{n,m}$, $X_y$ & assignment and its $0/1$ matrix in $\Poly$ \\
+  $K_p$ & environment's execution-noise kernel, \cref{eq:kernel-mapd,eq:kernel-salt} (not given to the planner) \\
+  $\hat K$, $\hat p$ & planner's generic noise model \cref{eq:kernel-model} and its fitted parameter \\
+  $\sigma_g$ & shortest-path routing toward $g$ \\
+  $Z_s$, $\parked$, $\tau_{ij}$ & agent--task chain, parked state, completion time \\
+  $\rho_{ij},\pi_{ij},F_{ij},T_{ij}$ & working occupancy, parked mass, directional flux, expected completion time \\
+  $\Ev,\Ep,\Eh$ & same-cell, parked-agent and head-on encounter tensors \\
+  $\beta=(\bv,\bp,\bh)$, $D$, $L$ & encounter costs, pairwise delay tensor, outside-agent term \\
+  $\Jb$, $\Jt$, $C(X)$ & predicted cost, its relaxation on $\Poly$, gradient (social marginal cost) \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Proofs}
+\label{app:proofs}
+
+\subsection{Proof of \cref{prop:chain}}
+
+\begin{proof}
+\emph{(i) Exactness.} An isolated agent is never blocked by others, so $\Gamma$ acts as the identity
+on it. By assumption its intended move at $(x,\phi)$ is drawn from $\sigma_{g_\phi}(\cdot\mid x)$ and its
+executed position from $K(\cdot\mid x,u)$. The simulator applies pickup on arrival at $p_j$ and
+completion on arrival at $q_j$, which is the map $\ell$. Hence the position-phase process is a Markov
+chain with the transition kernel of \cref{def:chain} and the same initial state $\ell(a_i,0)$, so the
+two processes have the same law. The states $(V\times\{0,1\})\cup\{\parked\}$ partition the sample
+space, so $\sum_x\rho_{ij}(s,x)+\pi_{ij}(s)=\sum_z\mu_s(z)=1$.
+
+\emph{(ii) Deterministic limit.} At $p=0$, $K_0(x'\mid x,u)=\one[x'=\nb(x,u)]$. For $x\neq g$ every
+$a\in\A_g(x)$ satisfies $d(\nb(x,a),g)=d(x,g)-1$, and $\A_g(x)\neq\emptyset$ because a shortest path
+exists. The distance to the current goal therefore decreases by exactly one per step. Phase 0 lasts
+$d(a_i,p_j)$ steps and phase 1 lasts $d(p_j,q_j)$ steps, so
+$\tau_{ij}=d(a_i,p_j)+d(p_j,q_j)$ almost surely.
+
+\emph{(iii) Geometric tail.} Under all three kernels the intended move is executed with probability at
+least $1-p$: exactly $1-p$ for $K^{\mathrm S}$, whose slip chooses a different action, and at least $1-p$
+for $K^{\mathrm M}$ and $\hat K$. From any non-absorbed state $(x,\phi)$, at most
+$d(x,g_\phi)+\one[\phi{=}0]\,d(p_j,q_j)\le2D_G$ consecutive executed intended moves reach $\parked$, by
+the argument of (ii). Hence $\Prob(\tau_{ij}\le s+2D_G\mid Z_s=z)\ge(1-p)^{2D_G}=\eta$ for every
+$z\neq\parked$. By the Markov property and induction over blocks of $2D_G$ steps,
+$\Prob(\tau_{ij}>2D_Gk)\le(1-\eta)^k$, so $\Prob(\tau_{ij}>s)\le(1-\eta)^{\lfloor s/2D_G\rfloor}$. The
+same bound applied from any state gives $\E[\tau_{ij}-s\mid Z_s=z]\le 2D_G\sum_{k\ge0}(1-\eta)^k=2D_G/\eta$.
+Finally, $\E\tau_{ij}=\E[\tau_{ij}\wedge H]+\E[(\tau_{ij}-H)\one[\tau_{ij}>H]]$, so by \cref{eq:marginals},
+\[
+  |T_{ij}-\E\tau_{ij}|=\big|\E\big[(R(Z_H)-\E[\tau_{ij}-H\mid Z_H])\one[\tau_{ij}>H]\big]\big|
+  \le\Prob(\tau_{ij}>H)\,(\bar R+2D_G/\eta),
+\]
+and the tail bound completes the proof. Because $R$ is built from optimal hitting times, which are at
+most the hitting times under $\sigma$, the error is in fact one-sided (optimistic) and vanishes when
+$\Prob(\tau_{ij}>H)=0$, e.g.\ at $p=0$ with $H\ge d(a_i,p_j)+d(p_j,q_j)$.
+\end{proof}
+
+\subsection{Proof of \cref{prop:reduction}}
+
+\begin{proof}
+With $\beta=0$ and no outside agents, $D\equiv0$ and $L\equiv0$, so $\Jb(y)=\sum_iT_{iy_i}$, with
+$T_{i\varnothing}=c_\varnothing$, and $C(X)=T$ for every $X$. The initial step of \cref{alg:solver}
+computes $\textup{\textsc{Hungarian}}(T)$, which minimises $\sum_iT_{iy_i}$ over all $y\in\Y_{n,m}$: the problem
+is a linear assignment problem on the $n\times(m+n)$ cost matrix with idle columns, solved exactly by
+the Hungarian algorithm \citep{kuhn1955hungarian}. Every Frank--Wolfe subproblem returns a minimiser
+of the same linear cost, so $\Jb(y^\ast)$ never increases. At a global minimiser no move or swap
+improves $\Jb$, so local search stops immediately. If the routine adopts a different minimiser
+through a tie, its value is still optimal.
+
+At $p=0$, \cref{prop:chain}(ii) gives $T_{ij}=d(a_i,p_j)+d(p_j,q_j)$, the whole-task Hungarian cost.
+
+Under decoupled dynamics, the agents do not interact, so $\tau_i(y)$ depends only on agent $i$'s own
+trajectory and target, and linearity of expectation gives $J^\star(y)=\sum_i\E\tau_i(y)$. If $\sigma$ is
+an optimal single-agent policy for the stochastic shortest path problem of reaching $p_j$ and then
+$q_j$, then $\E\tau_{ij}=c(a_i,j)$ is the optimal cost-to-go \citep{bertsekas1991analysis}.
+For any policy whose expected hitting time from every state is at most $\bar V<\infty$ (the optimal
+policy satisfies $V^\ast\le V^\sigma$, which is finite by \cref{prop:chain}(iii)), Markov's inequality
+gives $\Prob(\tau_{ij}-s>2\bar V\mid Z_s)\le1/2$, hence $\Prob(\tau_{ij}>2\bar Vk)\le2^{-k}$. The
+truncation argument of \cref{prop:chain}(iii) then applies with this tail, so $T_{ij}\to c(a_i,j)$ as
+$H\to\infty$. In our decoupled SALT experiments we use $T_{ij}=V^\ast$ directly, computed by value
+iteration, so no truncation occurs. Hence \cref{alg:solver} minimises
+$\sum_ic(a_i,y_i)=J^\star(y)$, which is the separation-principle assignment.
+\end{proof}
+
+\subsection{Proof of \cref{prop:encounters}}
+
+\begin{proof}
+Write $W^i_s=(X^i_s,\Phi^i_s)$, abbreviate $j=y_i$ and $l=y_k$, and say an agent is \emph{working}
+when it has not reached $\parked$.
+
+\emph{Same cell.} $N^{\mathrm v}_{ik}=\sum_{s=0}^{H}\sum_{x}\one[X^i_s=x,\ i\text{ working}]\one[X^k_s=x,\ k\text{ working}]$.
+Taking expectations, using independence of the two processes and the definition of $\rho$,
+$\E N^{\mathrm v}_{ik}=\sum_s\sum_x\rho_{ij}(s,x)\rho_{kl}(s,x)=\Ev_{ij,kl}$.
+
+\emph{Parked agent.} Once $k$ is parked it sits at $q_l$. So
+$N^{\mathrm p}_{ik}=\sum_s\one[X^i_s=q_l,\ i\text{ working}]\one[W^k_s=\parked]$ and
+$\E N^{\mathrm p}_{ik}=\sum_s\rho_{ij}(s,q_l)\pi_{kl}(s)=\Ep_{ij,kl}$.
+
+\emph{Head-on.} A swap at step $s$ means that $i$ moves from some $x$ to $\nb(x,a)\neq x$ while $k$
+moves from $\nb(x,a)$ to $x=\nb(\nb(x,a),\bar a)$. For a given realisation of $i$'s step, the pair
+$(x,a)$ is unique, so $N^{\mathrm h}_{ik}=\sum_{s<H}\sum_{x,a}\one[i:\,x\to\nb(x,a)]\,\one[k:\,\nb(x,a)\to x]$
+with no double counting. By independence and the definition of $F$,
+$\E N^{\mathrm h}_{ik}=\sum_s\sum_{x,a}F_{ij}(s,x,a)F_{kl}(s,\nb(x,a),\bar a)=\Eh_{ij,kl}$.
+
+\emph{Cost.} If agent $i$'s completion time equals its interaction-free completion time plus
+$\sum_{k\neq i}\sum_c\beta_c$ times its type-$c$ encounters with $k$ (in expectation, given the
+encounter counts), then $\E\tau_i(y)=T_{iy_i}+\sum_{k\neq i}\sum_c\beta_c\E N^c_{ik}$, using
+\cref{prop:chain} for the interaction-free part. Summing over $i$ gives
+$J^\star(y)=\sum_iT_{iy_i}+\sum_{i\neq k}D_{iy_i,ky_k}=\Jb(y)$ when there are no outside agents; with
+outside agents, the same argument applied to each fixed chain $b$ and stationary cell $c$ yields the
+term $L$ in \cref{eq:L}.
+\end{proof}
+
+\begin{remark}[Common noise]
+\label{rem:common}
+Under zone or global noise, the failure indicators of agents in the same zone at the same step are
+identical, so $W^i$ and $W^k$ are dependent and
+$\E N^{\mathrm v}_{ik}=\Ev_{ij,kl}+\sum_{s,x}\mathrm{Cov}(\one[X^i_s{=}x],\one[X^k_s{=}x])$. The
+covariance has no closed form in general. A linear-noise approximation propagates it one step at a
+time; we implemented the one-step term (\cref{app:fluid}) but it did not improve decisions.
+Empirically, the independent-noise model transfers to zone and global noise (\cref{tab:static}).
+\end{remark}
+
+\subsection{Proof of \cref{prop:fw}}
+
+\begin{proof}
+\emph{(i)} Write $\Poly$ as $\{X\ge0:\ MX\le b,\ M'X=\one\}$, where the rows of $M$ and $M'$ are the
+column and row sums of $X$. The constraint matrix is the vertex-edge incidence matrix of the complete
+bipartite graph between agents and the $m+n$ columns, which is totally unimodular. Adding slack
+variables preserves total unimodularity, and the right-hand sides are integral, so every vertex of
+$\Poly$ is integral \citep[Thm.~19.1]{schrijver2003combinatorial}. An integral point of $\Poly$ has
+exactly one $1$ per row and at most one $1$ per column. Mapping column $c\le m$ to task $c$ and idle
+columns to $\varnothing$ gives an assignment $y$ with $X=X_y$. Conversely, every $X_y$ is an integral
+point of $\Poly$, hence a vertex, since the only convex combinations of $0/1$ points that equal a $0/1$
+point are trivial. For $X=X_y$, $X_{ij}X_{kl}=\one[y_i=j]\one[y_k=l]$, so $\Jt(X_y)=\Jb(y)$.
+
+\emph{(ii)} $\Jt$ is a quadratic form. Differentiating,
+$\partial\Jt/\partial X_{ij}=\tilde T_{ij}+\sum_{k\neq i}\sum_l(D_{ij,kl}+D_{kl,ij})X_{kl}=C(X)_{ij}$,
+where the two terms come from the two positions in which $X_{ij}$ appears in the double sum; for idle
+columns only $\tilde T$ contributes. A linear function on a polytope attains its minimum at a vertex,
+so by (i) $\min_{S\in\Poly}\langle C(X),S\rangle=\min_{y'}\langle C(X),X_{y'}\rangle$, which is the
+linear assignment problem with cost $C(X)$ and is solved exactly by the Hungarian algorithm. The
+update $X\leftarrow(1-\gamma_k)X+\gamma_kX_{y'}$ is therefore the Frank--Wolfe step
+\citep{frank1956algorithm} with step size $\gamma_k$.
+
+\emph{(iii)} If $X_y\in\arg\min_{S\in\Poly}\langle C(X_y),S\rangle$, then
+$\max_{S}\langle C(X_y),X_y-S\rangle=\langle C(X_y),X_y\rangle-\min_S\langle C(X_y),S\rangle=0$. A zero
+Frank--Wolfe gap is equivalent to the first-order optimality condition
+$\langle\nabla\Jt(X_y),S-X_y\rangle\ge0$ for all $S\in\Poly$. For non-convex $\Jt$ this is
+stationarity, not global optimality; \citet{lacoste2016convergence} gives rates at which the gap of
+Frank--Wolfe iterates vanishes for smooth non-convex objectives on compact convex sets.
+\end{proof}
+
+\subsection{Proof of \cref{prop:deltas}}
+
+\begin{proof}
+Since $D^{s}$ is symmetric under exchanging the two index pairs, with no idle agents
+\[
+  \Jb(y)=\textstyle\sum_a\tilde T_{ay_a}+\sum_{a<b}D^{s}_{ay_a,by_b}.
+\]
+\emph{Move.} Changing $y_i$ from $j$ to an unused $j'$ changes only $\tilde T_{iy_i}$ and the terms
+pairing $i$ with other agents:
+$\Delta=\tilde T_{ij'}-\tilde T_{ij}+\sum_{k\neq i}(D^{s}_{ij',ky_k}-D^{s}_{ij,ky_k})=\tilde T_{ij'}+S_{ij'}-c_i$.
+
+\emph{Swap.} Exchanging $y_i$ and $y_k$ changes terms involving $i$ or $k$. The terms pairing $i$
+with agents $l\notin\{i,k\}$ change from $S_{iy_i}-D^{s}_{iy_i,ky_k}$ to $S_{iy_k}-D^{s}_{iy_k,ky_k}$;
+those pairing $k$ change from $S_{ky_k}-D^{s}_{ky_k,iy_i}$ to $S_{ky_i}-D^{s}_{ky_i,iy_i}$; the pair
+$(i,k)$ changes from $D^{s}_{iy_i,ky_k}$ to $D^{s}_{iy_k,ky_i}$; the $\tilde T$ terms change by
+$\tilde T_{iy_k}+\tilde T_{ky_i}-\tilde T_{iy_i}-\tilde T_{ky_k}$. Summing and using
+$D^{s}_{ky_k,iy_i}=D^{s}_{iy_i,ky_k}$ gives
+\[
+  \Delta=A_{ik}+A_{ki}-c_i-c_k+D^{s}_{iy_k,ky_i}+D^{s}_{iy_i,ky_k}.\qedhere
+\]
+\end{proof}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{The Congested Schr\"odinger-Bridge Formulation (Negative Result)}
+\label{app:fluid}
+
+\textbf{Program.} On the time-expanded graph with horizon $H$, let $\rho_s(x)$ be the density of free
+agents, $J_s(x,a)$ the planned flux in move $a\in\A\cup\{\text{stay}\}$, $\alpha_{s,j}$ the absorption
+into task $j$ at $p_j$ and $\iota_s(x)$ the absorption into idling. The density obeys a graph
+Fokker--Planck equation driven by the plan and the noise:
+\[
+  \textstyle\sum_aJ_s(x,a)+\sum_{j:p_j=x}\alpha_{s,j}+\iota_s(x)=\rho_s(x),\qquad
+  \rho_{s+1}(z)=\sum_{x,a}J_s(x,a)\,K_p(z\mid x,a),\qquad \sum_s\alpha_{s,j}\le1 .
+\]
+The total occupancy $\bar\rho_s$ adds parked, carrying and background agents and is linear in
+$(\rho,\alpha,\iota)$. The program is
+\begin{equation}
+  \min\ \textstyle\sum_{s,x}\Phi(\bar\rho_s(x))+\sum_{s,j}\alpha_{s,j}g_j(s)+c_\varnothing\sum_{s,x}\iota_s(x)
+  +\sum_x\rho_H(x)h(x)+\varepsilon\sum_{s,x,a}J_s(x,a)\log\frac{J_s(x,a)}{\rho_s(x)}, \label{eq:fluid}
+\end{equation}
+with a convex congestion potential $\Phi$ (linear-quadratic or queueing $\Phi'(r)=\beta r/(1-r)$), task
+costs $g_j(s)$ (completion time), terminal cost $h$ and entropic regularisation $\varepsilon\ge0$.
+
+\begin{proposition}[Convexity]
+\label{prop:fluid-convex}
+For convex $\Phi$ and $\varepsilon\ge0$, \cref{eq:fluid} is a convex program in $(\rho,J,\alpha,\iota)$.
+\end{proposition}
+\begin{proof}
+The constraints are affine. $\Phi\circ(\text{affine})$ is convex, and the task, idle and terminal terms
+are linear. The entropic term is a sum of perspectives $\rho\,f(J/\rho)$ of the convex function
+$f(u)=u\log u$, and perspectives of convex functions are jointly convex. A non-negative weighted sum of
+convex functions is convex.
+\end{proof}
+
+\begin{proposition}[Exact reduction to OT]
+\label{prop:fluid-tu}
+Let $\Phi\equiv0$, $p=0$, $\varepsilon=0$, $g_j(s)=s+d(p_j,q_j)$, $H\ge\max_{i,j}d(a_i,p_j)$, no
+background agents, $c_\varnothing$ larger than any task cost, and $\rho_0=\sum_i\delta_{a_i}$. Then
+\cref{eq:fluid} has an integral optimal solution, and its value equals
+$\min_{y\in\Y_{n,m}}\sum_i[d(a_i,p_{y_i})+d(p_{y_i},q_{y_i})]$ (plus $c_\varnothing$ for each forced idle
+agent).
+\end{proposition}
+\begin{proof}
+With $p=0$ the dynamics are deterministic: $J_s(x,a)$ is a flow on the time-expanded network, with
+arcs $(x,s)\to(\nb(x,a),s+1)$, absorption arcs $(p_j,s)\to j$ with capacity bounded through
+$\sum_s\alpha_{s,j}\le1$, and idle arcs to a super sink. The program is a min-cost flow problem with
+integral supplies (one unit per agent) and unit task capacities. Its constraint matrix is a network
+matrix, hence totally unimodular, so an integral optimum exists \citep{schrijver2003combinatorial}.
+Compare dynamic flows over time \citep{ford1958constructing}. An integral flow decomposes into $n$
+unit paths. A path from $a_i$ absorbed at $p_j$ at time $s$ costs $s+d(p_j,q_j)\ge
+d(a_i,p_j)+d(p_j,q_j)$, with equality along a shortest path, and $H$ is long enough for it. Unit task
+capacities make the absorbed tasks distinct, so an optimal flow is an assignment of minimum whole-task
+cost.
+\end{proof}
+
+\textbf{Solver and outcome.}
+\begin{itemize}
+  \item \emph{Solver.} Fixing the congestion prices $w=\Phi'(\bar\rho)$ and the task duals $\lambda$ decouples the program into soft-Bellman backward and Fokker--Planck forward passes. We ran these with fictitious-play averaging of occupancy \citep{cardaliaguet2017learning}, Sinkhorn-type dual ascent warm-started at the linear-programming duals, and a hard-min extraction of per-pair costs followed by Hungarian.
+  \item \emph{Fixes.} Self-congestion (an agent pricing its own mass) and post-completion pricing had to be removed.
+  \item \emph{Outcome.} With these fixes, the noise-free fluid does not beat whole-task Hungarian (\cref{tab:reroute}): the density re-routes around congestion, but PIBT never executes those detours. Fluid variants that used the simulator's noise level are not reported, since they violate the protocol of \cref{sec:experiments}. \method{} differs in three ways: the controller-consistent chains of \cref{sec:chains} replace the re-routing density, expected encounters (including head-on flux) replace occupancy-based congestion prices, and the encounter costs are calibrated by NNLS instead of being set as a potential.
+\end{itemize}
+
+\begin{table}[H]
+  \caption{The noise-free re-routing fluid (CSDT, $\beta=1$, linear potential; selected on validation) and
+    \method{}, static test instances. Range over the 7 noise settings of the mean realised completion time
+    relative to whole-task Hungarian on $d(a,p)+d(p,q)$ (\%), and the number of (setting, $n$) cells whose
+    95\% CI is entirely negative.}
+  \label{tab:reroute}
+  \centering
+  \small
+  \begin{tabular}{lcccc}
+    \toprule
+    variant & $n=4$ & $n=8$ & $n=16$ & significant gains \\
+    \midrule
+    \tabinput{generated/tab_reroute.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Implementation Details}
+\label{app:implementation}
+
+\textbf{Forward recursion.} For each row $r=(i,j)$ the arrays $\rho^0_r,\rho^1_r\in\R^{|V|}$ hold the
+two working phases. One step applies the routing masks $\sigma_{p_j}$ and $\sigma_{q_j}$ (precomputed
+from BFS distances), scatters the successful moves, scatters the noise mass according to $\hat K$ (blocked
+moves map to the cell itself), and then transfers the mass at $p_j$ from phase 0 to phase 1 and the
+mass at $q_j$ from phase 1 to $\parked$. The directional flux $F$ is the realised displacement mass per
+direction. All rows of all problems in a chunk are stacked into one tensor and processed by one sequence
+of gather and scatter kernels per step.
+
+\textbf{Tensors.} With $A_r=\mathrm{vec}(\rho_r)\in\R^{(H+1)|V|}$, $\Ev=AA^\top$ restricted to pairs of
+different agents. $\Ep$ is an \texttt{einsum} of $\rho_r(\cdot,q_l)$ with $\pi_{r'}(\cdot)$. $\Eh=F\tilde F^\top$,
+where $\tilde F$ gathers $F$ at $(\nb(x,a),\bar a)$. Agents carrying a task are extra rows with fixed
+tasks and enter $L$ by the same products; stationary agents enter $L$ through
+$\sum_s\rho_r(s,c)$.
+
+\textbf{Horizon and terminal cost.} We use
+$H=\min\{160,\lceil1.1(\max T^{\to p}+\max T^{p\to q})\rceil+4\}$, computed from value-iteration hitting
+times. $R$ uses the optimal stochastic-shortest-path values computed by value iteration under the same
+kernel.
+
+\textbf{Solver settings.} $K=10$ Frank--Wolfe iterations; local search stops after 100 improving
+steps or when no move or swap improves; idle cost $c_\varnothing=10^6$. Only free tasks, not
+already-picked ones, are offered in lifelong episodes, and all available agents are reassignable at
+each decision, as in the Hungarian baseline.
+
+\textbf{Fitted model.} \Cref{tab:betas} lists, for every candidate $\hat p$, the residual of the pooled
+NNLS fit \cref{eq:nnls} and the fitted coefficients; the selected rows are bold. The fit selects
+$\hat p=\FitPhatMapd$ on the MAPD benchmark and $\hat p=\FitPhatSalt$ on SALT's benchmark. On SALT's coupled
+benchmark, parked (frozen) blockers dominate.
+
+\begin{table}[H]
+  \caption{Selection of the planner's noise parameter $\hat p$ and encounter costs (steps per expected
+    encounter) on validation data pooled over the noise levels $p\in\{0,0.1,0.25\}$. RMSE of the realised
+    cost in steps; bold: selected.}
+  \label{tab:betas}
+  \centering
+  \small
+  \begin{tabular}{lccccccc}
+    \toprule
+    & \multicolumn{3}{c}{MAPD benchmark ($\bp\equiv\bv$)} & \multicolumn{4}{c}{SALT coupled benchmark} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-8}
+    $\hat p$ & RMSE & $\bv$ & $\bh$ & RMSE & $\bv$ & $\bh$ & $\bp$ \\
+    \midrule
+    \tabinput{generated/tab_betas.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Tests.} Unit tests check the reductions of \cref{prop:reduction} on 30 instances, mass
+conservation under every kernel, the absence of self-interaction, the symmetry of $\Eh$, the expected
+completion time of the chain against value iteration under $\hat K$, and that \method{}'s decisions are
+identical whatever noise level and type the scenario carries, i.e.\ that the planner cannot read them.
+
+\textbf{Compute.} One NVIDIA RTX 6000 Ada GPU, shared with unrelated jobs; each process capped at
+10\,GB. Simulations ran on at most 12 CPU cores.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Benchmark Details}
+\label{app:benchmarks}
+
+\textbf{Simulator.}
+\begin{itemize}
+  \item \emph{Step.} Each step releases tasks, applies breakdowns and dynamic obstacles, calls the assignment policy at decision epochs, computes PIBT moves, applies execution noise and then iterative conflict cancellation.
+  \item \emph{Decision epochs.} Event-triggered (an agent becomes free or a task is released) plus every 10 steps.
+  \item \emph{Noise.} Kernel $K^{\mathrm M}$ with independent, $4{\times}4$-zone or global failure draws.
+  \item \emph{Agents and tasks.} Agents pick up on arrival at $p_j$ and complete on arrival at $q_j$; the assignment layer may reassign any agent that is not carrying.
+  \item \emph{Randomness.} All noise is pre-drawn per scenario seed, so paired runs share noise streams (common random numbers).
+\end{itemize}
+
+\textbf{Splits.}
+\begin{itemize}
+  \item \emph{Training maps.} 49 generated maps (open, bottleneck, warehouse, dynamic; $12$--$16$ cells per side).
+  \item \emph{ID test.} 4--8 agents, $p\sim U[0,0.15]$, load 0.3--0.9.
+  \item \emph{Overload.} 4--8 agents, 12--48 initial tasks, load 1.0--1.5.
+  \item \emph{Sweep.} Maps \texttt{open-16}, \texttt{warehouse-16}, \texttt{bottleneck-16} and the MovingAI \texttt{room-32-32-4} map, crossed with $n\in\{4,8,16,24\}$, load $\{0.5,1,1.5\}$ and $p\in\{0,0.1,0.2\}$; two repetitions per cell.
+  \item \emph{Validation.} \texttt{val\_dyn} (132 episodes): overload and dense-warehouse scenarios drawn with repetition indices disjoint from the sweep, used to choose the lateness weight (\cref{tab:val-episodes}).
+\end{itemize}
+
+\textbf{Static instances.}
+\begin{itemize}
+  \item \emph{Instances.} Experiment-2 instances on five maps with $n\in\{4,8,16\}$ and $m=1.5n$; deadlines are inactive.
+  \item \emph{Realised cost.} The total completion time of the assigned tasks, with unfinished tasks counted at 4 times the map diameter, averaged over 8 noise seeds.
+  \item \emph{Seeds.} $10^4k+100s+\lfloor100p\rfloor$ for instance $k$ and seed $s$, identical across methods.
+  \item \emph{Validation.} Instances 100--105 (calibration and model selection).
+  \item \emph{Calibration evaluation.} The test instances' Experiment-2 candidates: Hungarian, congestion Hungarian, local search and exact optima of $J_{\mathrm{cpl}}$, greedy, and model-based diffusion.
+\end{itemize}
+
+\textbf{SALT benchmark.}
+\begin{itemize}
+  \item \emph{Configuration.} The official environment: $11{\times}30$ grid, start column 0, targets in the last ten columns, horizon 100.
+  \item \emph{Rollouts.} Unreached agents are rematched to unoccupied targets at every step, and the noise generator is seeded with the evaluation seed plus $10^4$, as in SALT's rollouts.
+  \item \emph{Coupled variant.} Moves into occupied or contested cells and head-on swaps are cancelled iteratively, and arrived agents freeze.
+  \item \emph{SALT numbers.} Official SALT-Q and SALT-PPO checkpoints at the paper's training budget (3 training seeds each), and SALT-Q trained with the same blocking rule (3 seeds, $p=0.1$).
+  \item \emph{Interaction count.} Episodes $\times$ agents $\times$ horizon, SALT's convention.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{How \method{}'s Robots Move}
+\label{app:moves}
+
+\Cref{fig:moves-static,fig:moves-lifelong,fig:moves-salt} replay one instance of each benchmark type with
+Hungarian and with \method{}, on the same instance and noise. Instances are chosen by fixed rules stated in
+the captions, not by appearance. Heat maps count robot visits per cell; red circles mark cells where a robot
+with a goal waited, scaled by the number of waiting steps.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_moves_static.pdf}
+  \caption{Static assignment: the $n=16$ test instance (warehouse map) with the median gain of \method{} at
+    independent slip $p=0.1$. Titles give the realised total completion time (mean over the 8 noise seeds)
+    and the number of waiting steps in the replayed seed. \method{}'s assigned trips are shorter in total
+    (233 vs.\ 251 shortest-path steps) and its robots wait less in this seed (36 vs.\ 43 steps), so tasks
+    finish earlier (right).}
+  \label{fig:moves-static}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_moves_lifelong.pdf}
+  \caption{Lifelong pickup and delivery: the bottleneck episode with 24 robots (slip 0.1, load 1.0) whose
+    throughput gain is closest to the median gain of that regime (+23\% vs.\ median +21\%). With both methods,
+    traffic and waiting concentrate around the single doorway (bottom). With \method{}, robots wait 37\% less
+    (1{,}098 vs.\ 1{,}735 waiting steps) and deliver 91 tasks instead of 74 (right).}
+  \label{fig:moves-lifelong}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_moves_salt.pdf}
+  \caption{SALT's coupled grid world, $N=21$, $p=0$, evaluation seed 0 (shaded: target columns). Trajectories
+    are coloured by arrival time (darker = later); red: robots that never arrive, with $\times$ at their final
+    cell. With OT\,+\,PIBT, six robots never arrive: three end directly behind robots that froze on their
+    targets and three queue behind those. \method{}, with the same controller, delivers all 21 robots. Right: arrival time against target
+    column; robots that never arrive are plotted at the horizon (100).}
+  \label{fig:moves-salt}
+\end{figure}
+
+\section{Additional Results}
+\label{app:results}
+
+This appendix gives the detail behind the three main tables.
+
+\subsection{Static assignment}
+\label{app:static}
+
+\begin{table}[H]
+  \caption{Static assignment per noise setting (test): realised total completion time of \method{} relative to
+    SP0, Hungarian on the planner's expected whole-task times (i.e.\ \method{} with $\beta=0$ and the same
+    $\hat p$), \%, mean\pmsmall{95\% CI} over 30 instances. Bold: CI entirely negative. The planner uses one
+    configuration for all settings; zone and global noise never appear in calibration. Bottom rows: averages
+    relative to plain Hungarian.}
+  \label{tab:static}
+  \centering
+  \small
+  \begin{tabular}{llccc}
+    \toprule
+    noise & $p$ & $n=4$ & $n=8$ & $n=16$ \\
+    \midrule
+    \tabinput{generated/tab_static.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Lifelong pickup and delivery}
+\label{app:lifelong}
+
+\begin{table}[H]
+  \caption{Lifelong test episodes by regime: \method{} relative to Hungarian and to SP0 (\method{} with
+    $\beta=0$). Throughput in \%, flow time in steps, deadline misses in percentage points;
+    mean\pmsmall{95\% CI}.}
+  \label{tab:episodes}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{lrcccc}
+    \toprule
+    & & \multicolumn{2}{c}{throughput (\%)} & \multicolumn{2}{c}{\method{} vs.\ Hungarian} \\
+    \cmidrule(lr){3-4}\cmidrule(lr){5-6}
+    regime & episodes & \method{} vs.\ Hung. & \method{} vs.\ SP0 & flow time & deadline misses \\
+    \midrule
+    \tabinput{generated/tab_episodes.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Choosing the lateness weight $w$ (task cost $T_{ij}+w\,\E[(\tau_{ij}-\text{deadline})^+]$) on the
+    132 validation episodes (\texttt{val\_dyn}: overload and dense-warehouse scenarios disjoint from test),
+    before any test run. Throughput relative to Hungarian (\%) over all episodes and per regime, and the
+    change in deadline misses (points). Bold: selected (largest mean throughput gain).}
+  \label{tab:val-episodes}
+  \centering
+  \small
+  \begin{tabular}{lcccc}
+    \toprule
+    $w$ & all (132) & overload & dense warehouse & deadline misses \\
+    \midrule
+    \tabinput{generated/tab_val_episodes.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Finite-horizon goal reaching (SALT benchmark)}
+\label{app:salt}
+
+\begin{table}[H]
+  \caption{Decoupled environment, mean travel time per $(p,N)$; all methods reach 100\% of targets.}
+  \label{tab:salt-dec}
+  \centering
+  \small
+  \begin{tabular}{lccccccccc}
+    \toprule
+    & \multicolumn{3}{c}{$p=0$} & \multicolumn{3}{c}{$p=0.1$} & \multicolumn{3}{c}{$p=0.25$} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+    method & 7 & 14 & 21 & 7 & 14 & 21 & 7 & 14 & 21 \\
+    \midrule
+    \tabinput{generated/tab_salt_dec.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Coupled environment, reach rate (\%) per $(p,N)$, mean over 50 evaluation seeds (SALT methods also
+    averaged over 3 training seeds).}
+  \label{tab:salt-reach}
+  \centering
+  \small
+  \begin{tabular}{lccccccccc}
+    \toprule
+    & \multicolumn{3}{c}{$p=0$} & \multicolumn{3}{c}{$p=0.1$} & \multicolumn{3}{c}{$p=0.25$} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+    method & 7 & 14 & 21 & 7 & 14 & 21 & 7 & 14 & 21 \\
+    \midrule
+    \tabinput{generated/tab_salt_cpl_reach.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Coupled environment, mean time-to-reach per $(p,N)$ (unreached robots counted at the horizon of 100).}
+  \label{tab:salt-travel}
+  \centering
+  \small
+  \begin{tabular}{lccccccccc}
+    \toprule
+    & \multicolumn{3}{c}{$p=0$} & \multicolumn{3}{c}{$p=0.1$} & \multicolumn{3}{c}{$p=0.25$} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+    method & 7 & 14 & 21 & 7 & 14 & 21 & 7 & 14 & 21 \\
+    \midrule
+    \tabinput{generated/tab_salt_cpl_travel.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Interactions needed to hold a reach level. SALT-PPO: training interactions in the decoupled
+    environment at each noise level (mean of 3 seeds). \method{}: calibration interactions in the coupled
+    environment for its single configuration (fitted on rows pooled over noise levels), reach evaluated at
+    each $p$ and pooled over $N$.}
+  \label{tab:milestones}
+  \centering
+  \small
+  \begin{tabular}{lcccccccc}
+    \toprule
+    & \multicolumn{4}{c}{SALT-PPO (decoupled training)} & \multicolumn{4}{c}{\method{} (coupled calibration)} \\
+    \cmidrule(lr){2-5}\cmidrule(lr){6-9}
+    $p$ & 70\% & 90\% & 95\% & 99\% & 70\% & 90\% & 95\% & 99\% \\
+    \midrule
+    \tabinput{generated/tab_milestones.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[H]
+  \caption{Calibration data and coupled reach. The pooled calibration set (rows: instance, candidate and noise
+    level, 8 episodes each) is subsampled to $k$ rows ($k=0$: $\beta=0$, $\hat p=0$); $\hat p$ and the
+    coefficients are refitted on the subsample, and the one resulting configuration is evaluated at every $p$
+    on 20 evaluation seeds per cell. Milestone: smallest number of interactions from which both subsamples, at
+    that size and at every larger size, hold the threshold.}
+  \label{tab:milestones-full}
+  \centering
+  \scriptsize
+  \begin{tabular}{llcccccccccccc}
+    \toprule
+    & & \multicolumn{8}{c}{reach (\%) at calibration size $k$} & \multicolumn{3}{c}{interactions to hold} \\
+    \cmidrule(lr){3-10}\cmidrule(lr){11-13}
+    $p$ & $N$ & 0 & 1 & 2 & 4 & 8 & 16 & 64 & 256 & 90\% & 99\% & 100\% \\
+    \midrule
+    \tabinput{generated/tab_milestones_full.tex}
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Reproducibility}
+\label{app:repro}
+
+All code, data generators and raw results are part of the supplementary material.
+\begin{itemize}
+  \item \emph{Method.} \texttt{src/methods/csdt\_sp.py} (chains, tensors, solver), \texttt{csdt\_salt.py} (SALT adapters) and \texttt{csdt.py} (the fluid formulation and value iteration).
+  \item \emph{Experiments.} \texttt{scripts/run\_csdt\_fair.py} (fit of $\hat p$ and $\beta$, static assignment, lateness choice, config freezing, SALT benchmark and calibration-size study), \texttt{run\_csdt\_exp.py} (episodes); \texttt{csdt\_fair\_chain.sh} runs the whole protocol in order and refuses to run test episodes on an unfrozen configuration.
+  \item \emph{Paper assets.} Every table body and figure in this paper is generated from the raw results by \texttt{reports/icml/make\_assets.py}, \texttt{make\_moves\_figs.py} and \texttt{find\_example.py}.
+\end{itemize}
+
+\end{document}

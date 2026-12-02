@@ -1,0 +1,80 @@
+/mnt/data1/diffusion/rl/envs/main/bin/python /mnt/data1/diffusion/rl/scripts/run_salt_official.py --noise_mode global --p 0.25 --seed 0 --eval_seeds 50 --device cpu --outdir /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__global__p0.25__s0 --sep_method q --sep_episodes 1 --mappo_batches 1000 --mappo_batch_eps 64 --run_ippo --ippo_batches 1000 --ippo_batch_eps 64 --run_qmix --qmix_batches 1000 --qmix_batch_eps 64 --run_vdn --vdn_batches 1000 --vdn_batch_eps 64
+[sep] evaluation assignment cost: learned
+[device] neural methods will run on cpu
+[wandb] log cadence: sep_methods=['q'] (q:1 episodes, ddqn/ppo/a2c:5 batches) | mappo every 1 batches (64 episodes); mappo_modes=['relative_targets']; ippo=on ippo_modes=['relative_targets'] every 1 batches; happo=off;  qmix=on qmix_modes=['relative_targets'] every 1 batches; vdn=on vdn_modes=['relative_targets'] every 1 batches; mfq=off mfq_local=off
+
+============================================================
+  SEPARATION[q] — global noise  (p=0.25)
+============================================================
+[sep] Saved Q to /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__global__p0.25__s0/p0.25_20261201_151059/global/Q_sep_global.npy
+
+============================================================
+  MAPPO variants — global noise  (p=0.25)  (1000×64 eps each)
+============================================================
+[MAPPO-global|relative_targets] batch  500/1000  episodes= 32000  mean_reward=-442.16  reach_rate=75.00%
+[MAPPO-global|relative_targets] batch 1000/1000  episodes= 64000  mean_reward=-413.77  reach_rate=78.35%
+
+============================================================
+  IPPO variants — global noise  (p=0.25)  (1000×64 eps each)
+============================================================
+[IPPO-global|relative_targets] batch  125/1000  episodes=  8000  mean_reward=-440.91  reach_rate=71.88%
+[IPPO-global|relative_targets] batch  250/1000  episodes= 16000  mean_reward=-428.83  reach_rate=74.11%
+[IPPO-global|relative_targets] batch  375/1000  episodes= 24000  mean_reward=-432.62  reach_rate=77.23%
+[IPPO-global|relative_targets] batch  500/1000  episodes= 32000  mean_reward=-420.19  reach_rate=76.12%
+[IPPO-global|relative_targets] batch  625/1000  episodes= 40000  mean_reward=-401.38  reach_rate=79.02%
+[IPPO-global|relative_targets] batch  750/1000  episodes= 48000  mean_reward=-418.36  reach_rate=79.69%
+[IPPO-global|relative_targets] batch  875/1000  episodes= 56000  mean_reward=-414.34  reach_rate=80.58%
+[IPPO-global|relative_targets] batch 1000/1000  episodes= 64000  mean_reward=-406.97  reach_rate=79.69%
+
+============================================================
+  QMIX variants — global noise  (p=0.25)  (1000×64 eps each)
+============================================================
+[QMIX-global|relative_targets] batch  125/1000  episodes=  8000  mean_reward=-539.84  reach_rate=56.03%
+[QMIX-global|relative_targets] batch  250/1000  episodes= 16000  mean_reward=-510.75  reach_rate=61.83%
+[QMIX-global|relative_targets] batch  375/1000  episodes= 24000  mean_reward=-569.80  reach_rate=53.79%
+[QMIX-global|relative_targets] batch  500/1000  episodes= 32000  mean_reward=-608.41  reach_rate=44.20%
+[QMIX-global|relative_targets] batch  625/1000  episodes= 40000  mean_reward=-587.77  reach_rate=49.78%
+[QMIX-global|relative_targets] batch  750/1000  episodes= 48000  mean_reward=-527.33  reach_rate=64.06%
+[QMIX-global|relative_targets] batch  875/1000  episodes= 56000  mean_reward=-489.09  reach_rate=68.53%
+[QMIX-global|relative_targets] batch 1000/1000  episodes= 64000  mean_reward=-543.31  reach_rate=57.81%
+
+============================================================
+  VDN variants — global noise  (p=0.25)  (1000×64 eps each)
+============================================================
+[VDN-global|relative_targets] batch  125/1000  episodes=  8000  mean_reward=-884.50  reach_rate=0.00%
+[VDN-global|relative_targets] batch  250/1000  episodes= 16000  mean_reward=-699.14  reach_rate=28.79%
+[VDN-global|relative_targets] batch  375/1000  episodes= 24000  mean_reward=-518.03  reach_rate=50.67%
+[VDN-global|relative_targets] batch  500/1000  episodes= 32000  mean_reward=-509.23  reach_rate=52.23%
+[VDN-global|relative_targets] batch  625/1000  episodes= 40000  mean_reward=-558.42  reach_rate=48.21%
+[VDN-global|relative_targets] batch  750/1000  episodes= 48000  mean_reward=-616.56  reach_rate=42.86%
+[VDN-global|relative_targets] batch  875/1000  episodes= 56000  mean_reward=-609.27  reach_rate=39.51%
+[VDN-global|relative_targets] batch 1000/1000  episodes= 64000  mean_reward=-590.30  reach_rate=46.21%
+
+  Evaluating on 50 seeds (N=7 random targets each) …
+  Sep[q] → OT=189.0±16.0  reach=0.0%  cover=0.0%  t_incl=100.0±0.0  (0.0s train)
+  MAPPO[relative_targets] → OT=9.3±5.6  reach=78.9%  cover=79.5%  t_incl=57.2±6.5  (893.5s train)
+  IPPO[relative_targets] → OT=10.2±6.2  reach=78.6%  cover=78.6%  t_incl=57.5±7.8  (1105.7s train)
+  QMIX[relative_targets] → OT=19.9±10.4  reach=59.7%  cover=60.8%  t_incl=65.2±9.0  (342.8s train)
+  VDN[relative_targets] → OT=61.3±33.3  reach=40.6%  cover=41.8%  t_incl=75.6±9.1  (303.8s train)
+
+========================================================================================================
+  COMPARISON  (50-seed eval, N=7 agents, N=7 random targets per episode)
+========================================================================================================
+noise         algorithm                       OT↓      reach%↑      cover%↑      mean_t↓
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+global        Separation[q]            189.0±16.0          0±0          0±0          N/A
+              MAPPO[relative_targets]      9.3±5.6        79±11        80±11     45.4±7.0
+              IPPO[relative_targets]     10.2±6.2        79±12        79±11     45.9±6.5
+              QMIX[relative_targets]    19.9±10.4        60±14        61±15     41.2±8.7
+              VDN[relative_targets]     61.3±33.3        41±13        42±13    40.3±11.0
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Training efficiency:
+  global        Sep[q]: 0.0M interactions, 0.0s
+               MAPPO[relative_targets] 44.8M interactions, 893.5s
+               IPPO[relative_targets] 44.8M interactions, 1105.7s
+               QMIX[relative_targets] 44.8M interactions, 342.8s
+               VDN[relative_targets] 44.8M interactions, 303.8s
+
+All outputs saved to: /mnt/data1/diffusion/rl/results/raw/salt/pilot_marl_r1000/marl_r1000__global__p0.25__s0/p0.25_20261201_151059
+[salt-compat] shimmed kwargs: {"GoalConditionedTabularQ": ["+assign_goals_by_q (reconstructed)"], "MAPPOConfig": ["device", "early_stop_reach_window_batches"], "IPPOConfig": ["device"], "HAPPOConfig": ["device"], "QMIXConfig": ["device"], "VDNConfig": ["device"], "MFQConfig": ["device", "early_stop_reach_window_batches"], "MFQLocalConfig": ["device", "early_stop_reach_window_batches"]}

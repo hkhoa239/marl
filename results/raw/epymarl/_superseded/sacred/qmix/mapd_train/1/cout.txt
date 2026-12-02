@@ -1,0 +1,295 @@
+[INFO 13:17:26] pymarl Running command 'my_main'
+[INFO 13:17:26] pymarl Started run with ID "1"
+[DEBUG 13:17:26] pymarl Starting Heartbeat
+[DEBUG 13:17:26] my_main Started
+[INFO 13:17:26] my_main Experiment Parameters:
+[INFO 13:17:26] my_main 
+
+{   'action_selector': 'epsilon_greedy',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'q',
+    'batch_size': 32,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 1000,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'double_q': True,
+    'env': 'mapd',
+    'env_args': {   'eval_mode': False,
+                    'key': None,
+                    'limit': None,
+                    'max_tasks': 8,
+                    'n_max': 8,
+                    'pretrained_wrapper': None,
+                    'scenario_split': 'train',
+                    'seed': 0,
+                    'time_limit': 200},
+    'epsilon_anneal_time': 50000,
+    'epsilon_finish': 0.05,
+    'epsilon_start': 1.0,
+    'evaluate': False,
+    'evaluation_epsilon': 0.0,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 64,
+    'hypergroup': None,
+    'hypernet_embed': 64,
+    'hypernet_layers': 2,
+    'label': 'mapd_pilot',
+    'learner': 'q_learner',
+    'learner_log_interval': 50000,
+    'load_step': 0,
+    'local_results_path': '/mnt/data1/diffusion/rl/results/raw/epymarl',
+    'log_interval': 50000,
+    'lr': 0.0005,
+    'mac': 'basic_mac',
+    'mixer': 'qmix',
+    'mixing_embed_dim': 32,
+    'name': 'qmix',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 50000,
+    'save_model': True,
+    'save_model_interval': 500000,
+    'save_replay': False,
+    'seed': 0,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 1000000,
+    'target_update_interval_or_tau': 200,
+    'test_greedy': True,
+    'test_interval': 100000,
+    'test_nepisode': 20,
+    'use_cuda': False,
+    'use_rnn': False,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 13:17:29] my_main Beginning training for 1000000 timesteps
+[INFO 13:17:30] my_main t_env: 659 / 1000000
+[INFO 13:17:30] my_main Estimated time left: 5 seconds. Time passed: 0 seconds
+[INFO 13:17:31] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/qmix_seed0_None_2026-12-01 13:17:26.160141/659
+[INFO 13:18:25] my_main Recent Stats | t_env:      50369 | Episode:      700
+avg_flow_time_censored_mean: 61.7717	completion_rate_mean:      0.6937	conflict_rate_mean:        0.0024	deadline_miss_rate_mean:   0.5406
+ep_length_mean:           65.9000	episode_limit_mean:        1.0000	epsilon:                   1.0000	feasible_assignment_rate_mean:  0.6462
+grad_norm:                 1.9194	loss:                      1.6944	q_taken_mean:              0.0288	return_mean:              -4.7750
+return_std:               10.9732	stuck_frac_mean:           0.0138	switch_rate_mean:          2.8830	target_mean:               0.0417
+tasks_completed_mean:     26.1000	td_error_abs:              0.9870	test_avg_flow_time_censored_mean: 82.2071	test_completion_rate_mean:  0.4225
+test_conflict_rate_mean:   0.0043	test_deadline_miss_rate_mean:  0.8015	test_ep_length_mean:      62.0000	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5103	test_return_mean:        -28.6950	test_return_std:          15.3408	test_stuck_frac_mean:      0.0015
+test_switch_rate_mean:     4.1284	test_tasks_completed_mean: 18.3500	test_throughput_mean:      0.0917	throughput_mean:           0.1305
+
+[INFO 13:19:18] my_main t_env: 100949 / 1000000
+[INFO 13:19:18] my_main Estimated time left: 16 minutes, 15 seconds. Time passed: 1 minutes, 49 seconds
+[INFO 13:19:19] my_main Recent Stats | t_env:     100949 | Episode:     1410
+avg_flow_time_censored_mean: 57.2611	completion_rate_mean:      0.7093	conflict_rate_mean:        0.0030	deadline_miss_rate_mean:   0.5403
+ep_length_mean:           69.0329	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.6811
+grad_norm:                 1.6620	loss:                      1.5525	q_taken_mean:              0.0194	return_mean:              -3.0105
+return_std:               12.2290	stuck_frac_mean:           0.0080	switch_rate_mean:          2.1737	target_mean:               0.0257
+tasks_completed_mean:     28.9250	td_error_abs:              0.9460	test_avg_flow_time_censored_mean: 63.7616	test_completion_rate_mean:  0.6179
+test_conflict_rate_mean:   0.0045	test_deadline_miss_rate_mean:  0.6176	test_ep_length_mean:      65.5250	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.6100	test_return_mean:        -11.5992	test_return_std:          14.1944	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     2.5852	test_tasks_completed_mean: 24.5500	test_throughput_mean:      0.1227	throughput_mean:           0.1446
+
+[INFO 13:20:15] my_main Recent Stats | t_env:     151370 | Episode:     2090
+avg_flow_time_censored_mean: 55.9575	completion_rate_mean:      0.7152	conflict_rate_mean:        0.0031	deadline_miss_rate_mean:   0.5386
+ep_length_mean:           69.7707	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.6953
+grad_norm:                 1.9874	loss:                      1.4205	q_taken_mean:              0.0198	return_mean:              -1.5410
+return_std:               12.7145	stuck_frac_mean:           0.0061	switch_rate_mean:          2.0041	target_mean:               0.0212
+tasks_completed_mean:     29.8439	td_error_abs:              0.8993	test_avg_flow_time_censored_mean: 63.7616	test_completion_rate_mean:  0.6179
+test_conflict_rate_mean:   0.0045	test_deadline_miss_rate_mean:  0.6176	test_ep_length_mean:      65.5250	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.6100	test_return_mean:        -11.5992	test_return_std:          14.1944	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     2.5852	test_tasks_completed_mean: 24.5500	test_throughput_mean:      0.1227	throughput_mean:           0.1492
+
+[INFO 13:21:13] my_main t_env: 201445 / 1000000
+[INFO 13:21:13] my_main Estimated time left: 15 minutes, 12 seconds. Time passed: 3 minutes, 44 seconds
+[INFO 13:21:14] my_main Recent Stats | t_env:     201445 | Episode:     2750
+avg_flow_time_censored_mean: 52.1705	completion_rate_mean:      0.7419	conflict_rate_mean:        0.0030	deadline_miss_rate_mean:   0.4992
+ep_length_mean:           70.8200	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.6722
+grad_norm:                 4.1819	loss:                      1.2634	q_taken_mean:              0.0367	return_mean:               4.3963
+return_std:               12.6404	stuck_frac_mean:           0.0052	switch_rate_mean:          1.8608	target_mean:               0.0335
+tasks_completed_mean:     31.3223	td_error_abs:              0.8372	test_avg_flow_time_censored_mean: 52.9830	test_completion_rate_mean:  0.7046
+test_conflict_rate_mean:   0.0038	test_deadline_miss_rate_mean:  0.4874	test_ep_length_mean:      68.9333	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5946	test_return_mean:          4.7194	test_return_std:          13.2209	test_stuck_frac_mean:      0.0007
+test_switch_rate_mean:     1.9463	test_tasks_completed_mean: 29.0333	test_throughput_mean:      0.1452	throughput_mean:           0.1566
+
+[INFO 13:22:08] my_main Recent Stats | t_env:     251732 | Episode:     3420
+avg_flow_time_censored_mean: 48.2771	completion_rate_mean:      0.7674	conflict_rate_mean:        0.0030	deadline_miss_rate_mean:   0.4458
+ep_length_mean:           71.8578	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.6469
+grad_norm:                 3.8073	loss:                      1.1375	q_taken_mean:              0.0494	return_mean:              13.0889
+return_std:               12.9544	stuck_frac_mean:           0.0045	switch_rate_mean:          1.6082	target_mean:               0.0480
+tasks_completed_mean:     32.8081	td_error_abs:              0.7863	test_avg_flow_time_censored_mean: 52.9830	test_completion_rate_mean:  0.7046
+test_conflict_rate_mean:   0.0038	test_deadline_miss_rate_mean:  0.4874	test_ep_length_mean:      68.9333	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5946	test_return_mean:          4.7194	test_return_std:          13.2209	test_stuck_frac_mean:      0.0007
+test_switch_rate_mean:     1.9463	test_tasks_completed_mean: 29.0333	test_throughput_mean:      0.1452	throughput_mean:           0.1640
+
+[INFO 13:23:03] my_main t_env: 301464 / 1000000
+[INFO 13:23:03] my_main Estimated time left: 12 minutes, 47 seconds. Time passed: 5 minutes, 33 seconds
+[INFO 13:23:05] my_main Recent Stats | t_env:     302173 | Episode:     4090
+avg_flow_time_censored_mean: 42.4482	completion_rate_mean:      0.8029	conflict_rate_mean:        0.0032	deadline_miss_rate_mean:   0.3835
+ep_length_mean:           73.6858	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.6315
+grad_norm:                 4.4791	loss:                      0.9330	q_taken_mean:              0.0664	return_mean:              18.8684
+return_std:               13.4723	stuck_frac_mean:           0.0025	switch_rate_mean:          1.1700	target_mean:               0.0650
+tasks_completed_mean:     35.1296	td_error_abs:              0.7088	test_avg_flow_time_censored_mean: 48.3334	test_completion_rate_mean:  0.7451
+test_conflict_rate_mean:   0.0035	test_deadline_miss_rate_mean:  0.4317	test_ep_length_mean:      71.6000	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5906	test_return_mean:         18.1451	test_return_std:          13.6499	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     1.6743	test_tasks_completed_mean: 32.2625	test_throughput_mean:      0.1613	throughput_mean:           0.1756
+
+[INFO 13:24:14] my_main Recent Stats | t_env:     352373 | Episode:     4750
+avg_flow_time_censored_mean: 38.1235	completion_rate_mean:      0.8332	conflict_rate_mean:        0.0030	deadline_miss_rate_mean:   0.3176
+ep_length_mean:           74.3106	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5957
+grad_norm:                 4.8949	loss:                      0.7915	q_taken_mean:              0.0976	return_mean:              20.8489
+return_std:               13.3435	stuck_frac_mean:           0.0026	switch_rate_mean:          1.0167	target_mean:               0.0982
+tasks_completed_mean:     36.3936	td_error_abs:              0.6442	test_avg_flow_time_censored_mean: 48.3334	test_completion_rate_mean:  0.7451
+test_conflict_rate_mean:   0.0035	test_deadline_miss_rate_mean:  0.4317	test_ep_length_mean:      71.6000	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5906	test_return_mean:         18.1451	test_return_std:          13.6499	test_stuck_frac_mean:      0.0010
+test_switch_rate_mean:     1.6743	test_tasks_completed_mean: 32.2625	test_throughput_mean:      0.1613	throughput_mean:           0.1820
+
+[INFO 13:25:19] my_main t_env: 401738 / 1000000
+[INFO 13:25:19] my_main Estimated time left: 13 minutes, 31 seconds. Time passed: 7 minutes, 50 seconds
+[INFO 13:25:22] my_main Recent Stats | t_env:     402519 | Episode:     5420
+avg_flow_time_censored_mean: 33.3910	completion_rate_mean:      0.8637	conflict_rate_mean:        0.0030	deadline_miss_rate_mean:   0.2489
+ep_length_mean:           75.3025	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5524
+grad_norm:                 5.2898	loss:                      0.6933	q_taken_mean:              0.1278	return_mean:              21.8628
+return_std:               13.4252	stuck_frac_mean:           0.0027	switch_rate_mean:          0.8060	target_mean:               0.1286
+tasks_completed_mean:     37.8467	td_error_abs:              0.5950	test_avg_flow_time_censored_mean: 44.8992	test_completion_rate_mean:  0.7682
+test_conflict_rate_mean:   0.0033	test_deadline_miss_rate_mean:  0.3936	test_ep_length_mean:      74.1900	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5739	test_return_mean:         22.2293	test_return_std:          14.1804	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     1.5116	test_tasks_completed_mean: 34.5800	test_throughput_mean:      0.1729	throughput_mean:           0.1892
+
+[INFO 13:26:33] my_main Recent Stats | t_env:     453187 | Episode:     6090
+avg_flow_time_censored_mean: 31.5578	completion_rate_mean:      0.8721	conflict_rate_mean:        0.0030	deadline_miss_rate_mean:   0.2155
+ep_length_mean:           75.4544	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5378
+grad_norm:                 3.5443	loss:                      0.6670	q_taken_mean:              0.1422	return_mean:              21.5979
+return_std:               13.5571	stuck_frac_mean:           0.0026	switch_rate_mean:          0.6731	target_mean:               0.1467
+tasks_completed_mean:     38.1490	td_error_abs:              0.5784	test_avg_flow_time_censored_mean: 44.8992	test_completion_rate_mean:  0.7682
+test_conflict_rate_mean:   0.0033	test_deadline_miss_rate_mean:  0.3936	test_ep_length_mean:      74.1900	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5739	test_return_mean:         22.2293	test_return_std:          14.1804	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     1.5116	test_tasks_completed_mean: 34.5800	test_throughput_mean:      0.1729	throughput_mean:           0.1907
+
+[INFO 13:27:50] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/qmix_seed0_None_2026-12-01 13:17:26.160141/501409
+[INFO 13:27:52] my_main t_env: 502162 / 1000000
+[INFO 13:27:52] my_main Estimated time left: 12 minutes, 36 seconds. Time passed: 10 minutes, 22 seconds
+[INFO 13:27:56] my_main Recent Stats | t_env:     503546 | Episode:     6760
+avg_flow_time_censored_mean: 31.3510	completion_rate_mean:      0.8703	conflict_rate_mean:        0.0029	deadline_miss_rate_mean:   0.2133
+ep_length_mean:           75.3946	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5354
+grad_norm:                 9.0202	loss:                      0.7245	q_taken_mean:              0.1719	return_mean:              20.9819
+return_std:               13.4445	stuck_frac_mean:           0.0032	switch_rate_mean:          0.7057	target_mean:               0.1643
+tasks_completed_mean:     38.0076	td_error_abs:              0.6009	test_avg_flow_time_censored_mean: 34.4202	test_completion_rate_mean:  0.8595
+test_conflict_rate_mean:   0.0031	test_deadline_miss_rate_mean:  0.2725	test_ep_length_mean:      77.3200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5813	test_return_mean:         22.2964	test_return_std:          14.1536	test_stuck_frac_mean:      0.0009
+test_switch_rate_mean:     0.7654	test_tasks_completed_mean: 38.8900	test_throughput_mean:      0.1945	throughput_mean:           0.1900
+
+[INFO 13:29:20] my_main Recent Stats | t_env:     553603 | Episode:     7420
+avg_flow_time_censored_mean: 30.9683	completion_rate_mean:      0.8719	conflict_rate_mean:        0.0028	deadline_miss_rate_mean:   0.2076
+ep_length_mean:           75.3791	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5300
+grad_norm:                 9.9519	loss:                      0.7254	q_taken_mean:              0.1900	return_mean:              21.1302
+return_std:               13.3718	stuck_frac_mean:           0.0028	switch_rate_mean:          0.6552	target_mean:               0.1837
+tasks_completed_mean:     38.0634	td_error_abs:              0.5926	test_avg_flow_time_censored_mean: 34.4202	test_completion_rate_mean:  0.8595
+test_conflict_rate_mean:   0.0031	test_deadline_miss_rate_mean:  0.2725	test_ep_length_mean:      77.3200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5813	test_return_mean:         22.2964	test_return_std:          14.1536	test_stuck_frac_mean:      0.0009
+test_switch_rate_mean:     0.7654	test_tasks_completed_mean: 38.8900	test_throughput_mean:      0.1945	throughput_mean:           0.1903
+
+[INFO 13:30:59] my_main t_env: 602579 / 1000000
+[INFO 13:30:59] my_main Estimated time left: 12 minutes, 20 seconds. Time passed: 13 minutes, 29 seconds
+[INFO 13:31:07] my_main Recent Stats | t_env:     604138 | Episode:     8100
+avg_flow_time_censored_mean: 30.8474	completion_rate_mean:      0.8702	conflict_rate_mean:        0.0028	deadline_miss_rate_mean:   0.2052
+ep_length_mean:           75.5336	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5326
+grad_norm:                 9.5601	loss:                      0.7235	q_taken_mean:              0.2015	return_mean:              21.8459
+return_std:               13.6852	stuck_frac_mean:           0.0028	switch_rate_mean:          0.6421	target_mean:               0.1937
+tasks_completed_mean:     38.1779	td_error_abs:              0.5884	test_avg_flow_time_censored_mean: 31.5486	test_completion_rate_mean:  0.8725
+test_conflict_rate_mean:   0.0030	test_deadline_miss_rate_mean:  0.2316	test_ep_length_mean:      79.6200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5397	test_return_mean:         22.9357	test_return_std:          14.2092	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     0.6551	test_tasks_completed_mean: 41.3400	test_throughput_mean:      0.2067	throughput_mean:           0.1909
+
+[INFO 13:33:36] my_main Recent Stats | t_env:     654267 | Episode:     8760
+avg_flow_time_censored_mean: 31.0086	completion_rate_mean:      0.8682	conflict_rate_mean:        0.0028	deadline_miss_rate_mean:   0.2054
+ep_length_mean:           75.1095	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5381
+grad_norm:                11.6181	loss:                      0.7333	q_taken_mean:              0.2038	return_mean:              21.8671
+return_std:               13.4097	stuck_frac_mean:           0.0029	switch_rate_mean:          0.6498	target_mean:               0.2041
+tasks_completed_mean:     37.7914	td_error_abs:              0.5935	test_avg_flow_time_censored_mean: 31.5486	test_completion_rate_mean:  0.8725
+test_conflict_rate_mean:   0.0030	test_deadline_miss_rate_mean:  0.2316	test_ep_length_mean:      79.6200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5397	test_return_mean:         22.9357	test_return_std:          14.2092	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     0.6551	test_tasks_completed_mean: 41.3400	test_throughput_mean:      0.2067	throughput_mean:           0.1890
+
+[INFO 13:36:01] my_main t_env: 702750 / 1000000
+[INFO 13:36:01] my_main Estimated time left: 14 minutes, 55 seconds. Time passed: 18 minutes, 31 seconds
+[INFO 13:36:11] my_main Recent Stats | t_env:     704801 | Episode:     9440
+avg_flow_time_censored_mean: 30.6806	completion_rate_mean:      0.8707	conflict_rate_mean:        0.0028	deadline_miss_rate_mean:   0.2004
+ep_length_mean:           75.3459	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5387
+grad_norm:                13.1194	loss:                      0.7374	q_taken_mean:              0.2146	return_mean:              22.1778
+return_std:               13.5183	stuck_frac_mean:           0.0033	switch_rate_mean:          0.6246	target_mean:               0.2101
+tasks_completed_mean:     38.1041	td_error_abs:              0.5898	test_avg_flow_time_censored_mean: 31.5000	test_completion_rate_mean:  0.8712
+test_conflict_rate_mean:   0.0030	test_deadline_miss_rate_mean:  0.2283	test_ep_length_mean:      79.2600	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5445	test_return_mean:         22.2482	test_return_std:          14.8243	test_stuck_frac_mean:      0.0012
+test_switch_rate_mean:     0.6178	test_tasks_completed_mean: 41.3200	test_throughput_mean:      0.2066	throughput_mean:           0.1905
+
+[INFO 13:38:02] my_main Recent Stats | t_env:     755154 | Episode:    10110
+avg_flow_time_censored_mean: 30.2876	completion_rate_mean:      0.8746	conflict_rate_mean:        0.0028	deadline_miss_rate_mean:   0.1926
+ep_length_mean:           75.0815	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5390
+grad_norm:                 8.1532	loss:                      0.6755	q_taken_mean:              0.2096	return_mean:              22.4917
+return_std:               13.3693	stuck_frac_mean:           0.0026	switch_rate_mean:          0.6041	target_mean:               0.2175
+tasks_completed_mean:     38.0198	td_error_abs:              0.5594	test_avg_flow_time_censored_mean: 31.5000	test_completion_rate_mean:  0.8712
+test_conflict_rate_mean:   0.0030	test_deadline_miss_rate_mean:  0.2283	test_ep_length_mean:      79.2600	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5445	test_return_mean:         22.2482	test_return_std:          14.8243	test_stuck_frac_mean:      0.0012
+test_switch_rate_mean:     0.6178	test_tasks_completed_mean: 41.3200	test_throughput_mean:      0.2066	throughput_mean:           0.1901
+
+[INFO 13:40:11] my_main t_env: 803333 / 1000000
+[INFO 13:40:11] my_main Estimated time left: 8 minutes, 9 seconds. Time passed: 22 minutes, 42 seconds
+[INFO 13:40:19] my_main Recent Stats | t_env:     805625 | Episode:    10780
+avg_flow_time_censored_mean: 30.1563	completion_rate_mean:      0.8729	conflict_rate_mean:        0.0029	deadline_miss_rate_mean:   0.1909
+ep_length_mean:           75.1385	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5430
+grad_norm:                 8.0137	loss:                      0.6751	q_taken_mean:              0.2164	return_mean:              22.4705
+return_std:               13.4326	stuck_frac_mean:           0.0031	switch_rate_mean:          0.6368	target_mean:               0.2244
+tasks_completed_mean:     38.0117	td_error_abs:              0.5617	test_avg_flow_time_censored_mean: 30.1302	test_completion_rate_mean:  0.8764
+test_conflict_rate_mean:   0.0029	test_deadline_miss_rate_mean:  0.2133	test_ep_length_mean:      78.2200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5455	test_return_mean:         22.4623	test_return_std:          13.8104	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     0.5321	test_tasks_completed_mean: 40.5800	test_throughput_mean:      0.2029	throughput_mean:           0.1901
+
+[INFO 13:42:12] my_main Recent Stats | t_env:     855832 | Episode:    11440
+avg_flow_time_censored_mean: 29.9534	completion_rate_mean:      0.8755	conflict_rate_mean:        0.0030	deadline_miss_rate_mean:   0.1869
+ep_length_mean:           74.9789	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5454
+grad_norm:                 9.5855	loss:                      0.6796	q_taken_mean:              0.2358	return_mean:              22.4447
+return_std:               12.9571	stuck_frac_mean:           0.0031	switch_rate_mean:          0.6139	target_mean:               0.2406
+tasks_completed_mean:     37.8785	td_error_abs:              0.5623	test_avg_flow_time_censored_mean: 30.1302	test_completion_rate_mean:  0.8764
+test_conflict_rate_mean:   0.0029	test_deadline_miss_rate_mean:  0.2133	test_ep_length_mean:      78.2200	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5455	test_return_mean:         22.4623	test_return_std:          13.8104	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     0.5321	test_tasks_completed_mean: 40.5800	test_throughput_mean:      0.2029	throughput_mean:           0.1894
+
+[INFO 13:43:59] my_main t_env: 903675 / 1000000
+[INFO 13:43:59] my_main Estimated time left: 3 minutes, 38 seconds. Time passed: 26 minutes, 30 seconds
+[INFO 13:44:05] my_main Recent Stats | t_env:     906037 | Episode:    12100
+avg_flow_time_censored_mean: 29.3954	completion_rate_mean:      0.8783	conflict_rate_mean:        0.0029	deadline_miss_rate_mean:   0.1813
+ep_length_mean:           75.3782	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5469
+grad_norm:                 7.8408	loss:                      0.6744	q_taken_mean:              0.2657	return_mean:              23.1572
+return_std:               12.9024	stuck_frac_mean:           0.0031	switch_rate_mean:          0.5869	target_mean:               0.2617
+tasks_completed_mean:     38.2471	td_error_abs:              0.5568	test_avg_flow_time_censored_mean: 29.9707	test_completion_rate_mean:  0.8777
+test_conflict_rate_mean:   0.0028	test_deadline_miss_rate_mean:  0.2030	test_ep_length_mean:      75.1100	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5577	test_return_mean:         21.2753	test_return_std:          12.7819	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     0.4473	test_tasks_completed_mean: 38.5800	test_throughput_mean:      0.1929	throughput_mean:           0.1912
+
+[INFO 13:45:25] my_main Recent Stats | t_env:     956729 | Episode:    12770
+avg_flow_time_censored_mean: 29.3342	completion_rate_mean:      0.8787	conflict_rate_mean:        0.0029	deadline_miss_rate_mean:   0.1788
+ep_length_mean:           75.4258	episode_limit_mean:        1.0000	epsilon:                   0.0500	feasible_assignment_rate_mean:  0.5516
+grad_norm:                 6.3174	loss:                      0.6693	q_taken_mean:              0.2864	return_mean:              23.4404
+return_std:               12.8281	stuck_frac_mean:           0.0027	switch_rate_mean:          0.5774	target_mean:               0.2871
+tasks_completed_mean:     38.2271	td_error_abs:              0.5587	test_avg_flow_time_censored_mean: 29.9707	test_completion_rate_mean:  0.8777
+test_conflict_rate_mean:   0.0028	test_deadline_miss_rate_mean:  0.2030	test_ep_length_mean:      75.1100	test_episode_limit_mean:   1.0000
+test_feasible_assignment_rate_mean:  0.5577	test_return_mean:         21.2753	test_return_std:          12.7819	test_stuck_frac_mean:      0.0011
+test_switch_rate_mean:     0.4473	test_tasks_completed_mean: 38.5800	test_throughput_mean:      0.1929	throughput_mean:           0.1911
+
+[INFO 13:46:37] my_main Finished Training
+[DEBUG 13:46:38] my_main Finished after 0:29:12.

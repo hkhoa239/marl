@@ -1,0 +1,105 @@
+[INFO 13:15:13] pymarl Running command 'my_main'
+[INFO 13:15:13] pymarl Started run with ID "1"
+[DEBUG 13:15:13] pymarl Starting Heartbeat
+[DEBUG 13:15:13] my_main Started
+[INFO 13:15:13] my_main Experiment Parameters:
+[INFO 13:15:13] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 10,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 10,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'cv_critic',
+    'entropy_coef': 0.001,
+    'env': 'mapd',
+    'env_args': {   'eval_mode': False,
+                    'key': None,
+                    'limit': None,
+                    'max_tasks': 8,
+                    'n_max': 8,
+                    'pretrained_wrapper': None,
+                    'scenario_split': 'train',
+                    'seed': 0,
+                    'time_limit': 200},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 5000,
+    'load_step': 0,
+    'local_results_path': '/mnt/data1/diffusion/rl/results/raw/epymarl',
+    'log_interval': 5000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'mappo',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 5000,
+    'save_model': False,
+    'save_model_interval': 50000,
+    'save_replay': False,
+    'seed': 0,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 10000,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 5000,
+    'test_nepisode': 10,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 13:15:15] my_main Beginning training for 10000 timesteps
+[INFO 13:15:17] my_main t_env: 660 / 10000
+[INFO 13:15:17] my_main Estimated time left: 4 seconds. Time passed: 2 seconds
+[INFO 13:15:29] my_main Recent Stats | t_env:       5171 | Episode:       70
+advantage_mean:           -0.0605	agent_grad_norm:           0.0625	avg_flow_time_censored_mean: 61.2287	completion_rate_mean:      0.6880
+conflict_rate_mean:        0.0039	critic_grad_norm:          1.3304	critic_loss:               8.5854	deadline_miss_rate_mean:   0.5415
+ep_length_mean:           66.0000	episode_limit_mean:        1.0000	feasible_assignment_rate_mean:  0.6627	pg_loss:                   0.0544
+pi_max:                    0.6514	q_taken_mean:             -0.0432	return_mean:              -3.5060	return_std:               13.2007
+stuck_frac_mean:           0.0019	switch_rate_mean:          2.7740	target_mean:              -0.1037	tasks_completed_mean:     26.5000
+td_error_abs:              2.3095	test_avg_flow_time_censored_mean: 40.6498	test_completion_rate_mean:  0.7437	test_conflict_rate_mean:   0.0028
+test_deadline_miss_rate_mean:  0.3720	test_ep_length_mean:      67.0000	test_episode_limit_mean:   1.0000	test_feasible_assignment_rate_mean:  0.5325
+test_return_mean:          5.5030	test_return_std:           7.7139	test_stuck_frac_mean:      0.0001	test_switch_rate_mean:     2.4912
+test_tasks_completed_mean: 28.8000	test_throughput_mean:      0.1440	throughput_mean:           0.1325	
+[INFO 13:15:31] my_main t_env: 5848 / 10000
+[INFO 13:15:31] my_main Estimated time left: 11 seconds. Time passed: 16 seconds
+[INFO 13:15:46] my_main Recent Stats | t_env:      10183 | Episode:      140
+advantage_mean:            0.2979	agent_grad_norm:           0.0771	avg_flow_time_censored_mean: 52.7222	completion_rate_mean:      0.7347
+conflict_rate_mean:        0.0041	critic_grad_norm:          2.1939	critic_loss:               6.4968	deadline_miss_rate_mean:   0.4791
+ep_length_mean:           70.0571	episode_limit_mean:        1.0000	feasible_assignment_rate_mean:  0.5843	pg_loss:                  -0.3039
+pi_max:                    0.6857	q_taken_mean:              0.2542	return_mean:               1.6512	return_std:               12.6402
+stuck_frac_mean:           0.0022	switch_rate_mean:          2.6897	target_mean:               0.5521	tasks_completed_mean:     30.6286
+td_error_abs:              1.9777	test_avg_flow_time_censored_mean: 36.6674	test_completion_rate_mean:  0.7975	test_conflict_rate_mean:   0.0022
+test_deadline_miss_rate_mean:  0.3331	test_ep_length_mean:      76.4500	test_episode_limit_mean:   1.0000	test_feasible_assignment_rate_mean:  0.5113
+test_return_mean:         12.2375	test_return_std:           7.9645	test_stuck_frac_mean:      0.0006	test_switch_rate_mean:     2.2940
+test_tasks_completed_mean: 36.5500	test_throughput_mean:      0.1827	throughput_mean:           0.1531	
+[INFO 13:15:46] my_main Finished Training
+[DEBUG 13:15:47] my_main Finished after 0:00:34.
+[INFO 13:15:47] pymarl Completed after 0:00:34

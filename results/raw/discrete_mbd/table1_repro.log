@@ -1,0 +1,64 @@
+UIQP with N = 10, K = 10, averaged over 10 trials
+  MBD          cost  -1.0298e+03   runtime    0.300 s
+  Rounded-MBD  cost  -1.0259e+03   runtime    0.566 s
+  CEM          cost  -1.0254e+03   runtime    0.276 s
+  SA           cost  -1.0298e+03   runtime    0.038 s
+  SMC          cost  -1.0298e+03   runtime    0.187 s
+  LNS          cost  -1.0298e+03   runtime    0.179 s
+
+UIQP with N = 10, K = 50, averaged over 10 trials
+  MBD          cost  -3.0188e+04   runtime    1.674 s
+  Rounded-MBD  cost  -7.6726e+03   runtime    1.798 s
+  CEM          cost  -2.9478e+04   runtime    1.529 s
+  SA           cost  -2.9129e+04   runtime    0.090 s
+  SMC          cost  -3.0188e+04   runtime    0.238 s
+  LNS          cost  -3.0002e+04   runtime    0.221 s
+
+UIQP with N = 50, K = 10, averaged over 10 trials
+  MBD          cost  -1.2321e+04   runtime    1.810 s
+  Rounded-MBD  cost  -8.8837e+03   runtime    2.818 s
+  CEM          cost  -1.1876e+04   runtime    1.660 s
+  SA           cost  -8.0299e+03   runtime    0.077 s
+  SMC          cost  -1.2006e+04   runtime    1.157 s
+  LNS          cost  -1.1793e+04   runtime    1.101 s
+
+UIQP with N = 50, K = 50, averaged over 10 trials
+  MBD          cost  -3.3869e+05   runtime   12.240 s
+  Rounded-MBD  cost   0.0000e+00   runtime   14.039 s
+  CEM          cost  -3.2257e+05   runtime   12.564 s
+  SA           cost  -2.1265e+05   runtime    0.339 s
+  SMC          cost  -3.3968e+05   runtime    1.478 s
+  LNS          cost  -3.3150e+05   runtime    1.367 s
+
+UPO with N = 10, K = 10, averaged over 10 trials
+  MBD          cost  -8.9540e+05   runtime    0.480 s
+  Rounded-MBD  cost   0.0000e+00   runtime    0.794 s
+  CEM          cost  -8.8348e+05   runtime    0.456 s
+  SA           cost  -8.9540e+05   runtime    0.214 s
+  SMC          cost  -8.6626e+05   runtime    0.389 s
+  LNS          cost  -8.1600e+05   runtime    0.389 s
+
+UPO with N = 10, K = 50, averaged over 10 trials
+  MBD          cost  -4.2644e+09   runtime    2.030 s
+  Rounded-MBD  cost   0.0000e+00   runtime    1.993 s
+  CEM          cost  -4.0486e+09   runtime    1.850 s
+  SA           cost  -3.9106e+09   runtime    0.282 s
+  SMC          cost  -4.1861e+09   runtime    0.407 s
+  LNS          cost  -4.1404e+09   runtime    0.398 s
+
+UPO with N = 50, K = 10, averaged over 10 trials
+  MBD          cost  -2.2138e+06   runtime    2.431 s
+  Rounded-MBD  cost   0.0000e+00   runtime    3.278 s
+  CEM          cost  -2.0105e+06   runtime    1.932 s
+  SA           cost  -9.7338e+05   runtime    0.273 s
+  SMC          cost  -2.1427e+06   runtime    1.341 s
+  LNS          cost  -2.0613e+06   runtime    1.309 s
+
+UPO with N = 50, K = 50, averaged over 10 trials
+  MBD          cost  -9.3691e+09   runtime   27.156 s
+  Rounded-MBD  cost   0.0000e+00   runtime   27.281 s
+  CEM          cost  -8.4070e+09   runtime   27.174 s
+  SA           cost  -3.6500e+09   runtime    1.187 s
+  SMC          cost  -8.8461e+09   runtime    2.530 s
+  LNS          cost  -9.0038e+09   runtime    2.505 s
+

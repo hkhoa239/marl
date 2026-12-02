@@ -1,0 +1,20 @@
+\begin{tabular}{@{}l ccccc cccc@{}}
+\toprule
+ & \multicolumn{5}{c}{\textbf{Median latency (ms), CPU, 1 thread}} & \multicolumn{4}{c}{\textbf{Gap to best $J_{\mathrm{cpl}}$ (\%)}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-10}
+\textbf{Method} & $n{=}4$ & 8 & 16 & 32 & 64$^\ddagger$ & $n{=}4$ & 8 & 16 & 32 \\
+\midrule
+Hungarian & 0.1 & 0.2 & 0.2 & 0.3 & 0.3 & 5.7 & 6.5 & 33.8 & 78.3 \\
+Sinkhorn & 7.6 & 8.4 & 12.0 & 22.8 & 60.2 & 5.1 & 4.1 & 30.9 & 68.9 \\
+Greedy & 0.1 & 0.1 & 0.2 & 0.4 & 0.9 & 12.2 & 18.0 & 30.8 & 73.7 \\
+Cong.-aware Hungarian & 0.2 & 0.2 & 0.8 & 4.0 & -- & 4.5 & 2.6 & 9.4 & 45.6 \\
+Local swap ($\le$10k) & 0.6 & 2.3 & 27.8 & 204.3 & -- & 1.5 & 2.1 & 2.3 & 1.2 \\
+SA domain-spec.\ (10k) & 602.3 & 707.2 & 978.7 & 1533.6 & -- & 0.0 & 0.0 & 0.6 & 1.8 \\
+MBD direct (10k) & 29.9 & 100.5 & 306.9 & 1279.9 & -- & 0.0 & 7.8 & 37.1 & 188.1 \\
+CEM direct (10k) & 27.2 & 83.9 & 275.5 & 984.6 & -- & 17.6 & 86.6 & 253.8 & 7157.7 \\
+SA generic (10k) & 8.1 & 14.5 & 32.0 & 406.8 & -- & 0.0 & 23.3 & 132.9 & 334.2 \\
+CP-SAT (60\,s) & 10.6 & 132.8 & 60418.2 & -- & -- & 0.0 & 0.0 & 8.6 & -- \\
+\midrule
+\emph{building $J_{\mathrm{cpl}}$ (pairwise conflicts)} & 5 & 15 & 113 & 1303 & -- & \multicolumn{4}{c}{} \\
+\bottomrule
+\end{tabular}

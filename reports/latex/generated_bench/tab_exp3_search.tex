@@ -1,0 +1,13 @@
+\begin{tabular}{@{}l c ccc cc@{}}
+\toprule
+\textbf{Policy (same scenarios)} & \textbf{n} & \textbf{Thr.}$\uparrow$ & \textbf{Flow}$\downarrow$ & \textbf{Miss}$\downarrow$ & \textbf{$\Delta$Flow vs Hung.} & \textbf{Latency mean / P95 (ms)} \\
+\midrule
+Hungarian (OT, re-solve) & 200 & 0.1969 & 25.8 & 0.101 & -- & 0.0 / 0 \\
+Congestion-aware Hungarian & 200 & 0.1956 & 25.7 & 0.090 & +0.62$_{\pm0.32}$ & 2.2 / 5 \\
+Local swap on $J_{\mathrm{cpl}}$ (2k) & 200 & 0.1964 & 25.7 & 0.090 & +0.43$_{\pm0.30}$ & 2.4 / 5 \\
+CEM direct (5k, GPU) & 200 & 0.1578 & 41.1 & 0.402 & +22.02$_{\pm1.26}$ & 11.1 / 18 \\
+MBD direct (5k, GPU) & 200 & 0.1893 & 29.2 & 0.146 & +4.83$_{\pm0.45}$ & 9.0 / 14 \\
+MBD priority (5k, GPU) & 200 & 0.1964 & 25.7 & 0.091 & +0.58$_{\pm0.37}$ & 71.9 / 102 \\
+SA generic (5k, GPU) & 200 & 0.1645 & 39.0 & 0.365 & +19.07$_{\pm1.08}$ & 11.0 / 17 \\
+\bottomrule
+\end{tabular}

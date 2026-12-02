@@ -1,0 +1,88 @@
+[2026-12-01 15:44:13] waiting for EPyMARL MAPD training (stage mapd_all)
+[2026-12-01 16:00:13] evaluating MARL policies on id_test
+[exp3/id_test] 20 chunks
+  marl_mappo_2.jsonl +100 (9s)
+  marl_mappo_2.jsonl +100 (11s)
+  marl_mappo_2.jsonl +100 (11s)
+  marl_mappo_2.jsonl +100 (15s)
+  marl_ippo_2.jsonl +100 (21s)
+  marl_mappo_2.jsonl +100 (22s)
+  marl_ippo_2.jsonl +100 (22s)
+  marl_ippo_2.jsonl +100 (31s)
+  marl_ippo_2.jsonl +100 (32s)
+  marl_ippo_2.jsonl +100 (33s)
+  marl_qmix_2.jsonl +100 (36s)
+  marl_qmix_2.jsonl +100 (38s)
+  marl_qmix_2.jsonl +100 (41s)
+  marl_qmix_2.jsonl +100 (42s)
+  marl_qmix_2.jsonl +100 (46s)
+  marl_vdn_2.jsonl +100 (48s)
+  marl_vdn_2.jsonl +100 (49s)
+  marl_vdn_2.jsonl +100 (55s)
+  marl_vdn_2.jsonl +100 (56s)
+  marl_vdn_2.jsonl +100 (56s)
+[2026-12-01 16:01:10] evaluating MARL seed-0 policies on OOD splits with <= 8 agents
+[exp4/ood_noise] 8 chunks
+  marl_mappo_0.jsonl +50 (5s)
+  marl_mappo_0.jsonl +50 (6s)
+  marl_mappo_0.jsonl +50 (10s)
+  marl_mappo_0.jsonl +50 (12s)
+  marl_ippo_0.jsonl +50 (14s)
+  marl_ippo_0.jsonl +50 (16s)
+  marl_ippo_0.jsonl +50 (17s)
+  marl_ippo_0.jsonl +50 (20s)
+[exp4/ood_demand] 8 chunks
+  marl_mappo_0.jsonl +50 (7s)
+  marl_mappo_0.jsonl +50 (12s)
+  marl_mappo_0.jsonl +50 (13s)
+  marl_mappo_0.jsonl +50 (18s)
+  marl_ippo_0.jsonl +50 (20s)
+  marl_ippo_0.jsonl +50 (23s)
+  marl_ippo_0.jsonl +50 (24s)
+  marl_ippo_0.jsonl +50 (29s)
+[exp4/ood_map] 8 chunks
+  marl_mappo_0.jsonl +50 (7s)
+  marl_mappo_0.jsonl +50 (8s)
+  marl_mappo_0.jsonl +50 (13s)
+  marl_mappo_0.jsonl +50 (14s)
+  marl_ippo_0.jsonl +50 (17s)
+  marl_ippo_0.jsonl +50 (22s)
+  marl_ippo_0.jsonl +50 (24s)
+  marl_ippo_0.jsonl +50 (28s)
+[2026-12-01 16:02:27] generating MAPPO offline trajectories (train split, <= 8 agents)
+train/marl:mappo:0/shard_001: 250 eps, 18878 transitions, 22s
+train/marl:mappo:0/shard_000: 250 eps, 18615 transitions, 22s
+train/marl:mappo:0/shard_002: 250 eps, 18630 transitions, 30s
+train/marl:mappo:0/shard_003: 250 eps, 18798 transitions, 32s
+train/marl:mappo:0/shard_005: 250 eps, 18943 transitions, 20s
+train/marl:mappo:0/shard_004: 250 eps, 18978 transitions, 22s
+train/marl:mappo:0/shard_006: 250 eps, 18468 transitions, 24s
+train/marl:mappo:0/shard_007: 250 eps, 19087 transitions, 26s
+train/marl:mappo:0/shard_009: 250 eps, 18653 transitions, 23s
+train/marl:mappo:0/shard_008: 250 eps, 19276 transitions, 26s
+train/marl:mappo:0/shard_011: 250 eps, 18678 transitions, 21s
+train/marl:mappo:0/shard_010: 250 eps, 18692 transitions, 26s
+train/marl:mappo:0/shard_012: 250 eps, 18493 transitions, 18s
+train/marl:mappo:0/shard_013: 250 eps, 18573 transitions, 19s
+train/marl:mappo:0/shard_015: 250 eps, 18863 transitions, 18s
+train/marl:mappo:0/shard_014: 250 eps, 18316 transitions, 21s
+train/marl:mappo:0/shard_016: 250 eps, 18789 transitions, 21s
+train/marl:mappo:0/shard_017: 250 eps, 19064 transitions, 26s
+train/marl:mappo:0/shard_019: 250 eps, 19044 transitions, 20s
+train/marl:mappo:0/shard_018: 250 eps, 18513 transitions, 22s
+[2026-12-01 16:04:29] waiting for SALT pilot runs
+[2026-12-01 20:02:32] re-running SALT coupled-dynamics evaluation with all pilot seeds
+/mnt/data1/diffusion/rl/external/SALT/gridworld/salt/salt_ppo.py:211: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  payload = torch.load(path, map_location="cpu")
+/mnt/data1/diffusion/rl/external/SALT/gridworld/salt/salt_ppo.py:211: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  payload = torch.load(path, map_location="cpu")
+/mnt/data1/diffusion/rl/external/SALT/gridworld/salt/salt_ppo.py:211: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  payload = torch.load(path, map_location="cpu")
+/mnt/data1/diffusion/rl/external/SALT/gridworld/salt/salt_ppo.py:211: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  payload = torch.load(path, map_location="cpu")
+done
+[2026-12-01 20:19:17] waiting for TA-RWARE MARL
+[2026-12-01 20:19:17] rebuilding report
+wrote ['numbers.tex', 'tab_exp2_additive.tex', 'tab_exp2_corr.tex', 'tab_exp2_delay.tex', 'tab_exp2_gaps.tex', 'tab_exp2_realized.tex', 'tab_exp3_id.tex', 'tab_exp3_search.tex', 'tab_lifelongta.tex', 'tab_marl_mapd.tex', 'tab_mbd_table1.tex', 'tab_ood.tex', 'tab_ood_paired.tex', 'tab_salt_coupled.tex', 'tab_salt_coupled_noise.tex', 'tab_salt_reach.tex', 'tab_salt_travel.tex', 'tab_scaling.tex', 'tab_sweep.tex', 'tab_tarware.tex']
+OK: /mnt/data1/diffusion/rl/reports/latex/benchmark_report.pdf (22 pages, 0 pending cells)
+[2026-12-01 20:19:29] ALL DONE

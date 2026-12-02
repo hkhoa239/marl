@@ -1,0 +1,13 @@
+\begin{tabular}{@{}l c ccc cc@{}}
+\toprule
+\textbf{Policy} & \textbf{Seeds} & \textbf{Thr.}$\uparrow$ & \textbf{Flow}$\downarrow$ & \textbf{Miss}$\downarrow$ & \textbf{Feasible assign.}$\uparrow$ & \textbf{Switch}$\downarrow$ \\
+\midrule
+Hungarian (OT, re-solve) & -- & 0.1973 & 25.7 & 0.104 & 1.00 & 0.33 \\
+TP with Task Swaps (TPTS) & -- & 0.1974 & 25.8 & 0.106 & 1.00 & 0.31 \\
+\midrule
+EPyMARL MAPPO & 3 & 0.1933$_{\pm0.0000}$ & 28.0$_{\pm0.0}$ & 0.153$_{\pm0.000}$ & 0.38$_{\pm0.00}$ & 0.21$_{\pm0.00}$ \\
+EPyMARL IPPO & 3 & 0.1933$_{\pm0.0000}$ & 28.0$_{\pm0.0}$ & 0.153$_{\pm0.000}$ & 0.38$_{\pm0.00}$ & 0.21$_{\pm0.00}$ \\
+EPyMARL QMIX & 3 & 0.1916$_{\pm0.0005}$ & 28.1$_{\pm0.4}$ & 0.160$_{\pm0.006}$ & 0.56$_{\pm0.02}$ & 0.39$_{\pm0.07}$ \\
+EPyMARL VDN & 3 & 0.1733$_{\pm0.0198}$ & 39.5$_{\pm11.0}$ & 0.355$_{\pm0.190}$ & 0.41$_{\pm0.04}$ & 1.78$_{\pm1.43}$ \\
+\bottomrule
+\end{tabular}

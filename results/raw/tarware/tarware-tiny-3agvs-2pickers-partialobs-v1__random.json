@@ -1,0 +1,1002 @@
+[
+ {
+  "episode_length": 500,
+  "total_deliveries": 13,
+  "overall_pick_rate": 18.72,
+  "global_return": 13.80000000000006,
+  "episode_returns": [
+   5.499999999999967,
+   2.500000000000037,
+   3.500000000000043,
+   1.100000000000002,
+   1.2000000000000117
+  ],
+  "total_clashes": 56,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.326,
+  "fps": 1401.848005770088,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1000
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.50000000000002,
+  "episode_returns": [
+   4.500000000000007,
+   4.4999999999999964,
+   4.500000000000008,
+   1.20000000000001,
+   0.7999999999999994
+  ],
+  "total_clashes": 68,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.15,
+  "fps": 1453.4103809086864,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1001
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 13,
+  "overall_pick_rate": 18.72,
+  "global_return": 13.300000000000065,
+  "episode_returns": [
+   4.499999999999987,
+   3.5000000000000373,
+   3.5000000000000373,
+   0.7999999999999994,
+   1.0000000000000027
+  ],
+  "total_clashes": 75,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.074,
+  "fps": 1583.2401601999102,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1002
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.600000000000012,
+  "episode_returns": [
+   4.500000000000006,
+   5.499999999999991,
+   4.500000000000008,
+   1.2000000000000093,
+   0.8999999999999994
+  ],
+  "total_clashes": 51,
+  "total_stucks": 9,
+  "agvs_idle_frac": 1.254,
+  "fps": 1010.5806924168572,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1003
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 14.700000000000083,
+  "episode_returns": [
+   3.5000000000000386,
+   4.5000000000000115,
+   4.500000000000023,
+   1.0000000000000013,
+   1.200000000000008
+  ],
+  "total_clashes": 64,
+  "total_stucks": 9,
+  "agvs_idle_frac": 1.312,
+  "fps": 1390.5819929700135,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1004
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 18.60000000000002,
+  "episode_returns": [
+   6.499999999999972,
+   4.500000000000005,
+   4.500000000000017,
+   1.2000000000000077,
+   1.900000000000021
+  ],
+  "total_clashes": 18,
+  "total_stucks": 3,
+  "agvs_idle_frac": 1.156,
+  "fps": 1649.220432179251,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1005
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 17.100000000000044,
+  "episode_returns": [
+   5.499999999999998,
+   4.499999999999991,
+   4.500000000000028,
+   1.3000000000000138,
+   1.3000000000000125
+  ],
+  "total_clashes": 66,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.298,
+  "fps": 1839.1972314940356,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1006
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.500000000000062,
+  "episode_returns": [
+   4.500000000000026,
+   3.50000000000004,
+   5.49999999999999,
+   1.200000000000006,
+   0.7999999999999994
+  ],
+  "total_clashes": 54,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.21,
+  "fps": 1463.9743219225609,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1007
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.600000000000012,
+  "episode_returns": [
+   4.499999999999992,
+   5.499999999999993,
+   4.500000000000013,
+   0.9999999999999999,
+   1.1000000000000134
+  ],
+  "total_clashes": 40,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.176,
+  "fps": 1333.6962521845087,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1008
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 17.000000000000007,
+  "episode_returns": [
+   4.500000000000025,
+   5.499999999999961,
+   4.499999999999991,
+   1.3000000000000231,
+   1.2000000000000046
+  ],
+  "total_clashes": 43,
+  "total_stucks": 5,
+  "agvs_idle_frac": 1.106,
+  "fps": 1401.0706691047226,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1009
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 17.80000000000002,
+  "episode_returns": [
+   4.50000000000002,
+   5.4999999999999964,
+   5.4999999999999885,
+   0.8999999999999994,
+   1.4000000000000143
+  ],
+  "total_clashes": 63,
+  "total_stucks": 9,
+  "agvs_idle_frac": 1.196,
+  "fps": 1523.0359743056235,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1010
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 18,
+  "overall_pick_rate": 25.92,
+  "global_return": 18.899999999999924,
+  "episode_returns": [
+   5.499999999999976,
+   5.499999999999943,
+   5.499999999999985,
+   1.5000000000000226,
+   0.8999999999999994
+  ],
+  "total_clashes": 42,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.118,
+  "fps": 1223.5011884078601,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1011
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 14.900000000000027,
+  "episode_returns": [
+   4.5000000000000115,
+   3.5000000000000284,
+   4.499999999999969,
+   1.1000000000000039,
+   1.3000000000000158
+  ],
+  "total_clashes": 65,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.09,
+  "fps": 1113.1551387999073,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1012
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.90000000000007,
+  "episode_returns": [
+   4.500000000000034,
+   3.500000000000033,
+   6.499999999999992,
+   1.2000000000000042,
+   1.200000000000006
+  ],
+  "total_clashes": 49,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.182,
+  "fps": 1130.0534163451969,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1013
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 13,
+  "overall_pick_rate": 18.72,
+  "global_return": 13.500000000000057,
+  "episode_returns": [
+   3.500000000000043,
+   5.499999999999979,
+   2.5000000000000355,
+   0.8999999999999994,
+   1.100000000000002
+  ],
+  "total_clashes": 79,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.2,
+  "fps": 1161.2857497253428,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1014
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.400000000000066,
+  "episode_returns": [
+   4.5000000000000275,
+   3.500000000000037,
+   5.499999999999996,
+   0.5999999999999995,
+   1.3000000000000065
+  ],
+  "total_clashes": 75,
+  "total_stucks": 9,
+  "agvs_idle_frac": 1.174,
+  "fps": 1135.1935372816656,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1015
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.80000000000003,
+  "episode_returns": [
+   4.500000000000015,
+   5.4999999999999805,
+   3.500000000000018,
+   1.3000000000000091,
+   1.0000000000000062
+  ],
+  "total_clashes": 51,
+  "total_stucks": 5,
+  "agvs_idle_frac": 1.024,
+  "fps": 1275.7376781918808,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1016
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 18,
+  "overall_pick_rate": 25.92,
+  "global_return": 18.999999999999964,
+  "episode_returns": [
+   5.499999999999951,
+   6.499999999999964,
+   4.500000000000026,
+   1.4000000000000188,
+   1.1000000000000065
+  ],
+  "total_clashes": 71,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.05,
+  "fps": 1251.4445468839976,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1017
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 14.800000000000052,
+  "episode_returns": [
+   4.500000000000013,
+   4.499999999999997,
+   3.5000000000000355,
+   1.0000000000000024,
+   1.3000000000000045
+  ],
+  "total_clashes": 48,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.148,
+  "fps": 982.4548253446541,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1018
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 18.100000000000033,
+  "episode_returns": [
+   5.500000000000007,
+   4.500000000000011,
+   5.499999999999994,
+   1.5000000000000164,
+   1.1000000000000039
+  ],
+  "total_clashes": 17,
+  "total_stucks": 2,
+  "agvs_idle_frac": 1.098,
+  "fps": 1267.6898525669312,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1019
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 13,
+  "overall_pick_rate": 18.72,
+  "global_return": 14.30000000000007,
+  "episode_returns": [
+   2.500000000000013,
+   4.500000000000032,
+   4.500000000000003,
+   1.000000000000004,
+   1.800000000000021
+  ],
+  "total_clashes": 43,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.15,
+  "fps": 1056.5040060614854,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1020
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 18.00000000000003,
+  "episode_returns": [
+   5.499999999999991,
+   4.5000000000000275,
+   5.499999999999991,
+   1.2000000000000055,
+   1.3000000000000156
+  ],
+  "total_clashes": 49,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.23,
+  "fps": 1194.8120315744795,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1021
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 14.300000000000102,
+  "episode_returns": [
+   3.500000000000044,
+   5.500000000000017,
+   3.5000000000000444,
+   0.8999999999999994,
+   0.8999999999999994
+  ],
+  "total_clashes": 119,
+  "total_stucks": 11,
+  "agvs_idle_frac": 1.216,
+  "fps": 1164.7984217208884,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1022
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 17.000000000000036,
+  "episode_returns": [
+   6.499999999999979,
+   4.500000000000012,
+   3.5000000000000195,
+   1.2000000000000124,
+   1.3000000000000134
+  ],
+  "total_clashes": 48,
+  "total_stucks": 5,
+  "agvs_idle_frac": 1.424,
+  "fps": 1424.2428358375191,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1023
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 17.20000000000004,
+  "episode_returns": [
+   4.50000000000001,
+   5.499999999999996,
+   4.500000000000006,
+   1.5000000000000144,
+   1.2000000000000124
+  ],
+  "total_clashes": 32,
+  "total_stucks": 3,
+  "agvs_idle_frac": 1.246,
+  "fps": 1475.322672666018,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1024
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 18.19999999999999,
+  "episode_returns": [
+   5.4999999999999964,
+   4.500000000000001,
+   5.49999999999997,
+   1.8000000000000256,
+   0.8999999999999994
+  ],
+  "total_clashes": 38,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.268,
+  "fps": 1900.7701322466708,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1025
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.900000000000034,
+  "episode_returns": [
+   4.500000000000003,
+   3.5000000000000324,
+   6.499999999999982,
+   1.3000000000000127,
+   1.1000000000000034
+  ],
+  "total_clashes": 30,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.254,
+  "fps": 1275.753975568375,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1026
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.500000000000005,
+  "episode_returns": [
+   4.500000000000007,
+   4.499999999999981,
+   4.500000000000003,
+   1.2000000000000144,
+   0.7999999999999994
+  ],
+  "total_clashes": 92,
+  "total_stucks": 11,
+  "agvs_idle_frac": 1.452,
+  "fps": 1225.1873723125386,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1027
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 18.400000000000002,
+  "episode_returns": [
+   4.500000000000007,
+   6.499999999999976,
+   4.499999999999994,
+   1.2000000000000097,
+   1.700000000000018
+  ],
+  "total_clashes": 54,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.068,
+  "fps": 1248.480886887019,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1028
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.600000000000055,
+  "episode_returns": [
+   5.500000000000009,
+   5.499999999999997,
+   3.500000000000041,
+   1.3000000000000085,
+   0.7999999999999994
+  ],
+  "total_clashes": 71,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.178,
+  "fps": 1160.8621309049806,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1029
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.700000000000045,
+  "episode_returns": [
+   4.500000000000003,
+   5.499999999999997,
+   3.5000000000000315,
+   1.0000000000000013,
+   1.2000000000000113
+  ],
+  "total_clashes": 69,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.192,
+  "fps": 882.9537440714396,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1030
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 13,
+  "overall_pick_rate": 18.72,
+  "global_return": 13.300000000000074,
+  "episode_returns": [
+   3.5000000000000395,
+   3.5000000000000275,
+   4.500000000000002,
+   0.5999999999999994,
+   1.200000000000005
+  ],
+  "total_clashes": 81,
+  "total_stucks": 9,
+  "agvs_idle_frac": 1.258,
+  "fps": 1166.3888559817174,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1031
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 16.00000000000004,
+  "episode_returns": [
+   5.499999999999985,
+   3.500000000000037,
+   4.500000000000004,
+   1.4000000000000103,
+   1.100000000000003
+  ],
+  "total_clashes": 39,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.408,
+  "fps": 1678.243869492186,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1032
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 17.400000000000002,
+  "episode_returns": [
+   4.499999999999997,
+   5.49999999999995,
+   4.5000000000000195,
+   1.2000000000000153,
+   1.7000000000000222
+  ],
+  "total_clashes": 23,
+  "total_stucks": 4,
+  "agvs_idle_frac": 1.018,
+  "fps": 1361.6835604048265,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1033
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 17.100000000000023,
+  "episode_returns": [
+   4.5000000000000115,
+   6.499999999999963,
+   3.500000000000033,
+   1.1000000000000036,
+   1.5000000000000124
+  ],
+  "total_clashes": 55,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.256,
+  "fps": 1224.9984374662304,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1034
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 12,
+  "overall_pick_rate": 17.28,
+  "global_return": 12.200000000000077,
+  "episode_returns": [
+   4.500000000000004,
+   3.500000000000043,
+   2.5000000000000315,
+   0.7999999999999994,
+   0.8999999999999994
+  ],
+  "total_clashes": 85,
+  "total_stucks": 12,
+  "agvs_idle_frac": 1.454,
+  "fps": 980.8153880978705,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1035
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 18,
+  "overall_pick_rate": 25.92,
+  "global_return": 18.99999999999997,
+  "episode_returns": [
+   5.499999999999995,
+   5.499999999999965,
+   5.4999999999999885,
+   1.000000000000001,
+   1.5000000000000195
+  ],
+  "total_clashes": 53,
+  "total_stucks": 10,
+  "agvs_idle_frac": 1.22,
+  "fps": 1049.8000668779798,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1036
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 18.00000000000002,
+  "episode_returns": [
+   6.499999999999968,
+   5.500000000000007,
+   3.5000000000000284,
+   1.400000000000014,
+   1.100000000000005
+  ],
+  "total_clashes": 28,
+  "total_stucks": 4,
+  "agvs_idle_frac": 1.228,
+  "fps": 1169.3401931139385,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1037
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.900000000000063,
+  "episode_returns": [
+   4.500000000000018,
+   6.499999999999991,
+   3.5000000000000346,
+   1.2000000000000164,
+   1.2000000000000044
+  ],
+  "total_clashes": 65,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.106,
+  "fps": 1240.2211774446316,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1038
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 14.70000000000006,
+  "episode_returns": [
+   3.5000000000000306,
+   4.499999999999995,
+   4.500000000000027,
+   1.2000000000000066,
+   1.0000000000000022
+  ],
+  "total_clashes": 26,
+  "total_stucks": 3,
+  "agvs_idle_frac": 1.22,
+  "fps": 1149.1672018464249,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1039
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 16.200000000000077,
+  "episode_returns": [
+   4.50000000000003,
+   4.500000000000037,
+   4.499999999999992,
+   1.2000000000000057,
+   1.5000000000000118
+  ],
+  "total_clashes": 46,
+  "total_stucks": 3,
+  "agvs_idle_frac": 1.338,
+  "fps": 1148.3718067502064,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1040
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.700000000000017,
+  "episode_returns": [
+   3.500000000000029,
+   5.5000000000000036,
+   4.499999999999979,
+   1.2000000000000066,
+   1.0000000000000002
+  ],
+  "total_clashes": 67,
+  "total_stucks": 9,
+  "agvs_idle_frac": 1.352,
+  "fps": 1097.95199936337,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1041
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 15.300000000000102,
+  "episode_returns": [
+   3.5000000000000333,
+   3.5000000000000377,
+   5.500000000000003,
+   1.3000000000000167,
+   1.500000000000011
+  ],
+  "total_clashes": 13,
+  "total_stucks": 2,
+  "agvs_idle_frac": 1.21,
+  "fps": 1348.7037112066776,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1042
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.90000000000005,
+  "episode_returns": [
+   4.500000000000007,
+   5.5000000000000115,
+   4.500000000000026,
+   1.0000000000000002,
+   1.4000000000000068
+  ],
+  "total_clashes": 81,
+  "total_stucks": 10,
+  "agvs_idle_frac": 1.166,
+  "fps": 1127.2586540528919,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1043
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 17,
+  "overall_pick_rate": 24.48,
+  "global_return": 17.900000000000013,
+  "episode_returns": [
+   4.500000000000014,
+   5.499999999999977,
+   5.500000000000002,
+   1.3000000000000131,
+   1.100000000000007
+  ],
+  "total_clashes": 61,
+  "total_stucks": 7,
+  "agvs_idle_frac": 1.214,
+  "fps": 1573.903169567707,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1044
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 16,
+  "overall_pick_rate": 23.04,
+  "global_return": 16.500000000000014,
+  "episode_returns": [
+   4.500000000000021,
+   5.499999999999977,
+   4.500000000000013,
+   0.8999999999999994,
+   1.1000000000000065
+  ],
+  "total_clashes": 68,
+  "total_stucks": 6,
+  "agvs_idle_frac": 1.088,
+  "fps": 1400.9218560034203,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1045
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 14.900000000000052,
+  "episode_returns": [
+   4.499999999999994,
+   4.500000000000011,
+   3.5000000000000373,
+   1.4000000000000108,
+   1.0000000000000002
+  ],
+  "total_clashes": 87,
+  "total_stucks": 11,
+  "agvs_idle_frac": 1.454,
+  "fps": 1269.532401603236,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1046
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 14,
+  "overall_pick_rate": 20.16,
+  "global_return": 15.0000000000001,
+  "episode_returns": [
+   3.50000000000004,
+   4.500000000000023,
+   4.500000000000018,
+   1.1000000000000065,
+   1.4000000000000101
+  ],
+  "total_clashes": 69,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.126,
+  "fps": 1120.935167393146,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1047
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 19,
+  "overall_pick_rate": 27.36,
+  "global_return": 20.09999999999995,
+  "episode_returns": [
+   5.499999999999977,
+   6.499999999999969,
+   5.499999999999975,
+   1.200000000000013,
+   1.4000000000000161
+  ],
+  "total_clashes": 50,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.056,
+  "fps": 1254.07275008327,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1048
+ },
+ {
+  "episode_length": 500,
+  "total_deliveries": 15,
+  "overall_pick_rate": 21.6,
+  "global_return": 15.400000000000075,
+  "episode_returns": [
+   4.500000000000029,
+   4.500000000000016,
+   4.500000000000021,
+   0.5999999999999995,
+   1.3000000000000071
+  ],
+  "total_clashes": 74,
+  "total_stucks": 8,
+  "agvs_idle_frac": 1.3,
+  "fps": 1227.4907564412256,
+  "policy": "random",
+  "env": "tarware-tiny-3agvs-2pickers-partialobs-v1",
+  "seed": 1049
+ }
+]

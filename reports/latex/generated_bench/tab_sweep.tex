@@ -1,0 +1,28 @@
+\begin{tabular}{@{}l c ccc l c c@{}}
+\toprule
+ & & \multicolumn{3}{c}{\textbf{Hungarian}} & \multicolumn{3}{c}{\textbf{Best other policy (paired, pooled over $p$)}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+\textbf{Map} & \textbf{Agents} & Thr. & Stuck (\%) & Confl.\ ($10^{-3}$) & policy & $\Delta$Thr.\ (\%) & sig. \\
+\midrule
+open-16-tr0 & 4 & 0.217 & 0.00 & 2.7 & SALT-style learned cost & +1.8$_{\pm1.7}$ & $\checkmark$ \\
+ & 8 & 0.459 & 0.00 & 4.5 & Min-cost flow, traffic & +1.1$_{\pm1.1}$ & $\checkmark$ \\
+ & 16 & 0.953 & 0.00 & 8.5 & Min-cost flow, traffic & +0.1$_{\pm0.9}$ &  \\
+ & 24 & 1.445 & 0.00 & 16.1 & SALT-style learned cost & +0.6$_{\pm0.8}$ &  \\
+\addlinespace[2pt]
+warehouse-16-tr0 & 4 & 0.171 & 0.00 & 2.2 & TP with Task Swaps & +0.0$_{\pm1.4}$ &  \\
+ & 8 & 0.349 & 0.00 & 7.6 & Min-cost flow, traffic & +0.3$_{\pm1.3}$ &  \\
+ & 16 & 0.652 & 0.00 & 17.8 & Min-cost flow, traffic & +1.0$_{\pm1.3}$ &  \\
+ & 24 & 0.902 & 0.00 & 30.7 & Min-cost flow, traffic & +2.1$_{\pm1.4}$ & $\checkmark$ \\
+\addlinespace[2pt]
+bottleneck-16-tr0 & 4 & 0.110 & 0.00 & 4.9 & SALT-style learned cost & -1.0$_{\pm1.8}$ &  \\
+ & 8 & 0.224 & 0.00 & 14.6 & TP with Task Swaps & +0.9$_{\pm1.7}$ &  \\
+ & 16 & 0.371 & 0.03 & 55.0 & Hungarian, no reassignment & +0.4$_{\pm3.9}$ &  \\
+ & 24 & 0.368 & 0.17 & 107.5 & Congestion-aware Hungarian & +2.4$_{\pm7.1}$ &  \\
+\addlinespace[2pt]
+room-32-32-4 & 4 & 0.081 & 0.01 & 1.5 & SALT-style learned cost & +0.0$_{\pm0.0}$ &  \\
+ & 8 & 0.179 & 0.00 & 2.8 & Min-cost flow, traffic & +0.5$_{\pm1.8}$ &  \\
+ & 16 & 0.369 & 0.44 & 5.5 & Local swap on $J_{\mathrm{cpl}}$ & +1.2$_{\pm2.0}$ &  \\
+ & 24 & 0.561 & 0.00 & 9.9 & Local swap on $J_{\mathrm{cpl}}$ & +1.5$_{\pm1.7}$ &  \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}

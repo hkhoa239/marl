@@ -1,0 +1,71 @@
+# Experiment registry: every run in results/ is produced by one of these commands.
+# Environments: envs/main (py3.12), envs/epymarl (py3.10), envs/mbd (official lock).
+# Common env vars: PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 (JAX: JAX_PLATFORMS=cpu,
+#   XLA_FLAGS="--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1", taskset-pinned).
+
+benchmark_A_salt_gridworld:
+  code: external/SALT/gridworld (official, commit 09a4bd45) via scripts/run_salt_official.py (compat shim)
+  protocol: {grid: 11x30, horizon: 100, agents: 7, targets: 7 from columns 20-29, starts: column 0,
+             noise: [individual, local, global], p: [0, 0.1, 0.25], goal_bonus: 0, step_cost: 1,
+             eval_seeds: 50, eval_assignment: learned, rematch_every: 1}
+  stages:
+    validate:        {cmd: "python scripts/salt_jobs.py --stage validate --workers 3",
+                      runs: "SALT-Q full, SALT-PPO 1000 batches, MAPPO/IPPO/QMIX/VDN 1000 batches; individual p=0.1 seed 0"}
+    pilot_salt:      {cmd: "python scripts/salt_jobs.py --stage pilot_salt --workers 6",
+                      runs: "SALT-Q (320k episodes) and SALT-PPO (5000x64 episodes) = paper budget; 9 conditions x seeds 0,1,2"}
+    pilot_marl_r1000: {cmd: "python scripts/salt_jobs.py --stage pilot_marl_r1000 --workers 3",
+                      runs: "MAPPO/IPPO/QMIX/VDN (official SALT-repo implementations) at 1000x64 episodes = 20% budget; 9 conditions x seed 0"}
+  aggregate: python scripts/aggregate_salt.py
+  paper_reference: configs/salt_paper_reference.json
+
+salt_coupled_dynamics:
+  train: "python scripts/salt_coupled.py train --p 0.1 --seed {0,1,2}   # 320k episodes, coupled experience"
+  eval: "python scripts/salt_coupled.py eval --workers 6"
+  grid: {N: [7, 14, 21], dynamics: [decoupled, coupled], p: [0, 0.1, 0.25] (individual), eval_seeds: 50,
+         methods: [saltq_dec, saltq_dec_dist, saltppo_dec, saltq_cpl, hung_pibt]}
+
+lifelongta_reproduction:
+  binary: build/lifelongta/lifelong (official, commit 5d6a5202)
+  cmd: "python scripts/run_lifelongta.py --teams 200,400,600 --methods greedy,flow_unit,flow_traffic,flow_avgwait --steps 1000 --tlim 1000 --workers 4"
+  flags: {greedy: "-m 5", flow_unit: "-m 1 -u 0", flow_traffic: "-m 1 -u 1", flow_avgwait: "-m 2"}
+
+discrete_mbd_reproduction:
+  default_example: "envs/mbd/bin/python external/discrete-mbd/run.py  (run from results/raw/discrete_mbd)"
+  table1_reduced: "taskset -c 28-31 envs/mbd/bin/python scripts/run_mbd_official_table1.py --trials 10"
+  settings: {Ndiffuse: 100, Nsample: 2048, temp: 1e-5, sample_ratio: 0.75, problems: [UIQP, UPO], N: [10, 50], K: [10, 50]}
+
+benchmark_B_mapd:
+  data: ["python scripts/generate_scenarios.py", "python scripts/generate_sweep.py",
+         "python scripts/generate_trajectories.py --splits train,val --policies random,greedy,hungarian",
+         "python scripts/generate_trajectories.py --splits train --policies marl:mappo:0"]
+  exp2_static_additive_vs_coupled:
+    cmd: ["python scripts/run_exp2_static.py --part solve --workers 4",
+          "taskset -c 20-25 python scripts/run_exp2_static.py --part sbo --workers 3",
+          "python scripts/run_exp2_static.py --part realize --workers 4"]
+    instances: {maps: [open-16-tr0, bottleneck-16-tr0, warehouse-16-tr0, warehouse-24-ood0, room-32-32-4],
+                n: [4, 8, 16], m: 1.5n, instances_per_cell: 6, W: "48 (80 for 32x32)", tau: 2, w_conf: [0, 2], w_late: 0}
+    budgets: [2048 (128x16), 16384 (512x32), 102400 (2048x50)]
+    sbo_solvers: [MBD direct, MBD priority, CEM direct, CEM priority, SA direct, SMC direct, LNS direct]
+    exact: CP-SAT, 120 s limit, 1 worker
+  exp3_dynamic_id:
+    cmd: "python scripts/run_mapd_eval.py --exp exp3 --split id_test --policies <list> --workers 4"
+    policies_fast: [random, greedy, hungarian, hungarian_noreassign, sinkhorn, hungarian_late, cong_hungarian,
+                    flow_unit, flow_traffic, tp, tpts, "local_swap:2000"]
+    policies_slow_subset200: ["sa_ds:500", "sbo:MBD:direct:128:20", "sbo:MBD:priority:128:20", "sbo:CEM:direct:128:20",
+                              "sbo:SA:direct:128:20", "exact_cpsat:1"]
+    learned: ["salt_lc:checkpoints/learned_cost/lc_s{0,1,2}.pkl", "marl:{mappo,ippo,qmix,vdn}:{seed}"]
+  exp3b_sweep: "python scripts/run_mapd_eval.py --exp exp3b_sweep --split sweep --policies <fast + salt_lc> --workers 3"
+  exp4_ood: "python scripts/run_mapd_eval.py --exp exp4 --split {ood_noise,ood_map,ood_agents,ood_demand} --policies <list>"
+  exp5_scaling: "taskset -c 26-27 python scripts/run_exp5_scaling.py"
+  learned_cost_training: "python scripts/train_learned_cost.py --episodes 5000 --seed {0,1,2}"
+  analysis: "python scripts/analyze_mapd.py; python scripts/plot_failures.py"
+
+marl_epymarl:
+  launcher: scripts/epymarl_jobs.py (official EPyMARL trainer via scripts/run_epymarl.py)
+  algorithms: {mappo: defaults, ippo: defaults, qmix: "runner=parallel batch_size_run=10 buffer_size=1000",
+               vdn: "runner=parallel batch_size_run=10 buffer_size=1000"}
+  mapd: {stage: mapd_pilot (seed 0) / mapd_seeds (1, 2), t_max: 1000000 decision steps, env_args: {scenario_split: train, max_tasks: 8, n_max: 8}}
+  tarware: {stage: tarware_pilot (seed 0), env: tarware-tiny-3agvs-2pickers-partialobs-v1, t_max: 2000000, time_limit: 500}
+
+benchmark_C_tarware:
+  heuristic: "python scripts/run_tarware_heuristic.py --env tarware-tiny-3agvs-2pickers-partialobs-v1 --episodes 50 --seed 1000"

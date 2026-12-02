@@ -1,0 +1,7 @@
+[coupled-train] ep 50000/320000 eps=0.243 reach(avg500)=0.954
+[coupled-train] ep 100000/320000 eps=0.119 reach(avg500)=0.956
+[coupled-train] ep 150000/320000 eps=0.058 reach(avg500)=0.955
+[coupled-train] ep 200000/320000 eps=0.050 reach(avg500)=0.951
+[coupled-train] ep 250000/320000 eps=0.050 reach(avg500)=0.950
+[coupled-train] ep 300000/320000 eps=0.050 reach(avg500)=0.953
+saved /mnt/data1/diffusion/rl/checkpoints/salt_coupled/Q_coupled_individual_p0.1_s2.npy {'episodes': 320000, 'reach_last_500': 0.9545714285714286, 'wall_s': 2994.58736205101}

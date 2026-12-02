@@ -1,0 +1,38 @@
+realize jobs 270
+realised 2970 12s
+features p_hat 0.0
+features p_hat 0.05
+features p_hat 0.1
+features p_hat 0.15
+features p_hat 0.2
+features p_hat 0.25
+p_hat 0.00  rmse 136.747  coef [ 0.855 60.316 11.476]
+p_hat 0.05  rmse 98.844  coef [ 0.432 23.906 20.853]
+p_hat 0.10  rmse 95.084  coef [ 0.256  6.613 23.404]
+p_hat 0.15  rmse 94.088  coef [8.0000e-03 0.0000e+00 2.4824e+01]
+p_hat 0.20  rmse 95.661  coef [ 0.     0.    18.168]
+p_hat 0.25  rmse 100.135  coef [ 0.     0.    11.516]
+selected p_hat 0.15 beta [0.007861593756944656, 0.0, 24.82411692204901]
+salt decoupled done
+salt coupled sp 150 / 450 70s
+salt coupled sp 300 / 450 155s
+salt coupled sp 450 / 450 270s
+salt coupled sp0 150 / 450 66s
+salt coupled sp0 300 / 450 128s
+salt coupled sp0 450 / 450 194s
+milestone k 0 rep 0 p_hat 0.0 72s
+milestone k 1 rep 0 p_hat 0.0 78s
+milestone k 1 rep 1 p_hat 0.0 75s
+milestone k 2 rep 0 p_hat 0.0 78s
+milestone k 2 rep 1 p_hat 0.0 71s
+milestone k 4 rep 0 p_hat 0.05 76s
+milestone k 4 rep 1 p_hat 0.05 75s
+milestone k 8 rep 0 p_hat 0.0 68s
+milestone k 8 rep 1 p_hat 0.0 67s
+milestone k 16 rep 0 p_hat 0.05 77s
+milestone k 16 rep 1 p_hat 0.1 78s
+milestone k 64 rep 0 p_hat 0.15 79s
+milestone k 64 rep 1 p_hat 0.1 68s
+milestone k 256 rep 0 p_hat 0.15 67s
+milestone k 256 rep 1 p_hat 0.1 61s
+CHAIN_B_DONE

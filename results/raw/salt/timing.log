@@ -1,0 +1,54 @@
+[sep] evaluation assignment cost: learned
+[device] neural methods will run on cpu
+[wandb] log cadence: sep_methods=['ppo'] (q:320 episodes, ddqn/ppo/a2c:1 batches) | mappo every 1 batches (64 episodes); mappo_modes=['relative_targets']; ippo=on ippo_modes=['relative_targets'] every 1 batches; happo=off;  qmix=on qmix_modes=['relative_targets'] every 1 batches; vdn=on vdn_modes=['relative_targets'] every 1 batches; mfq=off mfq_local=off
+
+============================================================
+  SEPARATION[ppo] — individual noise  (p=0.1)
+============================================================
+[sep-ppo] Saved policy to results/raw/salt/timing/p0.1_20261201_122644/individual/sep_policy_individual.pt
+
+============================================================
+  MAPPO variants — individual noise  (p=0.1)  (20×64 eps each)
+============================================================
+
+============================================================
+  IPPO variants — individual noise  (p=0.1)  (20×64 eps each)
+============================================================
+
+============================================================
+  QMIX variants — individual noise  (p=0.1)  (20×64 eps each)
+============================================================
+
+============================================================
+  VDN variants — individual noise  (p=0.1)  (20×64 eps each)
+============================================================
+
+  Evaluating on 5 seeds (N=7 random targets each) …
+  Sep[ppo] → OT=27.8±20.1  reach=42.9%  cover=51.0%  t_incl=71.7±17.1  (8.9s train)
+  MAPPO[relative_targets] → OT=25.2±10.9  reach=45.7%  cover=49.0%  t_incl=70.6±5.2  (8.9s train)
+  IPPO[relative_targets] → OT=22.0±7.2  reach=48.6%  cover=51.9%  t_incl=70.6±5.2  (10.0s train)
+  QMIX[relative_targets] → OT=42.6±23.9  reach=45.7%  cover=48.6%  t_incl=69.1±7.5  (3.5s train)
+  VDN[relative_targets] → OT=26.0±7.7  reach=42.9%  cover=46.2%  t_incl=70.9±5.9  (3.2s train)
+
+========================================================================================================
+  COMPARISON  (5-seed eval, N=7 agents, N=7 random targets per episode)
+========================================================================================================
+noise         algorithm                       OT↓      reach%↑      cover%↑      mean_t↓
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+individual    Separation[ppo]           27.8±20.1        43±24        51±18    32.5±12.6
+              MAPPO[relative_targets]    25.2±10.9         46±6         49±9     35.9±6.0
+              IPPO[relative_targets]     22.0±7.2         49±7         52±9     39.4±6.4
+              QMIX[relative_targets]    42.6±23.9        46±11        49±12     32.3±3.6
+              VDN[relative_targets]      26.0±7.7         43±9        46±12     31.6±5.1
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Training efficiency:
+  individual    Sep[ppo]: 0.9M interactions, 8.9s
+               MAPPO[relative_targets] 0.9M interactions, 8.9s
+               IPPO[relative_targets] 0.9M interactions, 10.0s
+               QMIX[relative_targets] 0.9M interactions, 3.5s
+               VDN[relative_targets] 0.9M interactions, 3.2s
+
+All outputs saved to: results/raw/salt/timing/p0.1_20261201_122644
+[salt-compat] shimmed kwargs: {"GoalConditionedTabularQ": ["+assign_goals_by_q (reconstructed)"], "MAPPOConfig": ["device", "early_stop_reach_window_batches"], "IPPOConfig": ["device"], "HAPPOConfig": ["device"], "QMIXConfig": ["device"], "VDNConfig": ["device"], "MFQConfig": ["device", "early_stop_reach_window_batches"], "MFQLocalConfig": ["device", "early_stop_reach_window_batches"]}
+wall=39.23 s

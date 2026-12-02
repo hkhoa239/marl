@@ -1,0 +1,30 @@
+{
+  "algorithm": "IPPO",
+  "episodes": 1280,
+  "n_agents": 7,
+  "n_targets": 7,
+  "noise_kind": "individual",
+  "p": 0.1,
+  "ippo_config": {
+    "gamma": 0.98,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "ppo_epochs": 4,
+    "entropy_coef": 0.01,
+    "entropy_coef_end": 0.001,
+    "max_grad_norm": 0.5,
+    "hidden_size": 64,
+    "lr_actor": 0.0003,
+    "lr_critic": 0.001,
+    "batch_episodes": 64,
+    "n_batches": 20,
+    "obs_mode": "relative_targets",
+    "minibatch_size_actor": 4096,
+    "minibatch_size_critic": 4096
+  },
+  "obs_mode": "relative_targets",
+  "env_interactions": 896000,
+  "mean_reward_last10": -475.1203125,
+  "entropy_coef_start": 0.01,
+  "entropy_coef_end": 0.001
+}

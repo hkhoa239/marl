@@ -1,0 +1,274 @@
+[INFO 15:24:13] pymarl Running command 'my_main'
+[INFO 15:24:13] pymarl Started run with ID "1"
+[DEBUG 15:24:13] pymarl Starting Heartbeat
+[DEBUG 15:24:13] my_main Started
+[INFO 15:24:13] my_main Experiment Parameters:
+[INFO 15:24:13] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 10,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 10,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'ac_critic',
+    'entropy_coef': 0.001,
+    'env': 'tarware',
+    'env_args': {   'eval_mode': False,
+                    'key': 'tarware-tiny-3agvs-2pickers-partialobs-v1',
+                    'limit': None,
+                    'max_tasks': 8,
+                    'n_max': 8,
+                    'pretrained_wrapper': None,
+                    'scenario_split': 'train',
+                    'seed': 0,
+                    'time_limit': 500},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'tarware_pilot',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 100000,
+    'load_step': 0,
+    'local_results_path': '/mnt/data1/diffusion/rl/results/raw/epymarl',
+    'log_interval': 100000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'ippo',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 100000,
+    'save_model': True,
+    'save_model_interval': 200000,
+    'save_replay': False,
+    'seed': 0,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 2000000,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 200000,
+    'test_nepisode': 20,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 15:24:17] my_main Beginning training for 2000000 timesteps
+[INFO 15:24:27] my_main t_env: 5000 / 2000000
+[INFO 15:24:27] my_main Estimated time left: 1 minutes, 41 seconds. Time passed: 10 seconds
+[INFO 15:24:36] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/5000
+[INFO 15:27:27] my_main Recent Stats | t_env:     100000 | Episode:      200
+advantage_mean:           -0.0685	agent_grad_norm:           0.0892	clashes_mean:             70.3000	critic_grad_norm:          0.7966
+critic_loss:               4.6825	deliveries_mean:          14.2000	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                   0.0571	pi_max:                    0.4255	pick_rate_mean:           20.4480	q_taken_mean:             -0.3138
+return_mean:              14.6600	return_std:                2.2110	stucks_mean:               8.0000	target_mean:              -0.3823
+td_error_abs:              1.4666	test_clashes_mean:        66.5000	test_deliveries_mean:     14.2500	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      20.5200	test_return_mean:         15.0200	test_return_std:           2.1290
+test_stucks_mean:          7.0000	
+[INFO 15:30:23] my_main Recent Stats | t_env:     200000 | Episode:      400
+advantage_mean:           -0.0381	agent_grad_norm:           0.0930	clashes_mean:             73.6250	critic_grad_norm:          0.7297
+critic_loss:               4.4964	deliveries_mean:          13.9750	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                   0.0311	pi_max:                    0.4606	pick_rate_mean:           20.1240	q_taken_mean:             -0.3296
+return_mean:              14.4267	return_std:                2.2251	stucks_mean:               8.3550	target_mean:              -0.3678
+td_error_abs:              1.4295	test_clashes_mean:        66.5000	test_deliveries_mean:     14.2500	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      20.5200	test_return_mean:         15.0200	test_return_std:           2.1290
+test_stucks_mean:          7.0000	
+[INFO 15:30:32] my_main t_env: 205000 / 2000000
+[INFO 15:30:32] my_main Estimated time left: 54 minutes, 37 seconds. Time passed: 6 minutes, 15 seconds
+[INFO 15:30:40] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/205000
+[INFO 15:33:25] my_main Recent Stats | t_env:     300000 | Episode:      600
+advantage_mean:           -0.0154	agent_grad_norm:           0.1046	clashes_mean:             73.1367	critic_grad_norm:          0.8325
+critic_loss:               4.4740	deliveries_mean:          14.1767	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                   0.0090	pi_max:                    0.4693	pick_rate_mean:           20.4144	q_taken_mean:             -0.3102
+return_mean:              14.6938	return_std:                2.1580	stucks_mean:               8.4083	target_mean:              -0.3256
+td_error_abs:              1.4199	test_clashes_mean:        61.2750	test_deliveries_mean:     15.0500	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      21.6720	test_return_mean:         15.9575	test_return_std:           1.8018
+test_stucks_mean:          6.6750	
+[INFO 15:36:21] my_main Recent Stats | t_env:     400000 | Episode:      800
+advantage_mean:            0.0087	agent_grad_norm:           0.1065	clashes_mean:             70.8713	critic_grad_norm:          1.4337
+critic_loss:               4.4156	deliveries_mean:          14.4638	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0143	pi_max:                    0.4807	pick_rate_mean:           20.8278	q_taken_mean:             -0.2731
+return_mean:              15.1061	return_std:                2.1371	stucks_mean:               8.2538	target_mean:              -0.2644
+td_error_abs:              1.4208	test_clashes_mean:        61.2750	test_deliveries_mean:     15.0500	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      21.6720	test_return_mean:         15.9575	test_return_std:           1.8018
+test_stucks_mean:          6.6750	
+[INFO 15:36:30] my_main t_env: 405000 / 2000000
+[INFO 15:36:30] my_main Estimated time left: 47 minutes, 32 seconds. Time passed: 12 minutes, 13 seconds
+[INFO 15:36:37] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/405000
+[INFO 15:39:08] my_main Recent Stats | t_env:     500000 | Episode:     1000
+advantage_mean:            0.0074	agent_grad_norm:           0.0987	clashes_mean:             68.0080	critic_grad_norm:          1.7353
+critic_loss:               4.3591	deliveries_mean:          14.8000	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0124	pi_max:                    0.5036	pick_rate_mean:           21.3120	q_taken_mean:             -0.2149
+return_mean:              15.5784	return_std:                2.0676	stucks_mean:               7.9880	target_mean:              -0.2075
+td_error_abs:              1.4238	test_clashes_mean:        65.3500	test_deliveries_mean:     15.4167	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      22.2000	test_return_mean:         16.3983	test_return_std:           2.0284
+test_stucks_mean:          7.2833	
+[INFO 15:41:28] my_main Recent Stats | t_env:     600000 | Episode:     1200
+advantage_mean:            0.0268	agent_grad_norm:           0.0961	clashes_mean:             69.2690	critic_grad_norm:          2.6310
+critic_loss:               4.0779	deliveries_mean:          14.9530	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0300	pi_max:                    0.5518	pick_rate_mean:           21.5323	q_taken_mean:             -0.1494
+return_mean:              15.8099	return_std:                2.0691	stucks_mean:               8.0800	target_mean:              -0.1225
+td_error_abs:              1.3775	test_clashes_mean:        65.3500	test_deliveries_mean:     15.4167	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      22.2000	test_return_mean:         16.3983	test_return_std:           2.0284
+test_stucks_mean:          7.2833	
+[INFO 15:41:34] my_main t_env: 605000 / 2000000
+[INFO 15:41:34] my_main Estimated time left: 35 minutes, 17 seconds. Time passed: 17 minutes, 16 seconds
+[INFO 15:41:39] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/605000
+[INFO 15:43:43] my_main Recent Stats | t_env:     700000 | Episode:     1400
+advantage_mean:            0.0132	agent_grad_norm:           0.0870	clashes_mean:             73.8640	critic_grad_norm:          4.5534
+critic_loss:               3.7391	deliveries_mean:          14.9990	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0162	pi_max:                    0.5893	pick_rate_mean:           21.5986	q_taken_mean:             -0.0148
+return_mean:              15.8504	return_std:                2.2140	stucks_mean:               8.2400	target_mean:              -0.0017
+td_error_abs:              1.3164	test_clashes_mean:        81.8625	test_deliveries_mean:     14.0875	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      20.2860	test_return_mean:         14.6762	test_return_std:           2.1854
+test_stucks_mean:          8.2750	
+[INFO 15:45:45] my_main Recent Stats | t_env:     800000 | Episode:     1600
+advantage_mean:            0.0071	agent_grad_norm:           0.0764	clashes_mean:             84.7050	critic_grad_norm:          5.1346
+critic_loss:               3.3136	deliveries_mean:          14.1610	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0097	pi_max:                    0.6157	pick_rate_mean:           20.3918	q_taken_mean:              0.1348
+return_mean:              14.7848	return_std:                2.3736	stucks_mean:               8.5530	target_mean:               0.1419
+td_error_abs:              1.2228	test_clashes_mean:        81.8625	test_deliveries_mean:     14.0875	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      20.2860	test_return_mean:         14.6762	test_return_std:           2.1854
+test_stucks_mean:          8.2750	
+[INFO 15:45:52] my_main t_env: 805000 / 2000000
+[INFO 15:45:52] my_main Estimated time left: 25 minutes, 45 seconds. Time passed: 21 minutes, 35 seconds
+[INFO 15:45:58] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/805000
+[INFO 15:47:42] my_main Recent Stats | t_env:     900000 | Episode:     1800
+advantage_mean:            0.0110	agent_grad_norm:           0.0643	clashes_mean:             92.4320	critic_grad_norm:          7.9645
+critic_loss:               2.8121	deliveries_mean:          13.0630	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0132	pi_max:                    0.6304	pick_rate_mean:           18.8107	q_taken_mean:              0.3294
+return_mean:              13.3571	return_std:                2.5810	stucks_mean:               8.6760	target_mean:               0.3404
+td_error_abs:              1.0878	test_clashes_mean:        86.1000	test_deliveries_mean:     12.8100	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      18.4464	test_return_mean:         13.0460	test_return_std:           2.2417
+test_stucks_mean:          7.9500	
+[INFO 15:49:35] my_main Recent Stats | t_env:    1000000 | Episode:     2000
+advantage_mean:            0.0324	agent_grad_norm:           0.0579	clashes_mean:            105.4980	critic_grad_norm:         12.3625
+critic_loss:               2.2316	deliveries_mean:          11.1050	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0344	pi_max:                    0.6496	pick_rate_mean:           15.9912	q_taken_mean:              0.5266
+return_mean:              10.8434	return_std:                2.6831	stucks_mean:               8.6520	target_mean:               0.5590
+td_error_abs:              0.9273	test_clashes_mean:        86.1000	test_deliveries_mean:     12.8100	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      18.4464	test_return_mean:         13.0460	test_return_std:           2.2417
+test_stucks_mean:          7.9500	
+[INFO 15:49:40] my_main t_env: 1005000 / 2000000
+[INFO 15:49:40] my_main Estimated time left: 18 minutes, 54 seconds. Time passed: 25 minutes, 23 seconds
+[INFO 15:49:46] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/1005000
+[INFO 15:51:37] my_main Recent Stats | t_env:    1100000 | Episode:     2200
+advantage_mean:            0.0282	agent_grad_norm:           0.0544	clashes_mean:            116.0760	critic_grad_norm:         11.9001
+critic_loss:               1.9178	deliveries_mean:           9.3770	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0300	pi_max:                    0.6425	pick_rate_mean:           13.5029	q_taken_mean:              0.7804
+return_mean:               8.6532	return_std:                2.6527	stucks_mean:               8.4290	target_mean:               0.8086
+td_error_abs:              0.8286	test_clashes_mean:        95.9900	test_deliveries_mean:     11.2700	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      16.2288	test_return_mean:         11.0710	test_return_std:           2.1820
+test_stucks_mean:          7.9300	
+[INFO 15:53:27] my_main Recent Stats | t_env:    1200000 | Episode:     2400
+advantage_mean:            0.0007	agent_grad_norm:           0.0553	clashes_mean:            120.4480	critic_grad_norm:         18.3566
+critic_loss:               1.7223	deliveries_mean:           7.7850	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0024	pi_max:                    0.6589	pick_rate_mean:           11.2104	q_taken_mean:              1.0058
+return_mean:               6.6734	return_std:                2.4511	stucks_mean:               8.0150	target_mean:               1.0065
+td_error_abs:              0.7790	test_clashes_mean:        95.9900	test_deliveries_mean:     11.2700	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      16.2288	test_return_mean:         11.0710	test_return_std:           2.1820
+test_stucks_mean:          7.9300	
+[INFO 15:53:34] my_main t_env: 1205000 / 2000000
+[INFO 15:53:34] my_main Estimated time left: 15 minutes, 30 seconds. Time passed: 29 minutes, 17 seconds
+[INFO 15:53:41] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/1205000
+[INFO 15:55:34] my_main Recent Stats | t_env:    1300000 | Episode:     2600
+advantage_mean:           -0.0058	agent_grad_norm:           0.0475	clashes_mean:            123.6260	critic_grad_norm:         22.6435
+critic_loss:               1.4874	deliveries_mean:           6.7610	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                   0.0045	pi_max:                    0.6740	pick_rate_mean:            9.7358	q_taken_mean:              1.2195
+return_mean:               5.4071	return_std:                2.2268	stucks_mean:               7.6070	target_mean:               1.2137
+td_error_abs:              0.7083	test_clashes_mean:       112.3600	test_deliveries_mean:      8.9700	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      12.9168	test_return_mean:          8.1860	test_return_std:           2.1621
+test_stucks_mean:          7.9100	
+[INFO 15:57:45] my_main Recent Stats | t_env:    1400000 | Episode:     2800
+advantage_mean:           -0.0276	agent_grad_norm:           0.0451	clashes_mean:            130.1300	critic_grad_norm:         21.6633
+critic_loss:               1.3969	deliveries_mean:           5.7380	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                   0.0264	pi_max:                    0.6907	pick_rate_mean:            8.2627	q_taken_mean:              1.3427
+return_mean:               4.1441	return_std:                1.9168	stucks_mean:               7.1730	target_mean:               1.3150
+td_error_abs:              0.6795	test_clashes_mean:       112.3600	test_deliveries_mean:      8.9700	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:      12.9168	test_return_mean:          8.1860	test_return_std:           2.1621
+test_stucks_mean:          7.9100	
+[INFO 15:57:50] my_main t_env: 1405000 / 2000000
+[INFO 15:57:50] my_main Estimated time left: 12 minutes, 40 seconds. Time passed: 33 minutes, 33 seconds
+[INFO 15:57:56] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/1405000
+[INFO 15:59:49] my_main Recent Stats | t_env:    1500000 | Episode:     3000
+advantage_mean:           -0.0043	agent_grad_norm:           0.0474	clashes_mean:            134.3900	critic_grad_norm:         25.8387
+critic_loss:               1.4004	deliveries_mean:           5.3620	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                   0.0031	pi_max:                    0.7063	pick_rate_mean:            7.7213	q_taken_mean:              1.4037
+return_mean:               3.6855	return_std:                1.7293	stucks_mean:               7.2260	target_mean:               1.3994
+td_error_abs:              0.6812	test_clashes_mean:       133.5900	test_deliveries_mean:      6.6000	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:       9.5040	test_return_mean:          5.2090	test_return_std:           1.8961
+test_stucks_mean:          7.5700	
+[INFO 16:01:46] my_main Recent Stats | t_env:    1600000 | Episode:     3200
+advantage_mean:           -0.0224	agent_grad_norm:           0.0503	clashes_mean:            138.7590	critic_grad_norm:         29.8865
+critic_loss:               1.2723	deliveries_mean:           4.9780	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                   0.0212	pi_max:                    0.7194	pick_rate_mean:            7.1683	q_taken_mean:              1.4456
+return_mean:               3.2166	return_std:                1.5913	stucks_mean:               7.2530	target_mean:               1.4231
+td_error_abs:              0.6392	test_clashes_mean:       133.5900	test_deliveries_mean:      6.6000	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:       9.5040	test_return_mean:          5.2090	test_return_std:           1.8961
+test_stucks_mean:          7.5700	
+[INFO 16:01:52] my_main t_env: 1605000 / 2000000
+[INFO 16:01:52] my_main Estimated time left: 7 minutes, 56 seconds. Time passed: 37 minutes, 34 seconds
+[INFO 16:01:58] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/1605000
+[INFO 16:03:57] my_main Recent Stats | t_env:    1700000 | Episode:     3400
+advantage_mean:            0.0602	agent_grad_norm:           0.0470	clashes_mean:            143.8420	critic_grad_norm:         31.0558
+critic_loss:               1.1835	deliveries_mean:           4.6010	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0613	pi_max:                    0.7090	pick_rate_mean:            6.6254	q_taken_mean:              1.3807
+return_mean:               2.7544	return_std:                1.4544	stucks_mean:               7.2440	target_mean:               1.4409
+td_error_abs:              0.5833	test_clashes_mean:       135.7500	test_deliveries_mean:      5.4200	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:       7.8048	test_return_mean:          3.7590	test_return_std:           1.6364
+test_stucks_mean:          6.6600	
+[INFO 16:05:55] my_main Recent Stats | t_env:    1800000 | Episode:     3600
+advantage_mean:            0.1229	agent_grad_norm:           0.0498	clashes_mean:            145.7620	critic_grad_norm:         38.5313
+critic_loss:               1.2080	deliveries_mean:           4.3770	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.1239	pi_max:                    0.7351	pick_rate_mean:            6.3029	q_taken_mean:              1.2879
+return_mean:               2.4818	return_std:                1.3912	stucks_mean:               7.1180	target_mean:               1.4108
+td_error_abs:              0.5975	test_clashes_mean:       135.7500	test_deliveries_mean:      5.4200	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:       7.8048	test_return_mean:          3.7590	test_return_std:           1.6364
+test_stucks_mean:          6.6600	
+[INFO 16:06:00] my_main t_env: 1805000 / 2000000
+[INFO 16:06:00] my_main Estimated time left: 4 minutes, 2 seconds. Time passed: 41 minutes, 43 seconds
+[INFO 16:06:06] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/1805000
+[INFO 16:07:53] my_main Recent Stats | t_env:    1900000 | Episode:     3800
+advantage_mean:            0.1446	agent_grad_norm:           0.0496	clashes_mean:            152.0120	critic_grad_norm:         39.8756
+critic_loss:               1.2626	deliveries_mean:           4.3830	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.1456	pi_max:                    0.7570	pick_rate_mean:            6.3115	q_taken_mean:              1.2517
+return_mean:               2.4891	return_std:                1.3752	stucks_mean:               8.0110	target_mean:               1.3964
+td_error_abs:              0.6112	test_clashes_mean:       147.4300	test_deliveries_mean:      4.8600	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:       6.9984	test_return_mean:          3.0780	test_return_std:           1.3929
+test_stucks_mean:          7.6100	
+[INFO 16:09:53] my_main Recent Stats | t_env:    2000000 | Episode:     4000
+advantage_mean:            0.0975	agent_grad_norm:           0.0486	clashes_mean:            158.2800	critic_grad_norm:         34.8352
+critic_loss:               1.2708	deliveries_mean:           4.4380	ep_length_mean:          500.0000	episode_limit_mean:        1.0000
+pg_loss:                  -0.0985	pi_max:                    0.7552	pick_rate_mean:            6.3907	q_taken_mean:              1.2134
+return_mean:               2.5559	return_std:                1.4296	stucks_mean:               9.0150	target_mean:               1.3108
+td_error_abs:              0.6029	test_clashes_mean:       147.4300	test_deliveries_mean:      4.8600	test_ep_length_mean:     500.0000
+test_episode_limit_mean:   1.0000	test_pick_rate_mean:       6.9984	test_return_mean:          3.0780	test_return_std:           1.3929
+test_stucks_mean:          7.6100	
+[INFO 16:09:59] my_main t_env: 2005000 / 2000000
+[INFO 16:09:59] my_main Estimated time left: -. Time passed: 45 minutes, 41 seconds
+[INFO 16:10:05] my_main Saving models to /mnt/data1/diffusion/rl/results/raw/epymarl/models/ippo_seed0_tarware-tiny-3agvs-2pickers-partialobs-v1_2026-12-01 15:24:13.598210/2005000
+[INFO 16:10:05] my_main Finished Training
+[DEBUG 16:10:06] my_main Finished after 0:45:53.
+[INFO 16:10:06] pymarl Completed after 0:45:53

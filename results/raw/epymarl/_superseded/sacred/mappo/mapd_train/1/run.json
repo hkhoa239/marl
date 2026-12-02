@@ -1,0 +1,131 @@
+{
+  "artifacts": [],
+  "command": "my_main",
+  "experiment": {
+    "base_dir": "/mnt/data1/diffusion/rl/external/epymarl/src",
+    "dependencies": [
+      "numpy==2.2.6",
+      "pyyaml==5.3.1",
+      "sacred==0.8.7",
+      "torch==2.5.1+cu124"
+    ],
+    "mainfile": "main.py",
+    "name": "pymarl",
+    "repositories": [
+      {
+        "commit": "cbc38c09588064eab978501d0f12c2cf58fa7fc2",
+        "dirty": false,
+        "url": "https://github.com/uoe-agents/epymarl"
+      },
+      {
+        "commit": "cbc38c09588064eab978501d0f12c2cf58fa7fc2",
+        "dirty": false,
+        "url": "https://github.com/uoe-agents/epymarl"
+      },
+      {
+        "commit": "cbc38c09588064eab978501d0f12c2cf58fa7fc2",
+        "dirty": false,
+        "url": "https://github.com/uoe-agents/epymarl"
+      }
+    ],
+    "sources": [
+      [
+        "main.py",
+        "_sources/main_b2cc1db06d11795e4f8cf6a3b0165fa1.py"
+      ],
+      [
+        "run.py",
+        "_sources/run_29fd448eb2929a57e5fd2547c431175b.py"
+      ],
+      [
+        "utils/logging.py",
+        "_sources/logging_80685d67fab61f6e71e93fbe28085531.py"
+      ]
+    ]
+  },
+  "heartbeat": "2026-12-01T05:15:47.576142",
+  "host": {
+    "ENV": {},
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13900K",
+    "gpus": {
+      "driver_version": "580.196.07",
+      "gpus": [
+        {
+          "model": "NVIDIA RTX 6000 Ada Generation",
+          "persistence_mode": true,
+          "total_memory": 49140
+        }
+      ]
+    },
+    "hostname": "do",
+    "os": [
+      "Linux",
+      "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+    ],
+    "python_version": "3.10.12"
+  },
+  "meta": {
+    "command": "my_main",
+    "config_updates": {
+      "env": "mapd",
+      "env_args": {
+        "max_tasks": 8,
+        "scenario_split": "train",
+        "time_limit": 200
+      },
+      "learner_log_interval": 5000,
+      "log_interval": 5000,
+      "runner_log_interval": 5000,
+      "seed": 0,
+      "t_max": 10000,
+      "test_interval": 5000,
+      "test_nepisode": 10,
+      "use_cuda": false
+    },
+    "named_configs": [],
+    "options": {
+      "--beat-interval": null,
+      "--capture": null,
+      "--comment": null,
+      "--debug": false,
+      "--enforce_clean": false,
+      "--file_storage": null,
+      "--force": false,
+      "--help": false,
+      "--id": null,
+      "--loglevel": null,
+      "--mongo_db": null,
+      "--name": null,
+      "--pdb": false,
+      "--print-config": false,
+      "--priority": null,
+      "--queue": false,
+      "--s3": null,
+      "--sql": null,
+      "--tiny_db": null,
+      "--unobserved": false,
+      "COMMAND": null,
+      "UPDATE": [
+        "env=mapd",
+        "env_args.scenario_split=train",
+        "env_args.time_limit=200",
+        "env_args.max_tasks=8",
+        "t_max=10000",
+        "test_interval=5000",
+        "log_interval=5000",
+        "runner_log_interval=5000",
+        "learner_log_interval=5000",
+        "test_nepisode=10",
+        "use_cuda=False",
+        "seed=0"
+      ],
+      "help": false,
+      "with": true
+    }
+  },
+  "resources": [],
+  "result": null,
+  "start_time": "2026-12-01T05:15:13.105285",
+  "status": "COMPLETED",
+  "stop_time": "2026-12-01T05:15:47.573513"
+}

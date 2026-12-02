@@ -1,0 +1,56 @@
+{
+ "tag": "fpopp_pooled_s1",
+ "algo": "fpo",
+ "levels": [
+  0.0,
+  0.1,
+  0.25
+ ],
+ "seed": 1,
+ "batches": 5000,
+ "agents": 7,
+ "grid": {
+  "h": 11,
+  "w": 30,
+  "horizon": 100,
+  "goal_bonus": 0.0,
+  "target_region": "last_ten"
+ },
+ "cfg": {
+  "algo": "fpo",
+  "device": "cuda",
+  "gamma": 0.98,
+  "gae_lambda": 0.95,
+  "clip_eps": 0.05,
+  "ppo_epochs": 16,
+  "entropy_coef": 0.01,
+  "max_grad_norm": 0.5,
+  "hidden_size": 64,
+  "lr_actor": 0.0001,
+  "lr_critic": 0.001,
+  "batch_episodes": 64,
+  "n_batches": 5000,
+  "eps_start": 0.5,
+  "eps_end": 0.05,
+  "flow_steps": 10,
+  "n_mc": 16,
+  "chunk_rows": 1500000,
+  "fpo_ratio": "per_sample",
+  "neg_adv": "spo",
+  "cfm_clamp": 10,
+  "optimizer": "adamw",
+  "weight_decay": 0.0001,
+  "betas": [
+   0.9,
+   0.95
+  ],
+  "minibatches": 4,
+  "noise_levels": [
+   0.0,
+   0.1,
+   0.25
+  ],
+  "log_every": 50,
+  "gpu_mem_gb": 6.0
+ }
+}

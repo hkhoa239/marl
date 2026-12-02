@@ -1,0 +1,13 @@
+n,method,ours,paper
+200,greedy,3504,3512
+200,flow_unit,3650,3642
+200,flow_traffic,3652,3596
+200,flow_avgwait,3596,3632
+400,greedy,5583,5494
+400,flow_unit,5709,5718
+400,flow_traffic,5819,5761
+400,flow_avgwait,5612,5637
+600,greedy,5561,5593
+600,flow_unit,5818,5652
+600,flow_traffic,6090,6185
+600,flow_avgwait,5673,5678

@@ -1,0 +1,4 @@
+[salt_jobs] stage=validate jobs=3 workers=3
+rc=0 16.6min /mnt/data1/diffusion/rl/results/raw/salt/validate/saltq__individual__p0.1__s0
+rc=0 7.8min /mnt/data1/diffusion/rl/results/raw/salt/validate/saltppo_r1000__individual__p0.1__s0
+rc=0 34.6min /mnt/data1/diffusion/rl/results/raw/salt/validate/marl_r1000__individual__p0.1__s0

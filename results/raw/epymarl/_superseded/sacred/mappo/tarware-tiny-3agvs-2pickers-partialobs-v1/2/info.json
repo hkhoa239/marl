@@ -1,0 +1,168 @@
+{
+  "advantage_mean": [
+    0.0264683251953125
+  ],
+  "advantage_mean_T": [
+    5000
+  ],
+  "agent_grad_norm": [
+    0.14481613039970398
+  ],
+  "agent_grad_norm_T": [
+    5000
+  ],
+  "clashes_mean": [
+    67.4
+  ],
+  "clashes_mean_T": [
+    5000
+  ],
+  "critic_grad_norm": [
+    2.1186373233795166
+  ],
+  "critic_grad_norm_T": [
+    5000
+  ],
+  "critic_loss": [
+    4.327183246612549
+  ],
+  "critic_loss_T": [
+    5000
+  ],
+  "deliveries_mean": [
+    14.8
+  ],
+  "deliveries_mean_T": [
+    5000
+  ],
+  "ep_length_mean": [
+    500.0
+  ],
+  "ep_length_mean_T": [
+    5000
+  ],
+  "episode_limit_mean": [
+    1.0
+  ],
+  "episode_limit_mean_T": [
+    5000
+  ],
+  "pg_loss": [
+    -0.03680557757616043
+  ],
+  "pg_loss_T": [
+    5000
+  ],
+  "pi_max": [
+    0.4443095703125
+  ],
+  "pi_max_T": [
+    5000
+  ],
+  "pick_rate_mean": [
+    21.311999999999998
+  ],
+  "pick_rate_mean_T": [
+    5000
+  ],
+  "q_taken_mean": [
+    -0.22452953125
+  ],
+  "q_taken_mean_T": [
+    5000
+  ],
+  "return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 15.489999999999858
+    }
+  ],
+  "return_mean_T": [
+    5000
+  ],
+  "return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 1.8146349495146572
+    }
+  ],
+  "return_std_T": [
+    5000
+  ],
+  "stucks_mean": [
+    7.3
+  ],
+  "stucks_mean_T": [
+    5000
+  ],
+  "target_mean": [
+    -0.1980612109375
+  ],
+  "target_mean_T": [
+    5000
+  ],
+  "td_error_abs": [
+    1.3959875
+  ],
+  "td_error_abs_T": [
+    5000
+  ],
+  "test_clashes_mean": [
+    73.25
+  ],
+  "test_clashes_mean_T": [
+    5000
+  ],
+  "test_deliveries_mean": [
+    14.35
+  ],
+  "test_deliveries_mean_T": [
+    5000
+  ],
+  "test_ep_length_mean": [
+    500.0
+  ],
+  "test_ep_length_mean_T": [
+    5000
+  ],
+  "test_episode_limit_mean": [
+    1.0
+  ],
+  "test_episode_limit_mean_T": [
+    5000
+  ],
+  "test_pick_rate_mean": [
+    20.66400000000001
+  ],
+  "test_pick_rate_mean_T": [
+    5000
+  ],
+  "test_return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 14.924999999999864
+    }
+  ],
+  "test_return_mean_T": [
+    5000
+  ],
+  "test_return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 1.4838716251751798
+    }
+  ],
+  "test_return_std_T": [
+    5000
+  ],
+  "test_stucks_mean": [
+    7.9
+  ],
+  "test_stucks_mean_T": [
+    5000
+  ]
+}

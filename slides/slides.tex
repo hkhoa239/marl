@@ -1,0 +1,227 @@
+% Slides: controller-consistent stochastic transport for coupled multi-agent task assignment (first 4 slides)
+% Build: cd slides && pdflatex slides && pdflatex slides
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme[progressbar=frametitle,numbering=fraction,block=fill]{metropolis}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{pifont}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,shapes.symbols,positioning,calc}
+
+% ---------------------------------------------------------------- colours (validated palette of the paper figures)
+\definecolor{cblue}{HTML}{2A78D6}
+\definecolor{corange}{HTML}{EB6834}
+\definecolor{caqua}{HTML}{1BAF7A}
+\definecolor{cred}{HTML}{E34948}
+\definecolor{ink}{HTML}{0B0B0B}
+\definecolor{ink2}{HTML}{52514E}
+\definecolor{muted}{HTML}{8A8983}
+\definecolor{surface}{HTML}{FCFCFB}
+\definecolor{navy}{HTML}{1F2D3D}
+\colorlet{agentA}{cblue}
+\colorlet{agentB}{corange}
+\setbeamercolor{frametitle}{bg=navy,fg=white}
+\setbeamercolor{progress bar}{fg=cblue,bg=cblue!20}
+\setbeamercolor{alerted text}{fg=cred}
+\setbeamercolor{block title}{bg=cblue!12,fg=navy}
+\setbeamercolor{block body}{bg=cblue!5,fg=ink}
+\setbeamercolor{normal text}{fg=ink}
+
+\newcommand{\cmark}{\textcolor{cblue}{\ding{51}}}
+\newcommand{\xmark}{\textcolor{cred}{\ding{55}}}
+\newcommand{\pmark}{\textcolor{muted}{\textbf{$\sim$}}}
+\newcommand{\E}{\mathbb{E}}
+
+% ---------------------------------------------------------------- TikZ styles for the gridworld
+\tikzset{
+  gridbg/.style={fill=surface},
+  gridline/.style={draw=black!8, line width=0.2pt},
+  gridframe/.style={draw=ink2, line width=0.5pt},
+  obst/.style={fill=black!75},
+  doorfill/.style={fill=cred!18},
+  emptyleg/.style={line width=0.9pt, dash pattern=on 2pt off 1.4pt},
+  loadedleg/.style={line width=1.3pt},
+  agentnode/.style={circle, inner sep=0pt, minimum size=3.3mm, text=white, draw=white, line width=0.4pt},
+  pickupnode/.style={rectangle, fill=white, line width=1pt, inner sep=0pt, minimum size=2.9mm},
+  deliverynode/.style={regular polygon, regular polygon sides=3, fill=white, line width=1pt, inner sep=0pt, minimum size=4.4mm},
+  conflict/.style={starburst, starburst points=9, starburst point height=1.2mm, fill=cred, draw=white, line width=0.4pt, inner sep=0pt, minimum size=5.2mm},
+  conflictlabel/.style={font=\scriptsize\bfseries, text=cred},
+  layer/.style={rectangle, rounded corners=2pt, draw=navy, line width=0.6pt, fill=white, align=center, font=\footnotesize, minimum height=7mm, inner xsep=4pt},
+  goalbox/.style={rectangle, rounded corners=3pt, fill=cblue!7, draw=cblue!45, line width=0.5pt, align=left, text width=3.05cm, minimum height=1.62cm, anchor=north, font=\footnotesize, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}, inner sep=4.5pt},
+  goalnum/.style={circle, fill=cblue, text=white, font=\footnotesize\bfseries, inner sep=0pt, minimum size=4.6mm},
+}
+
+\begin{document}
+
+% =====================================================================================================
+\begin{frame}{The problem: who should serve which task when robots interact?}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.40\textwidth}
+      \centering
+      \input{gridworld.tex}
+
+      \vspace{0.6em}
+      {\scriptsize\color{ink2}
+      \tikz[baseline=-0.6ex]\node[agentnode, fill=ink2]{};~agent \quad
+      \tikz[baseline=-0.6ex]\node[pickupnode, draw=ink2]{};~pickup \quad
+      \tikz[baseline=-0.6ex]\node[deliverynode, draw=ink2, minimum size=3.6mm]{};~delivery\\[2pt]
+      \tikz[baseline=-0.6ex]\draw[emptyleg, ink2] (0,0) -- (0.5,0);~empty trip \quad
+      \tikz[baseline=-0.6ex]\draw[loadedleg, ink2] (0,0) -- (0.5,0);~loaded trip \quad
+      \tikz[baseline=-0.6ex]\fill[black!75] (0,-0.1) rectangle (0.2,0.1);~wall}
+    \end{column}
+    \begin{column}{0.57\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{1pt}
+        \item $n$ robots, $m$ pickup$\to$delivery tasks on a shared grid.
+        \item An \textbf{assignment layer} decides who serves which task;
+              a \textbf{motion layer} (PIBT) drives robots to their goals.
+        \item Robots \alert{interact}: they block each other and meet head-on in
+              corridors; finished robots occupy cells.
+        \item Moves are \alert{noisy}: a move can stall or slip.
+        \item Optimal transport (Hungarian, SALT) scores an assignment as a
+              \emph{sum of per-robot travel times}, ignoring interactions.
+      \end{itemize}
+      \vspace{0.1em}
+      \begin{block}{Example on the left (64 simulated noise seeds)}
+        \footnotesize
+        Distance-based matching: 88.9 expected steps, but the robots meet in the
+        doorway $\Rightarrow$ realised \textbf{92.3}.\\
+        Interaction-aware choice: 91.3 expected $\Rightarrow$ realised \textbf{91.4}.
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =====================================================================================================
+\begin{frame}{Objective}
+  \small
+  \textbf{Given} robot starts $a_i$, tasks $(p_j,q_j)$, a motion controller and a noise kernel $K_p$,
+  find the assignment $y:[n]\to[m]\cup\{\varnothing\}$ with the smallest expected total completion time:
+  \[
+    y^\star=\arg\min_{y}\; J^\star(y),\qquad J^\star(y)=\E\Big[\textstyle\sum_{i}\tau_i(y)\Big].
+  \]
+  \vspace{-0.6em}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{block}{Decoupled robots (SALT's assumption)}
+        \footnotesize
+        $J^\star(y)=\sum_i c(a_i,y_i)$: a sum of single-robot costs\\
+        $\Rightarrow$ optimal transport, solved by Hungarian.
+      \end{block}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{block}{Coupled robots (blocking, noise)}
+        \footnotesize
+        $J^\star(y)=\sum_i c(a_i,y_i)+\alert{\Delta(y)}$: the interaction delay
+        $\Delta(y)$ depends on all assignments jointly.
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vspace{0.55em}
+  \textbf{Goal: an assignment cost that}
+  \vspace{0.35em}
+
+  \centering
+  \begin{tikzpicture}
+    \foreach \k/\txt [count=\i from 0] in {
+      1/{models $\Delta(y)$ under the \textbf{controller that executes} the plan, with noise},
+      2/{reduces \textbf{exactly to OT} when robots do not interact},
+      3/{decides in \textbf{milliseconds}, re-planning at every decision},
+      4/{needs \textbf{little data}: a few calibrated parameters, no RL}} {
+      \node[goalbox] (g\k) at (\i*3.5, 0) {\txt};
+      \node[goalnum] at (g\k.north west) {\k};
+    }
+  \end{tikzpicture}
+\end{frame}
+
+% =====================================================================================================
+\begin{frame}{Related work}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4.5pt}
+  \renewcommand{\arraystretch}{1.2}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{l c c c c c c}
+    \toprule
+    & \textbf{Robot} & \textbf{Execution} & \textbf{Controller-} & \textbf{Reduces} & \textbf{Little} & \textbf{Real-} \\[-1pt]
+    Method & \textbf{interaction} & \textbf{noise} & \textbf{consistent} & \textbf{to OT} & \textbf{data} & \textbf{time} \\
+    \midrule
+    Hungarian / OT {\scriptsize\color{ink2}(Kuhn, 1955)} & \xmark & \xmark & \xmark & \cmark & \cmark & \cmark \\
+    SALT {\scriptsize\color{ink2}(Pezzetti et al., 2026)} & \xmark & \cmark & \cmark & \cmark & \xmark & \cmark \\
+    Token passing {\scriptsize\color{ink2}(Ma et al., 2017)} & \cmark & \xmark & \cmark & \xmark & \cmark & \cmark \\
+    Flow-based assignment {\scriptsize\color{ink2}(Zhang et al., 2025)} & \pmark & \xmark & \xmark & \cmark & \cmark & \cmark \\
+    Conflict QAP + search {\scriptsize\color{ink2}(CP-SAT; Lee et al., 2026)} & \cmark & \xmark & \pmark & \cmark & \cmark & \pmark \\
+    MARL {\scriptsize\color{ink2}(MAPPO, QMIX)} & \cmark & \cmark & \cmark & \xmark & \xmark & \cmark \\
+    Mean-field / Schr\"odinger bridge {\scriptsize\color{ink2}(Lasry \& Lions, 2007; Liu et al., 2022)} & \cmark & \cmark & \xmark & \cmark & \cmark & \xmark \\
+    Rollout look-ahead {\scriptsize\color{ink2}(simulator in the loop)} & \cmark & \cmark & \cmark & \xmark & \pmark & \xmark \\
+    \midrule
+    \rowcolor{cblue!8}
+    \textbf{Ours: controller-consistent stochastic transport} & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark \\
+    \bottomrule
+  \end{tabular}}
+
+  \vspace{0.7em}
+  {\scriptsize\color{ink2}
+  \cmark~yes\quad \pmark~partly\quad \xmark~no\\[2pt]
+  Flow-based: aggregate traffic cost, not pairwise. \ Conflict QAP: deterministic shortest paths; exact solving is slow.\\
+  Rollout: needs a simulator copy and hundreds of rollouts per decision. \ Little data: no RL training or simulator search.}
+\end{frame}
+
+% =====================================================================================================
+\begin{frame}{Evaluation: data and metrics}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.555\textwidth}
+      \textbf{\small Data: three benchmarks}\\[0.3em]
+      \scriptsize
+      \setlength{\tabcolsep}{3pt}
+      \renewcommand{\arraystretch}{1.22}
+      \begin{tabular}{@{}L{1.75cm}L{3.75cm}L{1.95cm}@{}}
+        \toprule
+        Benchmark & Test set & Robots; slip $p$ \\
+        \midrule
+        Static assignment & 90 instances on 5 maps; $m=1.5n$ tasks; 8 seeds $\times$ 7 noise settings & $n\in\{4,8,16\}$; $p\le0.25$ \\
+        Lifelong pickup \& delivery & 588 episodes of 200 steps: in-distribution 200, overload 100, congestion sweep 288 & $n=4$--$24$; $p\le0.2$ \\
+        SALT grid world & $11\times30$ grid; 50 seeds; decoupled and coupled (blocking) & $N\in\{7,14,21\}$; $p\le0.25$ \\
+        \bottomrule
+      \end{tabular}
+
+      \vspace{0.4em}
+      {\scriptsize\color{ink2} Noise: independent, zone-correlated or global. Validation data are disjoint from test.}
+    \end{column}
+    \begin{column}{0.415\textwidth}
+      \textbf{\small Metrics}\\[0.3em]
+      \scriptsize
+      \setlength{\tabcolsep}{3pt}
+      \renewcommand{\arraystretch}{1.22}
+      \begin{tabular}{@{}L{1.25cm}L{4.15cm}@{}}
+        \toprule
+        Static & total completion time $\sum_i\tau_i$ \\
+        \midrule
+        Lifelong & throughput $=\#\text{delivered}/T$ \\
+                 & flow time $=\text{mean}(t_{\text{done}}-t_{\text{release}})$ \\
+                 & deadline-miss rate \\
+                 & travel: empty + loaded trip vs.\ shortest path \\
+        \midrule
+        SALT & reach rate $=\tfrac1N\sum_i\mathbf 1[\text{reached}_i]$ \\
+             & travel $=\tfrac1N\sum_i\min(\tau_i,H)$ \\
+             & interactions needed to hold $\ge$X\% reach \\
+        \bottomrule
+      \end{tabular}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.6em}
+  \begin{block}{Protocol}
+    \scriptsize
+    Paired runs (same instance, same noise streams) $\cdot$ 95\% confidence intervals $\cdot$
+    Baselines: Hungarian, whole-task Hungarian, conflict QAP, SALT-Q/PPO, MARL; none is given the noise level.
+  \end{block}
+\end{frame}
+
+\end{document}

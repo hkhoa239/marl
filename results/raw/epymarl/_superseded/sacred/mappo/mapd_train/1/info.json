@@ -1,0 +1,330 @@
+{
+  "advantage_mean": [
+    -0.06052089628439135,
+    0.6563262049727815
+  ],
+  "advantage_mean_T": [
+    660,
+    5848
+  ],
+  "agent_grad_norm": [
+    0.06252847611904144,
+    0.09161392599344254
+  ],
+  "agent_grad_norm_T": [
+    660,
+    5848
+  ],
+  "avg_flow_time_censored_mean": [
+    61.228699928458205,
+    44.215729735353285
+  ],
+  "avg_flow_time_censored_mean_T": [
+    660,
+    5848
+  ],
+  "completion_rate_mean": [
+    0.6880003621334481,
+    0.7814861649290165
+  ],
+  "completion_rate_mean_T": [
+    660,
+    5848
+  ],
+  "conflict_rate_mean": [
+    0.003881280847165327,
+    0.004369592868466912
+  ],
+  "conflict_rate_mean_T": [
+    660,
+    5848
+  ],
+  "critic_grad_norm": [
+    1.3304470777511597,
+    3.057258129119873
+  ],
+  "critic_grad_norm_T": [
+    660,
+    5848
+  ],
+  "critic_loss": [
+    8.58536434173584,
+    4.408303260803223
+  ],
+  "critic_loss_T": [
+    660,
+    5848
+  ],
+  "deadline_miss_rate_mean": [
+    0.5415099168579645,
+    0.416667263725911
+  ],
+  "deadline_miss_rate_mean_T": [
+    660,
+    5848
+  ],
+  "ep_length_mean": [
+    66.0,
+    74.11428571428571
+  ],
+  "ep_length_mean_T": [
+    660,
+    5848
+  ],
+  "episode": [
+    70,
+    140
+  ],
+  "episode_T": [
+    5171,
+    10183
+  ],
+  "episode_limit_mean": [
+    1.0,
+    1.0
+  ],
+  "episode_limit_mean_T": [
+    660,
+    5848
+  ],
+  "feasible_assignment_rate_mean": [
+    0.6626875707602552,
+    0.5058214516923555
+  ],
+  "feasible_assignment_rate_mean_T": [
+    660,
+    5848
+  ],
+  "pg_loss": [
+    0.0543641671538353,
+    -0.6621687412261963
+  ],
+  "pg_loss_T": [
+    660,
+    5848
+  ],
+  "pi_max": [
+    0.6514367073640696,
+    0.7199650088830175
+  ],
+  "pi_max_T": [
+    660,
+    5848
+  ],
+  "q_taken_mean": [
+    -0.04322733116435007,
+    0.5516454401933765
+  ],
+  "q_taken_mean_T": [
+    660,
+    5848
+  ],
+  "return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": -3.5060000000000016
+    },
+    -3.5060000000000016,
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.808428571428571
+    },
+    6.808428571428577
+  ],
+  "return_mean_T": [
+    660,
+    660,
+    5848,
+    5848
+  ],
+  "return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 13.200713011046034
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.079754921321198
+    }
+  ],
+  "return_std_T": [
+    660,
+    5848
+  ],
+  "stuck_frac_mean": [
+    0.001875,
+    0.0024821428571428564
+  ],
+  "stuck_frac_mean_T": [
+    660,
+    5848
+  ],
+  "switch_rate_mean": [
+    2.773980278258109,
+    2.60548928430334
+  ],
+  "switch_rate_mean_T": [
+    660,
+    5848
+  ],
+  "target_mean": [
+    -0.10374822459769713,
+    1.2079716896524235
+  ],
+  "target_mean_T": [
+    660,
+    5848
+  ],
+  "tasks_completed_mean": [
+    26.5,
+    34.75714285714286
+  ],
+  "tasks_completed_mean_T": [
+    660,
+    5848
+  ],
+  "td_error_abs": [
+    2.3095434898752805,
+    1.6458338078534986
+  ],
+  "td_error_abs_T": [
+    660,
+    5848
+  ],
+  "test_avg_flow_time_censored_mean": [
+    40.64979955524214,
+    32.6850182991447
+  ],
+  "test_avg_flow_time_censored_mean_T": [
+    660,
+    5848
+  ],
+  "test_completion_rate_mean": [
+    0.7436548991684144,
+    0.8514036728262863
+  ],
+  "test_completion_rate_mean_T": [
+    660,
+    5848
+  ],
+  "test_conflict_rate_mean": [
+    0.002826951743340313,
+    0.0015770823031472849
+  ],
+  "test_conflict_rate_mean_T": [
+    660,
+    5848
+  ],
+  "test_deadline_miss_rate_mean": [
+    0.3720070241411705,
+    0.2942510797883228
+  ],
+  "test_deadline_miss_rate_mean_T": [
+    660,
+    5848
+  ],
+  "test_ep_length_mean": [
+    67.0,
+    85.9
+  ],
+  "test_ep_length_mean_T": [
+    660,
+    5848
+  ],
+  "test_episode_limit_mean": [
+    1.0,
+    1.0
+  ],
+  "test_episode_limit_mean_T": [
+    660,
+    5848
+  ],
+  "test_feasible_assignment_rate_mean": [
+    0.5324567906738291,
+    0.49005888722650875
+  ],
+  "test_feasible_assignment_rate_mean_T": [
+    660,
+    5848
+  ],
+  "test_return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.503
+    },
+    5.503000000000009,
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 18.972
+    },
+    18.972000000000005
+  ],
+  "test_return_mean_T": [
+    660,
+    660,
+    5848,
+    5848
+  ],
+  "test_return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 7.713866799472234
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 8.215135787070109
+    }
+  ],
+  "test_return_std_T": [
+    660,
+    5848
+  ],
+  "test_stuck_frac_mean": [
+    0.00014583333333333335,
+    0.001
+  ],
+  "test_stuck_frac_mean_T": [
+    660,
+    5848
+  ],
+  "test_switch_rate_mean": [
+    2.491156014495756,
+    2.096890019841929
+  ],
+  "test_switch_rate_mean_T": [
+    660,
+    5848
+  ],
+  "test_tasks_completed_mean": [
+    28.8,
+    44.3
+  ],
+  "test_tasks_completed_mean_T": [
+    660,
+    5848
+  ],
+  "test_throughput_mean": [
+    0.144,
+    0.22149999999999997
+  ],
+  "test_throughput_mean_T": [
+    660,
+    5848
+  ],
+  "throughput_mean": [
+    0.13249999999999998,
+    0.17378571428571424
+  ],
+  "throughput_mean_T": [
+    660,
+    5848
+  ]
+}

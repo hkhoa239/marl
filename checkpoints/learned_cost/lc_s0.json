@@ -1,0 +1,204 @@
+{
+ "episodes": 5000,
+ "wall_s": 206.43580651283264,
+ "maps": 49,
+ "mean_excess_over_bfs": {},
+ "per_map": {
+  "warehouse-12-tr4": {
+   "visited_pairs": 5598,
+   "mean_excess_visited": 0.18964405357837677
+  },
+  "warehouse-16-tr4": {
+   "visited_pairs": 11042,
+   "mean_excess_visited": 0.0828903391957283
+  },
+  "open-12-tr0": {
+   "visited_pairs": 15396,
+   "mean_excess_visited": 0.03356064483523369
+  },
+  "open-16-tr5": {
+   "visited_pairs": 25609,
+   "mean_excess_visited": 0.02553856372833252
+  },
+  "bottleneck-16-tr1": {
+   "visited_pairs": 22592,
+   "mean_excess_visited": 0.027710068970918655
+  },
+  "warehouse-12-tr0": {
+   "visited_pairs": 5827,
+   "mean_excess_visited": 0.20900025963783264
+  },
+  "bottleneck-16-tr4": {
+   "visited_pairs": 25504,
+   "mean_excess_visited": 0.037660129368305206
+  },
+  "dynamic-16-tr5": {
+   "visited_pairs": 28650,
+   "mean_excess_visited": 0.031307294964790344
+  },
+  "open-12-tr1": {
+   "visited_pairs": 13548,
+   "mean_excess_visited": 0.047031890600919724
+  },
+  "dynamic-12-tr5": {
+   "visited_pairs": 12717,
+   "mean_excess_visited": 0.1302233636379242
+  },
+  "dynamic-16-tr1": {
+   "visited_pairs": 30805,
+   "mean_excess_visited": 0.03196481615304947
+  },
+  "bottleneck-12-tr0": {
+   "visited_pairs": 12831,
+   "mean_excess_visited": 0.09417733550071716
+  },
+  "dynamic-16-tr0": {
+   "visited_pairs": 30798,
+   "mean_excess_visited": 0.028793254867196083
+  },
+  "dynamic-12-tr0": {
+   "visited_pairs": 15338,
+   "mean_excess_visited": 0.05251283943653107
+  },
+  "open-16-tr2": {
+   "visited_pairs": 27236,
+   "mean_excess_visited": 0.018123555928468704
+  },
+  "open-16-tr4": {
+   "visited_pairs": 31403,
+   "mean_excess_visited": 0.022315438836812973
+  },
+  "dynamic-12-tr3": {
+   "visited_pairs": 16127,
+   "mean_excess_visited": 0.04650373011827469
+  },
+  "warehouse-12-tr2": {
+   "visited_pairs": 5606,
+   "mean_excess_visited": 0.1632939726114273
+  },
+  "dynamic-12-tr1": {
+   "visited_pairs": 13721,
+   "mean_excess_visited": 0.07576774060726166
+  },
+  "empty-16-16": {
+   "visited_pairs": 31071,
+   "mean_excess_visited": 0.01771952584385872
+  },
+  "dynamic-16-tr2": {
+   "visited_pairs": 26956,
+   "mean_excess_visited": 0.0300812516361475
+  },
+  "bottleneck-12-tr4": {
+   "visited_pairs": 11533,
+   "mean_excess_visited": 0.11088457703590393
+  },
+  "open-12-tr4": {
+   "visited_pairs": 16631,
+   "mean_excess_visited": 0.034405745565891266
+  },
+  "bottleneck-12-tr1": {
+   "visited_pairs": 11923,
+   "mean_excess_visited": 0.0949089527130127
+  },
+  "dynamic-12-tr4": {
+   "visited_pairs": 15510,
+   "mean_excess_visited": 0.04476296156644821
+  },
+  "dynamic-16-tr4": {
+   "visited_pairs": 29274,
+   "mean_excess_visited": 0.023230336606502533
+  },
+  "warehouse-12-tr1": {
+   "visited_pairs": 5555,
+   "mean_excess_visited": 0.1601480394601822
+  },
+  "open-16-tr0": {
+   "visited_pairs": 26119,
+   "mean_excess_visited": 0.022886060178279877
+  },
+  "bottleneck-12-tr5": {
+   "visited_pairs": 12019,
+   "mean_excess_visited": 0.08386260271072388
+  },
+  "warehouse-16-tr0": {
+   "visited_pairs": 11420,
+   "mean_excess_visited": 0.06221209838986397
+  },
+  "open-12-tr5": {
+   "visited_pairs": 12759,
+   "mean_excess_visited": 0.07047727704048157
+  },
+  "open-12-tr2": {
+   "visited_pairs": 13168,
+   "mean_excess_visited": 0.05077743157744408
+  },
+  "dynamic-12-tr2": {
+   "visited_pairs": 13324,
+   "mean_excess_visited": 0.07877904921770096
+  },
+  "open-16-tr3": {
+   "visited_pairs": 28248,
+   "mean_excess_visited": 0.014017654582858086
+  },
+  "open-12-tr3": {
+   "visited_pairs": 15480,
+   "mean_excess_visited": 0.03044258989393711
+  },
+  "bottleneck-12-tr2": {
+   "visited_pairs": 12663,
+   "mean_excess_visited": 0.10279717296361923
+  },
+  "warehouse-16-tr3": {
+   "visited_pairs": 12106,
+   "mean_excess_visited": 0.06324917823076248
+  },
+  "bottleneck-12-tr3": {
+   "visited_pairs": 11148,
+   "mean_excess_visited": 0.09295444190502167
+  },
+  "bottleneck-16-tr0": {
+   "visited_pairs": 24458,
+   "mean_excess_visited": 0.0411483570933342
+  },
+  "bottleneck-16-tr3": {
+   "visited_pairs": 22234,
+   "mean_excess_visited": 0.059168558567762375
+  },
+  "warehouse-12-tr3": {
+   "visited_pairs": 5724,
+   "mean_excess_visited": 0.18148216605186462
+  },
+  "dynamic-16-tr3": {
+   "visited_pairs": 30632,
+   "mean_excess_visited": 0.023133883252739906
+  },
+  "warehouse-16-tr1": {
+   "visited_pairs": 11483,
+   "mean_excess_visited": 0.08209100365638733
+  },
+  "warehouse-16-tr2": {
+   "visited_pairs": 11006,
+   "mean_excess_visited": 0.07052528858184814
+  },
+  "warehouse-16-tr5": {
+   "visited_pairs": 10558,
+   "mean_excess_visited": 0.06954067945480347
+  },
+  "bottleneck-16-tr2": {
+   "visited_pairs": 26253,
+   "mean_excess_visited": 0.03158939629793167
+  },
+  "bottleneck-16-tr5": {
+   "visited_pairs": 24438,
+   "mean_excess_visited": 0.029468638822436333
+  },
+  "warehouse-12-tr5": {
+   "visited_pairs": 5481,
+   "mean_excess_visited": 0.15295949578285217
+  },
+  "open-16-tr1": {
+   "visited_pairs": 28986,
+   "mean_excess_visited": 0.015509083867073059
+  }
+ }
+}
